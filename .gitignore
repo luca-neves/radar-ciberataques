@@ -1,0 +1,11 @@
+.env*
+!.env.example
+planos/
+TASKS.md
+AGENTS.md
+local/
+node_modules/
+dist/
+__pycache__/
+.venv/
+*.tsbuildinfo

@@ -1,0 +1,38 @@
+export const noticias = [
+  [
+    '4.009',
+    'ataques por semana por organização',
+    'Novembro de 2026 · Brasil',
+    'A média semanal cresceu 20% em relação a novembro de 2025 no universo monitorado pela Check Point Research.',
+    'Convergência Digital',
+    '09/12/2026',
+    'https://convergenciadigital.com.br/seguranca/brasil-dispara-e-empresas-registraram-em-media-4009-ataques-ciberneticos-por-semana/',
+  ],
+  [
+    '224',
+    'organizações vítimas de ransomware',
+    'Até 23 de novembro de 2026 · Brasil',
+    'A eximia.co registrou 154 vítimas em todo o ano de 2025. O acumulado parcial de 2026 supera esse total em 45,5%.',
+    'Times Brasil',
+    '05/12/2026',
+    'https://timesbrasil.com.br/brasil/ataques-ciberneticos-dispararam-45-no-brasil-em-2026-ceo-alerta-a-pergunta-nao-e-se-mas-quando/',
+  ],
+  [
+    '99',
+    'incidentes reportados ao Banco Central',
+    'Até setembro de 2026 · Brasil',
+    'O Banco Central recebeu 76 registros em todo o ano de 2025. O BC também aponta avanços na detecção e na comunicação de incidentes.',
+    'Exame',
+    '05/12/2026',
+    'https://exame.com/future-of-money/como-a-inteligencia-artificial-esta-redefinindo-o-cenario-da-ciberseguranca/',
+  ],
+  [
+    '470.677',
+    'ataques de negação de serviço distribuída',
+    '2º semestre de 2025 · Brasil',
+    'A NETSCOUT identificou 1.014.148 ataques DDoS na América Latina. A parcela brasileira foi de 46,4% do total regional.',
+    'Correio Braziliense',
+    '04/03/2026',
+    'https://www.correiobraziliense.com.br/economia/2026/03/7368102-brasil-concentra-quase-metade-dos-ataques-ddos-na-america-latina.html',
+  ],
+]
