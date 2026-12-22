@@ -173,11 +173,7 @@ h3 {
 label,
 .cab {
   display: block;
-  font:
-    bold 11.5px/1.4 Consolas,
-    monospace;
-  letter-spacing: 0.075em;
-  text-transform: uppercase;
+  font: 600 13px/1.4 'Archivo Variable', Arial, sans-serif;
   color: var(--cinza);
   margin-bottom: 7px;
 }
@@ -879,5 +875,130 @@ body:has(dialog[open]) {
   .barras button,
   .hastes strong {
     font-size: 10px;
+  }
+}
+
+.alternar {
+  flex: none;
+}
+.alternar button {
+  white-space: nowrap;
+}
+
+/* Panorama: os meses da barra e os pontos dividem o mesmo eixo horizontal */
+.panorama {
+  --eixo: 84px;
+  grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr);
+}
+.panorama .barras {
+  flex: none;
+  min-height: 0;
+  height: 168px;
+  margin: 14px 0 0 var(--eixo);
+  gap: 0;
+}
+.panorama .linha {
+  align-items: start;
+}
+.panorama .linha p {
+  margin-top: 6px;
+}
+.acoes {
+  display: flex;
+  gap: 8px;
+  flex: none;
+}
+.acoes button {
+  border: 1px solid var(--linha);
+  font-size: 14px;
+}
+#ir-catalogo {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: #fff;
+}
+.pontos svg {
+  display: block;
+}
+.pontos line {
+  stroke: #e3eaea;
+}
+.pontos text {
+  font-size: 12.5px;
+  fill: var(--cinza);
+}
+.pontos circle {
+  fill: #c9d5d5;
+  cursor: pointer;
+}
+.pontos circle.dentro {
+  fill: #47746f;
+  stroke: #fff;
+  stroke-width: 0.8;
+}
+.pontos circle.dentro.resgate {
+  fill: var(--risco);
+}
+.leitura {
+  margin: 8px 0 0 var(--eixo);
+  min-height: 3em;
+}
+.leitura i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #47746f;
+}
+.leitura i.resgate {
+  background: var(--risco);
+  margin-left: 10px;
+}
+.tipos {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 28px;
+  margin: 24px 0;
+}
+.mini {
+  display: flex;
+  align-items: end;
+  gap: 2px;
+  height: 90px;
+  margin-top: 10px;
+  border-bottom: 1px solid #aababb;
+}
+.mini i {
+  flex: 1;
+  background: #a9bdbb;
+}
+.mini i.pico {
+  background: #47746f;
+}
+.epss i {
+  display: block;
+  height: 3px;
+  margin: 4px 0 0 auto;
+  background: #47746f;
+}
+@media (max-width: 1150px) {
+  .panorama {
+    grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  }
+}
+@media (max-width: 960px) {
+  .panorama {
+    grid-template-columns: 1fr;
+  }
+  .tipos {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 640px) {
+  .panorama {
+    --eixo: 74px;
+  }
+  .panorama .linha {
+    flex-wrap: wrap;
   }
 }

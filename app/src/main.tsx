@@ -2,13 +2,13 @@
 Leitores de tecnologia no celular e desktop. Bancada inspirada nos boletins do CERT.br
 e no calendário de contribuições do GitHub. Tinta #142d32, papel #fff, fundo #eff3f3,
 série #47746f, comparação #bcc8ca, ransomware #b83c28. Archivo e monoespaçada para IDs.
-Ler o total, a cadência diária, o mês e o responsável pelo produto. No celular o
-calendário dá lugar à ficha mais recente. Só transições de foco. Sem neon ou mapa fictício. */
+Ler o total, depois cada falha do ano (mês em cima, dias desde a publicação embaixo) e quem
+fez o produto. Mês, fornecedor e pontos se filtram na mesma tela. No celular o calendário dá
+lugar à ficha mais recente. Recusado: rótulo em caixa alta, cartão com um número só. Só transições de foco. Sem neon ou mapa fictício. */
 import { useEffect, useState, useRef, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   ArrowUpRight,
-  ArrowRight,
   ChevronRight,
   FileCheck2,
   RotateCcw,
@@ -41,6 +41,9 @@ const chance = (n: number | null) =>
   n === null
     ? 'Sem EPSS'
     : (n * 100).toLocaleString('pt-BR', { maximumFractionDigits: 3 }) + '%'
+const plural = (n: number) =>
+  n > 730 ? numero(n / 365.25) + ' anos' : numero(n) + (n > 1 ? ' dias' : ' dia')
+const POR_PAGINA = 12
 const abas = ['Panorama', 'Catálogo', 'Brasil', 'Imprensa']
 const inicio = anos.at(-1)![0]
 const mesDe = (x: Falha) => Number(x[3].slice(5, 7)) - 1
@@ -161,10 +164,10 @@ function Calendario({
   return (
     <div className="calendario">
       <div className="linha">
-        <b>Entradas por dia · {ano}</b>
+        <b>Entradas por dia em {ano}</b>
         <small>
           {dia
-            ? data(dia) + ' · ' + (contagem.get(dia) || 0) + ' entradas'
+            ? data(dia) + ': ' + (contagem.get(dia) || 0) + ' entradas'
             : contagem.size + ' dias com inclusões'}
         </small>
       </div>
@@ -240,6 +243,113 @@ function Barras({
     </div>
   )
 }
+const REGUAS: [number, string][] = [
+  [0, 'mesmo dia'],
+  [7, '1 semana'],
+  [30, '1 mês'],
+  [365, '1 ano'],
+  [1825, '5 anos'],
+]
+/** Um ponto por falha: dia de entrada na horizontal, dias desde a publicação no NVD na vertical (escala logarítmica). */
+function Pontos({
+  lista,
+  dentro,
+  abrir,
+}: {
+  lista: Falha[]
+  dentro: Set<string>
+  abrir: (x: Falha) => void
+}) {
+  const ref = useRef<HTMLDivElement>(null),
+    [largura, medir] = useState(900),
+    [sobre, passar] = useState<Falha | null>(null)
+  useEffect(() => {
+    const o = new ResizeObserver(([e]) => medir(e.contentRect.width))
+    o.observe(ref.current!)
+    return () => o.disconnect()
+  }, [])
+  const eixo = largura < 560 ? 74 : 84,
+    altura = 300,
+    fundo = altura - 34,
+    raio = largura < 560 ? 3 : 4,
+    util = largura - eixo
+  const teto = Math.log10(1 + Math.max(1825, ...lista.map((x) => x[7] ?? 0)))
+  const y = (d: number) => fundo - (Math.log10(1 + d) / teto) * (fundo - 14)
+  const vizinhos = new Map<string, number>()
+  const pontos = lista
+    .filter((x) => x[7] !== null)
+    .map((x) => {
+      const [a, m, d] = x[3].split('-').map(Number),
+        noMes = new Date(Date.UTC(a, m, 0)).getUTCDate(),
+        py = x[7]! < 0 ? altura - 10 : y(x[7]!)
+      // Falhas do mesmo dia e da mesma altura ficam lado a lado, sem passar da borda
+      const chave = x[3] + '|' + Math.round(py / (raio * 1.6)),
+        k = vizinhos.get(chave) || 0
+      vizinhos.set(chave, k + 1)
+      const px = eixo + ((m - 1 + (d - 0.5) / noMes) / 12) * util
+      const desvio = Math.ceil(k / 2) * (k % 2 ? 1 : -1) * raio * 1.7
+      return {
+        x,
+        px: Math.min(largura - raio - 1, Math.max(eixo + raio, px + desvio)),
+        py,
+      }
+    })
+    .sort((a, b) => Number(dentro.has(a.x[0])) - Number(dentro.has(b.x[0])))
+  return (
+    <div className="pontos" ref={ref}>
+      <svg
+        width={largura}
+        height={altura}
+        role="img"
+        aria-label="Uma marca por falha, pelo dia de entrada e pelos dias desde a publicação. A mesma lista está na aba Catálogo."
+        onMouseLeave={() => passar(null)}
+      >
+        {REGUAS.map(([d, nome]) => (
+          <g key={d}>
+            <line x1={eixo} x2={largura} y1={y(d)} y2={y(d)} />
+            <text x={eixo - 9} y={y(d) + 4} textAnchor="end">
+              {nome}
+            </text>
+          </g>
+        ))}
+        <text x={eixo - 9} y={altura - 6} textAnchor="end">
+          antes
+        </text>
+        {pontos.map(({ x, px, py }) => (
+          <circle
+            key={x[0]}
+            cx={px}
+            cy={py}
+            r={sobre === x ? raio + 2 : raio}
+            className={(dentro.has(x[0]) ? 'dentro' : '') + (x[4] ? ' resgate' : '')}
+            onMouseEnter={() => passar(x)}
+            onClick={() => abrir(x)}
+          />
+        ))}
+      </svg>
+      <p className="leitura">
+        {sobre ? (
+          <>
+            <b>{sobre[0]}</b> {sobre[1]}, {sobre[2]}. Entrou em {data(sobre[3])},{' '}
+            {sobre[7]! < 0
+              ? 'antes da publicação no NVD'
+              : sobre[7] === 0
+                ? 'no dia da publicação'
+                : sobre[7] === 1
+                  ? '1 dia depois da publicação'
+                  : numero(sobre[7]!) + ' dias depois da publicação'}
+            .
+          </>
+        ) : (
+          <>
+            <i className="dentro" /> falha <i className="resgate" /> com uso
+            conhecido em ransomware. Clique num ponto para abrir a ficha.
+          </>
+        )}
+      </p>
+    </div>
+  )
+}
 function Ranking({
   itens,
   escolher,
@@ -280,7 +390,7 @@ function Brasil() {
     <>
       <section className="faixa brasil">
         <div>
-          <label>CERT.br · janeiro a novembro de 2026</label>
+          <label>CERT.br, janeiro a novembro de 2026</label>
           <strong>{numero(br.total)}</strong>
           <h2>notificações voluntárias de incidentes</h2>
         </div>
@@ -296,10 +406,10 @@ function Brasil() {
       </section>
       <div className="colunas">
         <section>
-          <label>Notificações por mês · 2026</label>
+          <label>Notificações por mês em 2026</label>
           <div className="linha">
             <h2>
-              {tipo || 'Todos os tipos'} ·{' '}
+              {tipo || 'Todos os tipos'}:{' '}
               {numero(serie.reduce((n, x) => n + x, 0))}
             </h2>
             {tipo && (
@@ -332,19 +442,40 @@ function Brasil() {
         </section>
       </div>
       <section>
-        <h2>O que entra na contagem</h2>
+        <h2>Cada tipo, de janeiro a novembro</h2>
         <p>
           O CERT.br recebe comunicações de equipes de segurança, administradores
           de redes e usuários. Um mesmo incidente pode gerar várias
           notificações. A participação é voluntária e a série não cobre todos os
-          ataques ao país.
+          ataques ao país. Cada gráfico tem a própria escala.
         </p>
-        <div className="glossario">
-          {Object.entries(tipos).map(([k, v]) => (
-            <div key={k}>
-              <b>{k}</b> · {v}
-            </div>
-          ))}
+        <div className="tipos">
+          {Object.entries(br.totais)
+            .sort((a, b) => b[1] - a[1])
+            .map(([k, total]) => {
+              const v = br.meses.map((x) => (x.tipos as Record<string, number>)[k])
+              const topo = Math.max(...v),
+                pico = v.indexOf(topo)
+              return (
+                <div key={k}>
+                  <b>{tipos[k]}</b>
+                  <small>
+                    {numero(total)} no período, pico em {meses[pico].toLowerCase()}{' '}
+                    com {numero(topo)}
+                  </small>
+                  <div className="mini" role="img" aria-label={v.map((n, i) => meses[i] + ' ' + numero(n)).join(', ')}>
+                    {v.map((n, i) => (
+                      <i
+                        key={i}
+                        title={meses[i] + ': ' + numero(n)}
+                        className={i === pico ? 'pico' : ''}
+                        style={{ height: Math.max(1, (n * 100) / topo) + '%' }}
+                      />
+                    ))}
+                  </div>
+                </div>
+              )
+            })}
         </div>
         <Fonte url="https://stats.cert.br/incidentes/">
           Estatísticas do CERT.br / NIC.br
@@ -357,7 +488,7 @@ function Imprensa() {
   return (
     <>
       <div className="titulo">
-        <label>Brasil · Fontes secundárias</label>
+        <label>Brasil, fontes secundárias</label>
         <h1>O que a imprensa reportou</h1>
         <p>
           Cada levantamento tem período, unidade e cobertura próprios. Os
@@ -471,30 +602,35 @@ function App() {
     agrupar(1)
     navegar(0)
   }
-  const valores = meses.map(
-    (_, i) => lista.filter((x) => mesDe(x) === i).length,
-  )
   const parcial = ano === inicio
-  const anterior = anos.find((a) => a[0] === ano - 1)?.[1]
+  const anterior = parcial ? resumo.comparavel : anos.find((a) => a[0] === ano - 1)?.[1]
   const resgate = lista.filter((x) => x[4]).length
   const ultima = lista[0]
   const exibindo = ultima && ultima[3].startsWith(String(ano))
+  const casa = (x: Falha) =>
+    x.slice(0, 3).join(' ').toLowerCase().includes(busca.toLowerCase().trim())
   const base = lista.filter(
     (x) =>
       (mes < 0 || mesDe(x) === mes) &&
       (!uso || x[4]) &&
       (!alvo || x[grupo] === alvo) &&
-      x
-        .slice(0, 3)
-        .join(' ')
-        .toLowerCase()
-        .includes(busca.toLowerCase().trim()),
+      casa(x),
+  )
+  // Cada controle ignora só o próprio filtro: o mês mostra o ano inteiro, o ranking mostra todos os nomes
+  const valores = meses.map(
+    (_, i) =>
+      lista.filter(
+        (x) =>
+          mesDe(x) === i && (!uso || x[4]) && (!alvo || x[grupo] === alvo) && casa(x),
+      ).length,
   )
   const contar = new Map<string, number>()
-  lista.forEach((x) => contar.set(x[grupo], (contar.get(x[grupo]) || 0) + 1))
+  lista
+    .filter((x) => (mes < 0 || mesDe(x) === mes) && (!uso || x[4]) && casa(x))
+    .forEach((x) => contar.set(x[grupo], (contar.get(x[grupo]) || 0) + 1))
   const top = Array.from(contar)
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-    .slice(0, 7)
+    .slice(0, 12)
   const intervalo = (x: Falha) =>
     x[7] === null
       ? 'Sem data'
@@ -513,13 +649,6 @@ function App() {
   const dias = base
     .flatMap((x) => (x[7] === null ? [] : [x[7]]))
     .sort((a, b) => a - b)
-  const mediana = dias.length
-    ? numero(
-        (dias[Math.floor((dias.length - 1) / 2)] +
-          dias[Math.floor(dias.length / 2)]) /
-          2,
-      )
-    : '—'
   const cortes = [
     'Antes',
     'Mesmo dia',
@@ -535,11 +664,24 @@ function App() {
     ])
     .filter((a) => a[1] > 0)
     .sort((a, b) => b[1] - a[1])
-  function detalhar(i = -1, r = false, s = '') {
+  const meio = dias.length
+    ? (dias[Math.floor((dias.length - 1) / 2)] + dias[Math.floor(dias.length / 2)]) / 2
+    : null
+  const recorte = [alvo, mes >= 0 && meses[mes], uso && 'ransomware', busca.trim() && `“${busca.trim()}”`]
+    .filter(Boolean)
+    .join(', ')
+  const frase =
+    meio === null
+      ? 'Nenhuma falha com data de publicação neste recorte'
+      : dias.length === 1
+        ? '1 falha neste recorte'
+        : meio <= 0
+        ? `Metade das ${numero(dias.length)} falhas entrou no catálogo até o dia da publicação`
+        : `Metade das ${numero(dias.length)} falhas entrou no catálogo em até ${plural(meio)} da publicação`
+  function detalhar(i: number, r: boolean) {
     limpar()
     marcar(i)
     filtrar(r)
-    escolher(s)
     navegar(1)
   }
   return (
@@ -574,8 +716,8 @@ function App() {
       <main>
         <div className="controle">
           <span>
-            <CalendarDays size={16} /> Corte de {data(corte)} <em>·</em>{' '}
-            <span className="longo">Estudo estático</span>
+            <CalendarDays size={16} /> Corte de {data(corte)}{' '}
+            <span className="longo"><a href="./index.html">Reportagem de 2026</a></span>
           </span>
           <button onClick={inicioGeral}>
             <RotateCcw size={15} />
@@ -586,7 +728,7 @@ function App() {
           <>
             <div className="anos">
               <div>
-                <label>CISA · KEV {resumo.versao}</label>
+                <label>Catálogo KEV da CISA, versão {resumo.versao}</label>
                 <h1>
                   {aba === 0
                     ? 'Falhas com exploração confirmada'
@@ -627,7 +769,7 @@ function App() {
                 <section className="faixa">
                   <div className="total">
                     <label>
-                      {parcial ? 'Até ' + data(corte) : ano} · entradas no KEV
+                      {parcial ? 'Entradas até ' + data(corte) : 'Entradas em ' + ano}
                     </label>
                     <strong>{numero(lista.length)}</strong>
                     {anterior ? (
@@ -636,13 +778,7 @@ function App() {
                           {lista.length > anterior ? '+' : ''}
                           {numero(100 * (lista.length / anterior - 1))}%
                         </b>{' '}
-                        sobre {anterior} em todo {ano - 1}
-                        {parcial && (
-                          <small>
-                            {resumo.comparavel} até {data(corte).slice(0, 6)}
-                            {ano - 1}
-                          </small>
-                        )}
+                        sobre {anterior} {parcial ? 'até ' + data(corte).slice(0, 6) + (ano - 1) : 'em ' + (ano - 1)}
                       </div>
                     ) : (
                       <div>Catálogo lançado em novembro</div>
@@ -651,7 +787,7 @@ function App() {
                   <Calendario
                     lista={lista}
                     ano={ano}
-                    selecionar={(i) => detalhar(i)}
+                    selecionar={(i) => marcar(mes === i ? -1 : i)}
                   />
                   <div className="destaque">
                     <button onClick={() => detalhar(-1, true)}>
@@ -660,7 +796,7 @@ function App() {
                       <ChevronRight size={16} />
                     </button>
                     <button onClick={() => abrir(ultima)}>
-                      <label>Inclusão mais recente · {data(ultima[3])}</label>
+                      <label>Inclusão mais recente, {data(ultima[3])}</label>
                       <b>{ultima[2]}</b>
                       <code>
                         {ultima[0]} <ArrowUpRight size={15} />
@@ -668,27 +804,39 @@ function App() {
                     </button>
                   </div>
                 </section>
-                <div className="colunas">
+                <div className="colunas panorama">
                   <section>
                     <div className="linha">
                       <div>
-                        <label>Calendário de inclusão · {ano}</label>
-                        <h2>Entradas por mês</h2>
+                        <h2 id="frase">{frase}</h2>
+                        <p>
+                          {recorte ? <b>{recorte}. </b> : null}
+                          Entradas por mês em cima. Embaixo, cada falha pelo dia
+                          de entrada e pelo tempo desde a publicação no NVD.
+                          {parcial ? ' Dezembro vai até o dia ' + corte.slice(8, 10) + '.' : ''}
+                        </p>
                       </div>
-                      <button onClick={() => detalhar()}>
-                        Ver catálogo <ArrowRight size={16} />
-                      </button>
+                      <div className="acoes">
+                        {recorte && <button onClick={limpar}>Limpar</button>}
+                        <button id="ir-catalogo" onClick={() => navegar(1)}>
+                          Ver {numero(base.length)} no catálogo
+                        </button>
+                      </div>
                     </div>
-                    <Barras valores={valores} selecionar={(i) => detalhar(i)} />
-                    <p>
-                      Selecione um mês para consultar as falhas.
-                      {parcial ? ' Dezembro parcial.' : ''} Cada CVE conta uma
-                      vez, mesmo que apareça em vários ataques.
-                    </p>
+                    <Barras
+                      valores={valores}
+                      ativo={mes}
+                      selecionar={(i) => marcar(mes === i ? -1 : i)}
+                    />
+                    <Pontos
+                      lista={lista}
+                      dentro={new Set(base.map((x) => x[0]))}
+                      abrir={abrir}
+                    />
                   </section>
                   <section>
                     <div className="linha">
-                      <h2>Mais registros</h2>
+                      <h2>Quem mais aparece{mes >= 0 ? ' em ' + meses[mes].toLowerCase() : ''}</h2>
                       <div className="alternar">
                         {[1, 2].map((i) => (
                           <button
@@ -707,21 +855,11 @@ function App() {
                     </div>
                     <Ranking
                       itens={top}
-                      escolher={(s) => detalhar(-1, false, s)}
+                      ativo={alvo}
+                      escolher={(s) => escolher(s === alvo ? '' : s)}
                     />
                   </section>
                 </div>
-                <section className="rodape">
-                  <div>
-                    <label>Da publicação à inclusão · NVD × KEV</label>
-                    <h2>
-                      Mediana de {mediana} dias em {ano}
-                    </h2>
-                  </div>
-                  <button onClick={() => detalhar()}>
-                    Explorar intervalos e EPSS <ArrowRight size={17} />
-                  </button>
-                </section>
               </>
             ) : (
               <>
@@ -794,7 +932,7 @@ function App() {
                       <span>Dias</span>
                       <span>EPSS</span>
                     </div>
-                    {filtrada.slice(pagina * 7, pagina * 7 + 7).map((x) => (
+                    {filtrada.slice(pagina * POR_PAGINA, (pagina + 1) * POR_PAGINA).map((x) => (
                       <button
                         className="registro"
                         key={x[0]}
@@ -816,7 +954,10 @@ function App() {
                         </div>
                         <span>{data(x[3])}</span>
                         <span>{x[7] ?? '—'}</span>
-                        <b>{chance(x[6])}</b>
+                        <b className="epss">
+                          {chance(x[6])}
+                          <i style={{ width: (x[6] ?? 0) * 100 + '%' }} />
+                        </b>
                       </button>
                     ))}
                     {!filtrada.length ? (
@@ -832,9 +973,9 @@ function App() {
                         >
                           Anterior
                         </button>
-                        {pagina + 1} / {Math.ceil(filtrada.length / 7)}
+                        {pagina + 1} / {Math.ceil(filtrada.length / POR_PAGINA)}
                         <button
-                          disabled={(pagina + 1) * 7 >= filtrada.length}
+                          disabled={(pagina + 1) * POR_PAGINA >= filtrada.length}
                           onClick={() => paginar(pagina + 1)}
                         >
                           Próxima
@@ -843,8 +984,8 @@ function App() {
                     )}
                   </section>
                   <section>
-                    <label>Publicação no NVD → entrada no KEV</label>
-                    <h2>Mediana de {mediana} dias</h2>
+                    <label>Da publicação no NVD à entrada no KEV</label>
+                    <h2>Mediana de {meio === null ? 'sem data' : plural(meio)}</h2>
                     <p>
                       Distribuição das {base.length} falhas antes do filtro de
                       intervalo. Selecione uma faixa para filtrar a lista.
@@ -866,8 +1007,8 @@ function App() {
                       conhecido em ransomware. Sem marca, o uso é desconhecido.
                     </p>
                     <p>
-                      <Fonte url="https://www.first.org/epss/faq">EPSS</Fonte> ·
-                      Probabilidade estimada de exploração nos 30 dias seguintes
+                      <Fonte url="https://www.first.org/epss/faq">EPSS</Fonte>:
+                      probabilidade estimada de exploração nos 30 dias seguintes
                       à pontuação.
                     </p>
                   </section>
@@ -879,7 +1020,7 @@ function App() {
         {aba === 2 && <Brasil />}
         {aba === 3 && <Imprensa />}
         <footer>
-          <span>Radar de Ciberataques · {data(corte)}</span>
+          <span>Radar de Ciberataques, {data(corte)}</span>
           <Fonte url="https://github.com/luca-neves/radar-ciberataques">
             GitHub
           </Fonte>

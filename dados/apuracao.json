@@ -1,0 +1,2740 @@
+{
+  "cert": {
+    "2019": [
+      [
+        54685,
+        4191,
+        1744,
+        19,
+        99,
+        46038,
+        2594
+      ],
+      [
+        62362,
+        2192,
+        1459,
+        27,
+        104,
+        54401,
+        4179
+      ],
+      [
+        80933,
+        29309,
+        1521,
+        19,
+        112,
+        47966,
+        2006
+      ],
+      [
+        52276,
+        2718,
+        2119,
+        37,
+        73,
+        45774,
+        1555
+      ],
+      [
+        45574,
+        15773,
+        2633,
+        74,
+        148,
+        25521,
+        1425
+      ],
+      [
+        214632,
+        191593,
+        2229,
+        52,
+        132,
+        19289,
+        1337
+      ],
+      [
+        40607,
+        3884,
+        2995,
+        27,
+        339,
+        32054,
+        1308
+      ],
+      [
+        49585,
+        5892,
+        4400,
+        51,
+        160,
+        37521,
+        1561
+      ],
+      [
+        42428,
+        7326,
+        5388,
+        28,
+        156,
+        27654,
+        1876
+      ],
+      [
+        42685,
+        8313,
+        5859,
+        45,
+        96,
+        26153,
+        2219
+      ],
+      [
+        52703,
+        25701,
+        5795,
+        80,
+        52,
+        20450,
+        625
+      ]
+    ],
+    "2020": [
+      [
+        28391,
+        3579,
+        2701,
+        54,
+        354,
+        20704,
+        999
+      ],
+      [
+        32014,
+        7424,
+        2319,
+        52,
+        138,
+        21184,
+        897
+      ],
+      [
+        53997,
+        16837,
+        3111,
+        93,
+        1278,
+        31633,
+        1045
+      ],
+      [
+        47575,
+        6092,
+        3537,
+        110,
+        91,
+        36287,
+        1458
+      ],
+      [
+        49122,
+        4815,
+        3512,
+        122,
+        59,
+        38389,
+        2225
+      ],
+      [
+        51953,
+        7417,
+        2844,
+        184,
+        78,
+        39243,
+        2187
+      ],
+      [
+        54565,
+        5708,
+        2166,
+        106,
+        424,
+        43340,
+        2821
+      ],
+      [
+        42313,
+        3758,
+        1978,
+        42,
+        483,
+        33015,
+        3037
+      ],
+      [
+        42137,
+        1490,
+        2295,
+        71,
+        493,
+        34200,
+        3588
+      ],
+      [
+        43408,
+        2295,
+        1974,
+        125,
+        422,
+        35488,
+        3104
+      ],
+      [
+        46310,
+        4632,
+        1890,
+        102,
+        1005,
+        34934,
+        3747
+      ]
+    ],
+    "2021": [
+      [
+        44775,
+        5559,
+        1852,
+        378,
+        546,
+        35594,
+        846
+      ],
+      [
+        38893,
+        2851,
+        1389,
+        139,
+        758,
+        32986,
+        770
+      ],
+      [
+        49561,
+        7963,
+        1547,
+        130,
+        848,
+        38270,
+        803
+      ],
+      [
+        33320,
+        2234,
+        1703,
+        146,
+        253,
+        28134,
+        850
+      ],
+      [
+        36507,
+        3947,
+        2215,
+        100,
+        287,
+        28936,
+        1022
+      ],
+      [
+        41557,
+        9517,
+        4507,
+        135,
+        409,
+        25937,
+        1052
+      ],
+      [
+        40870,
+        8906,
+        5591,
+        74,
+        307,
+        25238,
+        754
+      ],
+      [
+        53632,
+        8934,
+        2013,
+        150,
+        2909,
+        38731,
+        895
+      ],
+      [
+        32012,
+        4534,
+        1875,
+        76,
+        816,
+        23954,
+        757
+      ],
+      [
+        28465,
+        7538,
+        2420,
+        121,
+        363,
+        17548,
+        475
+      ],
+      [
+        31329,
+        7540,
+        2053,
+        95,
+        523,
+        19893,
+        1225
+      ]
+    ],
+    "2022": [
+      [
+        33477,
+        3305,
+        2440,
+        73,
+        812,
+        26118,
+        729
+      ],
+      [
+        27472,
+        3694,
+        2387,
+        76,
+        756,
+        19601,
+        958
+      ],
+      [
+        37553,
+        5704,
+        2961,
+        85,
+        1174,
+        26694,
+        935
+      ],
+      [
+        28351,
+        5811,
+        2520,
+        91,
+        433,
+        18519,
+        977
+      ],
+      [
+        50437,
+        6795,
+        2805,
+        203,
+        539,
+        38819,
+        1276
+      ],
+      [
+        35706,
+        9724,
+        3059,
+        100,
+        791,
+        20945,
+        1087
+      ],
+      [
+        34098,
+        7225,
+        3049,
+        71,
+        296,
+        22054,
+        1403
+      ],
+      [
+        62695,
+        11398,
+        3659,
+        55,
+        4276,
+        42470,
+        837
+      ],
+      [
+        45396,
+        4925,
+        3238,
+        93,
+        361,
+        35861,
+        918
+      ],
+      [
+        48178,
+        7232,
+        2612,
+        75,
+        652,
+        36956,
+        651
+      ],
+      [
+        26809,
+        2772,
+        3099,
+        964,
+        1737,
+        17509,
+        728
+      ]
+    ],
+    "2023": [
+      [
+        59030,
+        11827,
+        2843,
+        63,
+        2001,
+        41691,
+        605
+      ],
+      [
+        47990,
+        7503,
+        2510,
+        82,
+        215,
+        37037,
+        643
+      ],
+      [
+        53792,
+        8258,
+        2987,
+        105,
+        923,
+        40289,
+        1230
+      ],
+      [
+        41822,
+        6417,
+        2669,
+        165,
+        1349,
+        30195,
+        1027
+      ],
+      [
+        69974,
+        2369,
+        3631,
+        143,
+        18949,
+        44519,
+        363
+      ],
+      [
+        61308,
+        3460,
+        2812,
+        100,
+        19065,
+        35576,
+        295
+      ],
+      [
+        50584,
+        4412,
+        2580,
+        182,
+        5531,
+        37555,
+        324
+      ],
+      [
+        58220,
+        132,
+        2806,
+        311,
+        13671,
+        40861,
+        439
+      ],
+      [
+        40183,
+        373,
+        2233,
+        100,
+        1761,
+        35207,
+        509
+      ],
+      [
+        51665,
+        3580,
+        2390,
+        107,
+        220,
+        44760,
+        608
+      ],
+      [
+        46470,
+        247,
+        2576,
+        68,
+        173,
+        42739,
+        667
+      ]
+    ],
+    "2024": [
+      [
+        40540,
+        74,
+        2455,
+        154,
+        109,
+        37357,
+        391
+      ],
+      [
+        33893,
+        1156,
+        1600,
+        150,
+        97,
+        30498,
+        392
+      ],
+      [
+        39950,
+        943,
+        1763,
+        370,
+        98,
+        36306,
+        470
+      ],
+      [
+        32003,
+        94,
+        2223,
+        1102,
+        400,
+        27791,
+        393
+      ],
+      [
+        29843,
+        91,
+        2404,
+        114,
+        261,
+        26385,
+        588
+      ],
+      [
+        32011,
+        98,
+        2238,
+        123,
+        403,
+        28534,
+        615
+      ],
+      [
+        40808,
+        4563,
+        2327,
+        165,
+        207,
+        32995,
+        551
+      ],
+      [
+        55186,
+        19042,
+        1664,
+        233,
+        142,
+        33636,
+        469
+      ],
+      [
+        51970,
+        13999,
+        1954,
+        188,
+        143,
+        35277,
+        409
+      ],
+      [
+        73957,
+        10238,
+        1909,
+        193,
+        562,
+        58910,
+        2145
+      ],
+      [
+        47627,
+        6723,
+        1707,
+        179,
+        4044,
+        34135,
+        839
+      ]
+    ],
+    "2025": [
+      [
+        53324,
+        2552,
+        1605,
+        232,
+        322,
+        47869,
+        744
+      ],
+      [
+        37525,
+        3490,
+        1745,
+        228,
+        196,
+        31257,
+        609
+      ],
+      [
+        39530,
+        6188,
+        1485,
+        400,
+        285,
+        30497,
+        675
+      ],
+      [
+        39441,
+        4552,
+        1866,
+        360,
+        340,
+        31552,
+        771
+      ],
+      [
+        34624,
+        968,
+        1736,
+        286,
+        312,
+        30440,
+        882
+      ],
+      [
+        28198,
+        530,
+        2410,
+        292,
+        172,
+        24135,
+        659
+      ],
+      [
+        36690,
+        1181,
+        2607,
+        379,
+        50,
+        31654,
+        819
+      ],
+      [
+        40921,
+        313,
+        2302,
+        300,
+        161,
+        34848,
+        2997
+      ],
+      [
+        30680,
+        1994,
+        2115,
+        282,
+        312,
+        22792,
+        3185
+      ],
+      [
+        47772,
+        4561,
+        2125,
+        314,
+        264,
+        33809,
+        6699
+      ],
+      [
+        44146,
+        62,
+        2040,
+        348,
+        141,
+        40620,
+        935
+      ]
+    ],
+    "2026": [
+      [
+        40446,
+        59,
+        1711,
+        351,
+        267,
+        37523,
+        535
+      ],
+      [
+        34550,
+        4364,
+        1736,
+        285,
+        275,
+        27440,
+        450
+      ],
+      [
+        48573,
+        6759,
+        2186,
+        230,
+        322,
+        38312,
+        764
+      ],
+      [
+        42713,
+        8958,
+        2709,
+        290,
+        342,
+        29882,
+        532
+      ],
+      [
+        51707,
+        10841,
+        2045,
+        292,
+        233,
+        37855,
+        441
+      ],
+      [
+        56454,
+        17172,
+        2194,
+        442,
+        2067,
+        34046,
+        533
+      ],
+      [
+        79163,
+        26384,
+        2739,
+        358,
+        2152,
+        46309,
+        1221
+      ],
+      [
+        77918,
+        15944,
+        3039,
+        323,
+        232,
+        55968,
+        2412
+      ],
+      [
+        40735,
+        3783,
+        3120,
+        253,
+        260,
+        30566,
+        2753
+      ],
+      [
+        46335,
+        22482,
+        2895,
+        198,
+        261,
+        17449,
+        3050
+      ],
+      [
+        30568,
+        3901,
+        1874,
+        257,
+        263,
+        22121,
+        2152
+      ]
+    ]
+  },
+  "conflitos": {
+    "2019": 57,
+    "2020": 57,
+    "2021": 54,
+    "2022": 56,
+    "2023": 59,
+    "2024": 59,
+    "2025": 65
+  },
+  "meses": [
+    [
+      "2025-01",
+      8316,
+      "6424f82c76ffd2412f2abbb008c0651c93b44890bdb36e6689082cf0d85e0882"
+    ],
+    [
+      "2025-02",
+      9096,
+      "89dfaa0e73d0fa61e83c4fba5afb889df7790b758e1c85cf94dd77387a0c9ce8"
+    ],
+    [
+      "2025-03",
+      10211,
+      "c39f104274a63efe91b7672189c6d503e3604925d4a46e55ead2080c8320d897"
+    ],
+    [
+      "2025-04",
+      10826,
+      "3874faced434b2edc2bcb47dfb92a566680ed3b9e766439d7c2942e7e1e320c7"
+    ],
+    [
+      "2025-05",
+      10664,
+      "926af7f983a6bd058e1cdcc54da43f65edd39cc5b56e41515e49fcdc9aad8579"
+    ],
+    [
+      "2025-06",
+      10616,
+      "29849e9f4798eb8ad184c0425c2e2a146a80630f3c85401f38a97dd5073adc8e"
+    ],
+    [
+      "2025-07",
+      11288,
+      "33474769b3c12fa7ec5932317194d4f10f401b13a5fa1a586352a7c33b30ac1c"
+    ],
+    [
+      "2025-08",
+      11353,
+      "81db3a031104e77e51c7e5b32bf5132f20d83b55879d09ce432fae8b6f614c16"
+    ],
+    [
+      "2025-09",
+      11250,
+      "9ce934efdf04e49ea761f370166373fc42b38cc0330a2455aee54c9eb40a67bf"
+    ],
+    [
+      "2025-10",
+      11828,
+      "7b36835d9ec78ba2159b16edd2afe61337ada05d796881bf252e407de8d9dce4"
+    ],
+    [
+      "2025-11",
+      11719,
+      "eb3570601273a235950064100eb79bacc920efaffc7ab336890f9015aa66a83d"
+    ],
+    [
+      "2026-01",
+      11565,
+      "27eceb0d02c2c3aca366a1b1d219d926318e2b302fb48e08046abb98980a8bff"
+    ],
+    [
+      "2026-02",
+      11301,
+      "30a5ed97a3edad691e8bcac61b5e69af76cb1cdc7d5c366e46ffd343c563a92d"
+    ],
+    [
+      "2026-03",
+      12876,
+      "f53b3294d02b09e102f89f806f68014e8b60066360d5e6651a9b3d97775a543d"
+    ],
+    [
+      "2026-04",
+      12517,
+      "7490ab359c8c481f7bc4769581ff830392fbb5c73158b97333f70f082e9e2ca9"
+    ],
+    [
+      "2026-05",
+      12209,
+      "32c7289dff2ba2e4a9555e7c5c0135c6e73b6d98ccd0a27ed3035f157ec6490c"
+    ],
+    [
+      "2026-06",
+      11544,
+      "12bbac72193ac0609ba94a5b85f3d944596a0e0b97c61d4354e7fac364272956"
+    ],
+    [
+      "2026-07",
+      11571,
+      "d7cf97868dfbd059bf689d6a0aecf98a8c3aa87e0490949449c22f8e8486e0b5"
+    ],
+    [
+      "2026-08",
+      11649,
+      "26435340e086f1b6c23c04ac3a28c9508ee4c9d7afe733c3fa9605ae562343cb"
+    ],
+    [
+      "2026-09",
+      11566,
+      "18e2d65be8f5c6366407edbdca8ec38c01ca9c4fafe63989db484b9d20f5f72a"
+    ],
+    [
+      "2026-10",
+      12209,
+      "45f6b95a7d40a6dcca8ef626843e51b061727c823748a9137c7e6d87e0acb5d4"
+    ],
+    [
+      "2026-11",
+      10096,
+      "4b88f3590fc2ad16ca120d588d39ec0aa567af5f382d5f85da061f1ae648f695"
+    ]
+  ],
+  "noticias": [
+    {
+      "data": "2025-01-21",
+      "url": "https://www.metropoles.com/celebridades/justin-bieber-aponta-ataque-hacker-e-nega-unfollow-em-hailey-bieber",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-02-04",
+      "url": "https://www.metropoles.com/negocios/um-terco-das-empresas-no-brasil-perdeu-us-1-milhao-em-ataques-hackers",
+      "termos": [
+        "hackers",
+        "ataques hackers",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-02-13",
+      "url": "https://www.metropoles.com/negocios/ataque-hacker-clientes-do-banco-neon-tem-dados-vazados",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-03-05",
+      "url": "https://www.metropoles.com/brasil/apos-stj-barrar-ataque-cibernetico-petrobras-tem-site-fora-do-ar",
+      "termos": [
+        "cibernético",
+        "ataque cibernético",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-03-17",
+      "url": "https://www.metropoles.com/brasil/economia-br/bc-comunica-1o-vazamento-de-dados-de-chaves-pix-deste-ano",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-03-31",
+      "url": "https://www.metropoles.com/brasil/paraguai-investiga-ataque-hacker-do-brasil-que-culpa-gestao-bolsonaro",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-03-31",
+      "url": "https://www.metropoles.com/mundo/apos-vazamento-de-dados-trump-diz-que-terroristas-houthis-foram-dizimados",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-04-04",
+      "url": "https://www.metropoles.com/sao-paulo/taubate-identifica-ataque-hacker-que-vazou-dados-de-moradores-e-alunos",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-04-04",
+      "url": "https://www.metropoles.com/colunas/fabio-serapiao/inqueritos-pf-ataques-ciberneticos-triplicam-4-anos",
+      "termos": [
+        "cibernéticos",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-04-09",
+      "url": "https://www.metropoles.com/distrito-federal/unb-sofre-ataque-hacker-e-sistemas-da-universidade-ficam-fora-do-ar",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "url": "https://www.metropoles.com/negocios/clientes-da-xp-tem-dados-vazados-apos-acesso-nao-autorizado",
+      "termos": [
+        "dados vazados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-04-28",
+      "url": "https://www.metropoles.com/mundo/documento-da-ue-divulgado-em-marco-menciona-ameaca-de-ciberataque",
+      "termos": [
+        "ciberataque",
+        "ciberataque",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-04-28",
+      "url": "https://www.metropoles.com/mundo/nao-ha-indicio-de-ciberataque-no-apagao-que-atingiu-parte-da-europa",
+      "termos": [
+        "ciberataque",
+        "ciberataque",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-04-28",
+      "url": "https://www.metropoles.com/mundo/ciberataque-pode-ter-provocado-apagao-na-europa-diz-ministro",
+      "termos": [
+        "Ciberataque",
+        "Ciberataque",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-05-07",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/pcdf-investiga-grupo-que-extorquia-vitimas-com-dados-vazados-na-web",
+      "termos": [
+        "dados vazados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-05-07",
+      "url": "https://www.metropoles.com/brasil/energia-brasil-apagao-ataque-cibernetico",
+      "termos": [
+        "cibernético",
+        "ataque cibernético",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-05-09",
+      "url": "https://www.metropoles.com/brasil/economia-br/bc-informa-vazamento-de-dados-cadastrais-de-50-chaves-pix",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-05-14",
+      "url": "https://www.metropoles.com/brasil/fux-a-esperanca-de-zambelli-no-julgamento-sobre-invasao-hacker-ao-cnj",
+      "termos": [
+        "hacker",
+        "invasão hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-05-30",
+      "url": "https://www.metropoles.com/colunas/fabia-oliveira/pizzaria-da-mae-de-bruno-gagliasso-anuncia-falencia-apos-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-05-30",
+      "url": "https://www.metropoles.com/brasil/inss-tem-sistema-fora-do-ar-apos-suspeita-de-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-06-05",
+      "url": "https://www.metropoles.com/sao-paulo/ataque-hacker-afeta-exames-de-urgencia-e-tira-samu-do-ar-no-interior",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-06-17",
+      "url": "https://www.metropoles.com/mundo/ataque-cibernetico-de-hackers-israelenses-afeta-principal-banco-do-ira",
+      "termos": [
+        "cibernético",
+        "Ataque cibernético",
+        "",
+        "Irã"
+      ]
+    },
+    {
+      "data": "2025-06-20",
+      "url": "https://www.metropoles.com/mundo/vazamento-de-dados-expoe-bilhoes-de-senhas-da-apple-google-e-facebook",
+      "termos": [
+        "Vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-02",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-vai-investigar-ataque-hacker-que-pode-ter-desviado-r-1-bilhao",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-02",
+      "url": "https://www.metropoles.com/negocios/ataque-hacker-bilionario-deixa-clientes-de-bancos-sem-acesso-ao-pix",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-02",
+      "url": "https://www.metropoles.com/negocios/roubo-do-seculo-entenda-ataque-hacker-que-pode-ter-desviado-r-1-bi",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "url": "https://www.metropoles.com/brasil/economia-br/apos-ataque-hacker-cm-ameaca-medidas-legais-por-danos-a-reputacao",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "url": "https://www.metropoles.com/colunas/tacio-lorran/ataque-hacker-2025-governo",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "url": "https://www.metropoles.com/negocios/ataque-hacker-especialistas-alertam-para-vulnerabilidades-do-sistema",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/ataque-hacker-pf-rastreia-rombo-que-drenou-bilhoes-via-pix-em-minutos",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "url": "https://www.metropoles.com/brasil/economia-br/ataque-hacker-bc-impoe-suspensao-parcial-a-cm-e-cobra-mais-seguranca",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "url": "https://www.metropoles.com/negocios/o-que-faz-a-empresa-alvo-de-ataque-hacker-e-qual-sua-ligacao-com-o-pix",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "url": "https://www.metropoles.com/brasil/apos-ataque-hacker-bc-autoriza-cm-software-a-restabelecer-servicos",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "url": "https://www.metropoles.com/negocios/r-1-bi-r-3-bi-por-que-ataque-hacker-pode-ser-o-maior-da-historia",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "url": "https://www.metropoles.com/brasil/o-que-falta-esclarecer-sobre-ataque-hacker-a-empresa-que-atende-bancos",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/colunas/tacio-lorran/ataque-hacker-rede-social",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/colunas/tacio-lorran/ataque-hacker-auxilio",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/sao-paulo/suspeito-preso-aponta-quatro-envolvidos-em-ataque-hacker-milionario",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/negocios/roubo-bilionario-os-5-maiores-ataques-hackers-da-historia-do-brasil",
+      "termos": [
+        "hackers",
+        "ataques hackers",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/sao-paulo/ataque-hacker-insider-preso-bar",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/negocios/instituicoes-milhoes-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/negocios/invasao-da-casa-pelo-jardim-entenda-o-maior-ataque-hacker-da-historia",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/sao-paulo/ataque-hacker-bloqueio-conta",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/negocios/ataque-hacker-apos-prisao-de-suspeito-bc-nega-ligacao-com-empresa",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/sao-paulo/como-operador-de-ti-abriu-caminho-para-maior-ataque-hacker-do-pais",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/brasil/economia-br/ataque-hacker-cm-diz-que-nao-foi-origem-de-golpe-bilionario",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/negocios/suspeito-de-ataque-hacker-teria-desviado-r-541-milhoes-diz-policia",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/sao-paulo/suspeito-ataque-hacker-preso-sp",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/quem-e-o-suspeito-de-participar-do-maior-ataque-hacker-do-brasil",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/policia-prende-suspeito-de-envolvimento-no-maior-ataque-hacker-do-pais",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-05",
+      "url": "https://www.metropoles.com/sao-paulo/ataque-hacker-que-drenou-r-541-milhoes-via-pix-durou-5h-na-madrugada",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-05",
+      "url": "https://www.metropoles.com/sao-paulo/milhoes-roubados-em-ataque-hacker-foram-transferidos-para-79-pessoas",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-05",
+      "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/igreja-bola-de-neve-e-carrefour-foram-atingidos-por-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-05",
+      "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/ataque-hacker-r-541-mi-roubados-foram-transferidos-para-29-empresas",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-05",
+      "url": "https://www.metropoles.com/brasil/banco-central-suspende-tres-instituicoes-do-pix-apos-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-06",
+      "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/atingida-por-ataque-hacker-igreja-bola-de-neve-diz-nao-ter-tido-prejuizo",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-06",
+      "url": "https://www.metropoles.com/sao-paulo/ataque-hacker-fintech-cozinheiro",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-06",
+      "url": "https://www.metropoles.com/sao-paulo/banco-ataque-hacker-recuperou-pix",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-07",
+      "url": "https://www.metropoles.com/negocios/ataque-hacker-veja-quais-sao-as-instituicoes-suspensas-pelo-bc",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-08",
+      "url": "https://www.metropoles.com/sao-paulo/ataque-hacker-mula-do-trafico-tem-empresa-que-recebeu-r-45-milhoes",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-08",
+      "url": "https://www.metropoles.com/sao-paulo/ataque-hacker-fintechs-golpe",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-09",
+      "url": "https://www.metropoles.com/colunas/paulo-cappelli/presidente-do-banco-central-tera-de-esclarecer-ataque-hacker-na-camara",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-11",
+      "url": "https://www.metropoles.com/negocios/ataque-hacker-bc-reverte-suspensao-e-libera-acesso-de-empresa-ao-pix",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-14",
+      "url": "https://www.metropoles.com/colunas/ilca-maria-estevao/louis-vuitton-e-a-nova-vitima-de-ataque-hacker-entre-lojas-de-moda",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-17",
+      "url": "https://www.metropoles.com/colunas/fabio-serapiao/cibercrimes-tem-se-multiplicado-em-plataformas-como-o-discord",
+      "termos": [
+        "Cibercrimes",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-20",
+      "url": "https://www.metropoles.com/colunas/fabio-serapiao/policia-civil-paulista-monitora-702-suspeitos-de-cibercrime",
+      "termos": [
+        "cibercrime",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-21",
+      "url": "https://www.metropoles.com/negocios/microsoft-alerta-clientes-sobre-ataque-hacker-a-servidores-entenda",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-23",
+      "url": "https://www.metropoles.com/colunas/fabio-serapiao/pf-apreende-r-700-mil-desviados-por-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-27",
+      "url": "https://www.metropoles.com/negocios/allianz-ataque-hacker-afetou-cerca-de-1-milhao-de-clientes-nos-eua",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-07-28",
+      "url": "https://www.metropoles.com/mundo/russia-cancela-49-voos-apos-ataque-hacker-de-grupo-pro-ucraniano",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-08-12",
+      "url": "https://www.metropoles.com/brasil/policia-apura-invasao-ao-tjrs-e-vazamento-de-dados-de-vitima-de-abuso",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-08-30",
+      "url": "https://www.metropoles.com/brasil/ataque-hacker-atinge-empresa-que-conecta-bancos-ao-sistema-pix",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-08-31",
+      "url": "https://www.metropoles.com/brasil/hsbc-se-pronuncia-apos-ataque-hacker-que-desviou-milhoes-pelo-pix",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-09-02",
+      "url": "https://www.metropoles.com/negocios/ataque-hacker-paralisa-producao-e-vendas-da-jaguar-land-rover",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-09-03",
+      "url": "https://www.metropoles.com/negocios/novo-ataque-hackers-desviam-quase-r-5-milhoes-de-fintech",
+      "termos": [
+        "hackers",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-09-07",
+      "url": "https://www.metropoles.com/negocios/bc-emite-alerta-sobre-novo-ataque-hacker-a-instituicao-de-pagamento",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-09-14",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/ataque-hacker-pf-prende-grupo-que-drenou-bilhoes-via-pix-em-minutos",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-09-20",
+      "url": "https://www.metropoles.com/mundo/ciberataque-afeta-principais-aeroportos-europeus",
+      "termos": [
+        "Ciberataque",
+        "Ciberataque",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-09-21",
+      "url": "https://www.metropoles.com/mundo/operacoes-em-aeroportos-europeus-comecam-a-normalizar-apos-ciberataque",
+      "termos": [
+        "ciberataque",
+        "ciberataque",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-09-26",
+      "url": "https://www.metropoles.com/colunas/grande-angular/golpe-das-blusinhas-clientes-da-shein-no-brasil-tem-dados-vazados",
+      "termos": [
+        "dados vazados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-10-07",
+      "url": "https://www.metropoles.com/sao-paulo/presos-suspeitos-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-10-17",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-mira-rede-criminosa-transnacional-de-ataques-ciberneticos",
+      "termos": [
+        "cibernéticos",
+        "ataques cibernéticos",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-10-21",
+      "url": "https://www.metropoles.com/negocios/fintech-e-alvo-de-novo-ataque-hacker-criminosos-roubam-r-26-milhoes",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-10-23",
+      "url": "https://www.metropoles.com/esportes/fia-e-alvo-de-invasao-hacker-e-recebe-alerta-sobre-falha-entenda",
+      "termos": [
+        "hackers",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2025-10-30",
+      "url": "https://www.metropoles.com/distrito-federal/ataque-hacker-que-desviou-r-813-milhoes-do-pix-partiu-de-hotel-de-luxo-no-df",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-01-07",
+      "url": "https://www.metropoles.com/brasil/economia-br/bc-vira-alvo-de-ataques-virtuais-apos-liquidacao-do-banco-master",
+      "termos": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-01-15",
+      "url": "https://www.metropoles.com/esportes/supercopa-site-da-bilheteria-digital-sofre-tentativa-de-ataque-hacker-mas-servico-ja-foi-restabelecido",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-01-15",
+      "url": "https://www.metropoles.com/brasil/moraes-abre-inquerito-para-apurar-vazamento-de-dados-de-ministros",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-01-26",
+      "url": "https://www.metropoles.com/brasil/banco-do-nordeste-sofre-ataque-hacker-e-suspende-temporariamente-pix",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-06",
+      "url": "https://www.metropoles.com/distrito-federal/urgencia-emocional-pode-explicar-ataque-hacker-ao-cnj-diz-especialista",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-07",
+      "url": "https://www.metropoles.com/colunas/fabia-oliveira/elisa-sanches-desabafa-sobre-ataques-virtuais-aprendi-a-filtrar",
+      "termos": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-13",
+      "url": "https://www.metropoles.com/brasil/banco-central-comunica-vazamento-de-dados-de-chaves-pix-do-agibank",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-14",
+      "url": "https://www.metropoles.com/negocios/vazamento-de-dados-no-agibank-foi-o-21o-desde-o-lancamento-do-pix",
+      "termos": [
+        "Vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-17",
+      "url": "https://www.metropoles.com/brasil/alessandro-vieira-reage-a-acao-de-moraes-em-caso-de-vazamento-de-dados",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-17",
+      "url": "https://www.metropoles.com/brasil/receita-se-manifesta-sobre-operacao-da-pf-que-apura-vazamento-de-dados",
+      "termos": [
+        "vazamentos de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-17",
+      "url": "https://www.metropoles.com/brasil/operacao-da-pf-apura-vazamento-de-dados-de-autoridades-na-receita",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-18",
+      "url": "https://www.metropoles.com/colunas/manoela-alcantara/mp-pede-ao-tcu-que-apure-vazamentos-de-dados-de-ministros-do-stf",
+      "termos": [
+        "vazamentos de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-18",
+      "url": "https://www.metropoles.com/colunas/milena-teixeira/senado-quer-ouvir-servidores-da-receita-apos-vazamento-de-dados-no-stf",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-18",
+      "url": "https://www.metropoles.com/colunas/igor-gadelha/investigacao-sobre-vazamento-de-dados-azeda-de-vez-clima-no-stf",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-19",
+      "url": "https://www.metropoles.com/esportes/flamengo-sofre-ataque-hacker-durante-jogo-da-recopa-e-faz-alerta-veja",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-23",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/vazamento-de-dados-servidora-pede-a-moraes-acesso-a-prova-decisiva",
+      "termos": [
+        "Vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-25",
+      "url": "https://www.metropoles.com/colunas/manoela-alcantara/pf-realiza-nova-fase-contra-vazamento-de-dados-de-ministros-do-stf",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-25",
+      "url": "https://www.metropoles.com/sao-paulo/alvo-pf-lavagem-bmp-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-02-27",
+      "url": "https://www.metropoles.com/negocios/ciberataque-atinge-15-mil-medicos-com-dados-de-15-milhoes-de-pessoas",
+      "termos": [
+        "Ciberataque",
+        "Ciberataque",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-03-06",
+      "url": "https://www.metropoles.com/colunas/paulo-cappelli/mendonca-manda-pf-apurar-vazamento-de-dados-de-vorcaro",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-03-06",
+      "url": "https://www.metropoles.com/brasil/defesa-de-vorcaro-se-manifesta-sobre-suposto-vazamento-de-dados",
+      "termos": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-03-13",
+      "url": "https://www.metropoles.com/distrito-federal/morador-de-sp-e-investigado-por-ataques-virtuais-a-primeira-dama-do-df",
+      "termos": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-03-16",
+      "url": "https://www.metropoles.com/colunas/fabia-oliveira/jovem-que-expos-mensagens-de-alberto-cowboy-revela-ataques-virtuais",
+      "termos": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-03-17",
+      "url": "https://www.metropoles.com/brasil/viana-houve-tentativa-de-vazamento-de-dados-sigilosos-de-vorcaro",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-03-21",
+      "url": "https://www.metropoles.com/sao-paulo/jornalista-dados-vazados-sp",
+      "termos": [
+        "ataque digital",
+        "ataque digital",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-03-21",
+      "url": "https://www.metropoles.com/colunas/manoela-alcantara/contador-e-preso-por-ordem-de-moraes-apos-vazamento-de-dados-fiscais",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-03-23",
+      "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/o-que-se-sabe-sobre-o-ataque-hacker-que-desviou-r-100-milhoes-do-btg",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-03-27",
+      "url": "https://www.metropoles.com/mundo/diretor-do-fbi-e-alvo-de-ataque-hacker-de-grupo-ligado-ao-ira",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        "Irã"
+      ]
+    },
+    {
+      "data": "2026-04-01",
+      "url": "https://www.metropoles.com/colunas/manoela-alcantara/pf-aponta-filho-de-ex-prefeito-como-mandante-de-vazamento-de-dados",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-04-01",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-faz-nova-operacao-para-investigar-vazamento-de-dados-de-autoridades",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-04-21",
+      "url": "https://www.metropoles.com/negocios/ataque-hacker-atinge-contas-de-clientes-do-banco-rendimento",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-04-22",
+      "url": "https://www.metropoles.com/negocios/apos-ataque-hacker-banco-rendimento-diz-que-situacao-esta-normalizada",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-04-26",
+      "url": "https://www.metropoles.com/mundo/alemanha-investiga-ataque-hacker-que-atingiu-ministros",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-05-12",
+      "url": "https://www.metropoles.com/brasil/bc-alerta-falha-de-seguranca-e-vazamento-de-dados-pix-entenda",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-05-14",
+      "url": "https://www.metropoles.com/minas-gerais/espioes-de-vorcaro-defesa-de-delegada-nega-vazamento-de-dados-da-pf",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-05-21",
+      "url": "https://www.metropoles.com/brasil/inss-confirma-vazamento-de-dados-apos-falha-na-dataprev",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-05-27",
+      "url": "https://www.metropoles.com/brasil/inss-vazamento-de-dados-expos-28-milhoes-de-cpfs-98-de-falecidos",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-06-03",
+      "url": "https://www.metropoles.com/negocios/ifood-confirma-vazamento-de-dados-de-12-milhao-de-usuarios",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-06-08",
+      "url": "https://www.metropoles.com/sao-paulo/denuncia-servidores-ataque-hacker-samu",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-06-20",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/google-maps-exibe-alerta-de-alagamento-extremo-apos-suposto-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-06-23",
+      "url": "https://www.metropoles.com/colunas/andreza-matais/dados-ataques-digitais-ciberneticos-cenario-alarmante-diego-aranha",
+      "termos": [
+        "ataques digitais",
+        "ataques digitais",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-06-24",
+      "url": "https://www.metropoles.com/colunas/claudia-meireles/kate-esta-com-medo-de-fazer-acompanhamento-medico-apos-dados-vazados",
+      "termos": [
+        "dados vazados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-06-25",
+      "url": "https://www.metropoles.com/brasil/apos-invasao-hacker-governo-reformula-sistema-de-alertas-da-defesa-civil",
+      "termos": [
+        "hacker",
+        "invasão hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-06-25",
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/instituicao-financeira-e-alvo-de-ataque-hacker-com-desvio-de-r-5-milhoes",
+      "termos": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-06-29",
+      "url": "https://www.metropoles.com/brasil/defesa-civil-do-parana-envia-alerta-com-atraso-apos-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-07-15",
+      "url": "https://www.metropoles.com/brasil/stm-sofre-ataque-cibernetico-e-site-esta-fora-do-ar-ha-duas-semanas",
+      "termos": [
+        "cibernético",
+        "ataque cibernético",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-07-22",
+      "url": "https://www.metropoles.com/mundo/openai-diz-que-sua-ia-fez-ataque-hacker-por-conta-propria-sem-precedentes",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "IA",
+        ""
+      ]
+    },
+    {
+      "data": "2026-08-03",
+      "url": "https://www.metropoles.com/mundo/sistemas-de-agua-dos-eua-sao-salvos-de-ataques-hackers",
+      "termos": [
+        "hackers",
+        "ataques hackers",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-08-03",
+      "url": "https://www.metropoles.com/colunas/igor-gadelha/lulinha-pede-que-pf-e-mj-apurem-vazamento-de-dados-sigilosos",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-08-04",
+      "url": "https://www.metropoles.com/viralizou/influencer-ameaca-processar-fas-de-ariana-grande-por-vazamento-de-dados",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-08-13",
+      "url": "https://www.metropoles.com/brasil/tse-descarta-ataque-hacker-e-diz-que-missao-filiou-flavio",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-08-13",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-investiga-ataque-hacker-a-banco-com-prejuizo-de-r-180-milhoes",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-09-16",
+      "url": "https://www.metropoles.com/mundo/espanha-identifica-primeiro-ataque-cibernetico-autonomo-realizado-por-ia",
+      "termos": [
+        "cibernético",
+        "ataque cibernético",
+        "IA",
+        ""
+      ]
+    },
+    {
+      "data": "2026-09-18",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-investiga-vazamento-de-dados-que-alertou-alvos-na-vespera-de-operacao",
+      "termos": [
+        "Dados vazados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-09-19",
+      "url": "https://www.metropoles.com/mundo/eleicoes-parlamentares-na-russia-sao-alvo-de-ataque-cibernetico",
+      "termos": [
+        "cibernético",
+        "ataque cibernético",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-04",
+      "url": "https://www.metropoles.com/celebridades/apos-dados-vazados-pietra-bertolazzi-fala-do-suposto-cadastro-como-mesaria",
+      "termos": [
+        "dados vazados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-07",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-prende-integrante-de-grupo-investigado-por-ataque-hacker-e-extorsao",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-09",
+      "url": "https://www.metropoles.com/sao-paulo/ataque-hacker-faz-site-de-supermercado-exibir-fotos-de-lula-com-peruca",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-14",
+      "url": "https://www.metropoles.com/entretenimento/ancine-se-pronuncia-apos-invasao-hacker-com-ataques-a-nordestinos",
+      "termos": [
+        "hacker",
+        "invasão hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-15",
+      "url": "https://www.metropoles.com/entretenimento/servidores-cobram-investigacao-da-pf-a-ataque-hacker-contra-site-da-ancine",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-20",
+      "url": "https://www.metropoles.com/sao-paulo/ministerio-publico-de-sp-vai-apurar-vazamento-de-dados-do-smart-sampa",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-27",
+      "url": "https://www.metropoles.com/brasil/ataques-ciberneticos-a-bancos-batem-recorde-em-2026-aponta-bc",
+      "termos": [
+        "cibernéticos",
+        "Ataques cibernéticos",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-30",
+      "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/binance-emite-comunicado-para-investidores-brasileiros-apos-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-30",
+      "url": "https://www.metropoles.com/mundo/ataque-hacker-atingiu-us-63-bilhoes-em-criptomoedas-diz-binance",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-31",
+      "url": "https://www.metropoles.com/mundo/binance-diz-ter-reposto-90-dos-ativos-roubados-em-ataque-hacker-bilionario",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-10-31",
+      "url": "https://www.metropoles.com/esportes/messi-no-corinthians-clube-paulista-tira-site-do-ar-apos-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-02",
+      "url": "https://www.metropoles.com/mundo/binance-registra-retiradas-de-r-272-bilhoes-apos-roubo-em-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-02",
+      "url": "https://www.metropoles.com/mundo/ataque-cibernetico-atinge-freezers-de-supermercados-na-suecia-e-belgica",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-03",
+      "url": "https://www.metropoles.com/sao-paulo/smart-sampa-prefeitura-abre-investigacao-sobre-novo-vazamento-de-dados",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-03",
+      "url": "https://www.metropoles.com/mundo/onda-ataques-hackers-supermercados-europa",
+      "termos": [
+        "hacker",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-05",
+      "url": "https://www.metropoles.com/esportes/site-do-sao-paulo-tem-ataque-hacker-e-invasores-fazem-publicacao-homofobico",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-05",
+      "url": "https://www.metropoles.com/mundo/banco-frances-sofre-ataque-hacker-e-perde-cerca-de-r-615-milhoes",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-07",
+      "url": "https://www.metropoles.com/mundo/vice-premier-da-italia-afirma-ter-sido-alvo-de-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-09",
+      "url": "https://www.metropoles.com/mundo/franca-acusa-ira-de-ciberataque-a-supermercados-e-promete-sancoes",
+      "termos": [
+        "ciberataque",
+        "ciberataque",
+        "",
+        "Irã"
+      ]
+    },
+    {
+      "data": "2026-11-10",
+      "url": "https://www.metropoles.com/sao-paulo/pf-abre-inquerito-para-apurar-suposto-ataque-hacker-no-porto-de-santos",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-12",
+      "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/ataque-hacker-a-subsidiaria-da-caixa-expoe-dados-de-76-milhoes-de-clientes",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-12",
+      "url": "https://www.metropoles.com/sao-paulo/porto-de-santos-confirma-ter-recebido-pedido-de-resgate-apos-ataque-hacker",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "url": "https://www.metropoles.com/mundo/trump-descarta-ataque-cibernetico-em-paralisacao-de-voos-nos-eua",
+      "termos": [
+        "cibernético",
+        "ataque cibernético",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "url": "https://www.metropoles.com/brasil/tesouro-suspende-servicos-apos-ataque-hacker-vazar-chaves-pix",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "url": "https://www.metropoles.com/minas-gerais/tjmg-identifica-incidente-de-seguranca-cibernetica-e-abre-investigacao",
+      "termos": [
+        "segurança cibernética",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "url": "https://www.metropoles.com/mundo/microsoft-descarta-ataque-hacker-em-pane-global-que-derrubou-outlook",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "url": "https://www.metropoles.com/brasil/ataque-hacker-ao-tesouro-expoe-4-mil-chaves-pix-e-dados-de-30-mil-cadastros",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-15",
+      "url": "https://www.metropoles.com/brasil/ministro-fala-em-ataques-hackers-ao-sistema-do-inep-em-dia-de-enem",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-15",
+      "url": "https://www.metropoles.com/mundo/ataque-hacker-a-correios-da-franca-expoe-dados-de-22-milhoes-de-usuarios",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-16",
+      "url": "https://www.metropoles.com/minas-gerais/tjmg-confirma-vazamento-de-dados-apos-ataque-cibernetico-e-investiga-caso",
+      "termos": [
+        "vazamento de dados",
+        "ataque cibernético",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-17",
+      "url": "https://www.metropoles.com/mundo/zoom-bbc-e-hsbc-ataque-hacker-afeta-178-sites-e-rouba-criptomoedas",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-17",
+      "url": "https://www.metropoles.com/minas-gerais/ataque-hacker-prefeitura-de-bh-adia-vencimento-de-guias-ate-quinta-19-11",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-18",
+      "url": "https://www.metropoles.com/brasil/banco-do-brasil-alerta-clientes-sobre-vazamento-de-dados-pessoais",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-19",
+      "url": "https://www.metropoles.com/brasil/ifood-sofre-ataque-e-enfrenta-vazamento-de-dados-de-clientes-e-entregadores",
+      "termos": [
+        "vazamento de dados",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-19",
+      "url": "https://www.metropoles.com/mundo/ciberataque-atinge-comissao-europeia-e-compromete-dados-de-funcionarios",
+      "termos": [
+        "Ciberataque",
+        "Ciberataque",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-20",
+      "url": "https://www.metropoles.com/mundo/diretor-de-ciberseguranca-da-casa-branca-e-demitido-apos-onda-de-falhas",
+      "termos": [
+        "cibersegurança",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-21",
+      "url": "https://www.metropoles.com/mundo/trump-comenta-suposto-ataque-hacker-ao-banco-de-dados-do-fbi-nao-e-bom",
+      "termos": [
+        "hacker",
+        "ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-23",
+      "url": "https://www.metropoles.com/esportes/ataque-hacker-a-laliga-causa-vazamento-de-dados-de-clubes-e-torcedores",
+      "termos": [
+        "hacker",
+        "Ataque hacker",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-24",
+      "url": "https://www.metropoles.com/mundo/ataque-cibernetico-atinge-cia-e-agencia-de-inteligencia-dos-eua-diz-nyt",
+      "termos": [
+        "cibernético",
+        "Ataque cibernético",
+        "",
+        ""
+      ]
+    },
+    {
+      "data": "2026-11-26",
+      "url": "https://www.metropoles.com/esportes/fifa-e-alvo-de-ataque-cibernetico-e-confirma-vazamento-de-dados",
+      "termos": [
+        "cibernético",
+        "ataque cibernético",
+        "",
+        ""
+      ]
+    }
+  ],
+  "filtros": [
+    "(?:^|-)(?:ciberataques?|ciberseguranca|cibercrimes?|ataques?-(?:ciberneticos?|hackers?|digitais|digital|virtual|virtuais)|ransomware|ddos|invasao-hacker|vazamentos?-de-dados|dados-vazados|seguranca-cibernetica|guerra-cibernetica|inseguranca-digital)(?:-|$)",
+    "\\b(?:ciber\\w+|hacker[s]?|ransomware|ddos|ataques? digitais?|ataque digital|vazamentos? de dados|dados vazados|insegurança digital|segurança cibernética)\\b",
+    "\\b(?:ciberataques?|ataques? (?:cibernéticos?|hackers?|digital|digitais)|invasão hacker|ransomware|ddos)\\b"
+  ]
+}

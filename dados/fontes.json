@@ -1,0 +1,515 @@
+{
+  "links": {
+    "n25": "https://www.netscout.com/threatreport/wp-content/uploads/2025/08/NETSCOUT-DDoS-Threat-Intelligence-Report-1H-2025.pdf",
+    "n26": "https://www.netscout.com/threatreport/wp-content/uploads/2026/09/NETSCOUT-1H-2026-Threat-Report.pdf",
+    "b25": "https://spmj.com.br/press-releases/com-brasil-na-lideranca-na-america-latina-novo-relatorio-da-netscout-revela-que-ataques-ddos-dominam-cenario-digital/",
+    "b26": "https://www.netscout.com/threatreport/country/brazil/",
+    "b26fix": "https://abranet.org.br/noticias/brasil-registra-mais-de-487-mil-ataques-ddos-no-primeiro-semestre/",
+    "cert": "https://stats.cert.br/incidentes/",
+    "metro": "https://www.metropoles.com/sitemap_index.xml",
+    "wef": "https://www.weforum.org/publications/global-cybersecurity-outlook-2026/",
+    "wef25": "https://www.weforum.org/publications/global-cybersecurity-outlook-2025/appendix-methodology-2f414d0c05",
+    "wef26": "https://www.weforum.org/publications/global-cybersecurity-outlook-2026/appendix-methodology-7cc9376bbc",
+    "fig": "https://www.weforum.org/publications/global-cybersecurity-outlook-2026/3-the-trends-reshaping-cybersecurity",
+    "tic": "https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf#page=3",
+    "ucdp": "https://ucdp.uu.se/downloads/ucdpprio/ucdp-prio-acd-261-csv.zip",
+    "ucdpPub": "https://academic.oup.com/jpr/article/63/4/705/8703754",
+    "nIran": "https://www.netscout.com/threatreport/wp-content/uploads/2025/08/NETSCOUT-DDoS-Threat-Intelligence-Report-1H-2025.pdf#page=10",
+    "cf": "https://blog.cloudflare.com/ddos-threat-report-2026-h1/",
+    "dicas": "https://cartilha.cert.br/dicas-rapidas/",
+    "ia": "https://cartilha.cert.br/fasciculos/ia/fasciculo-ia-alta.pdf#page=20",
+    "bc": "https://www.bcb.gov.br/content/publicacoes/ref/202610/RELESTAB202610-refPub.pdf#page=85",
+    "mfa": "https://cartilha.cert.br/fasciculos/autenticacao/fasciculo-autenticacao-alta.pdf#page=4",
+    "tn": "https://www.infomoney.com.br/onde-investir/tesouro-suspende-sistemas-e-tira-dados-fiscais-do-ar-apos-ataque/",
+    "midr": "https://www.gov.br/mdr/pt-br/noticias-midr/regiao-sudeste-e-amazonas-liberados-para-operar-defesa-civil-alerta-de-forma-automatica",
+    "piaui": "https://www.pi.gov.br/defesa-civil-do-piaui-reforca-canais-alternativos-de-comunicacao-apos-ataque-ao-sistema-nacional-de-alertas/",
+    "min": "https://minutodaseguranca.blog.br/ataque-porto-santos-malware-investigacao-2026/",
+    "golpes": "https://bcb.gov.br/meubc/faqs/s/golpes",
+    "isac": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-de-sancao-contra-organizacao-social-por-falha-na-protecao-de-dados-de-500-mil-pacientes-de-unidades-publicas-de-saude",
+    "canis": "https://canaltech.com.br/seguranca/ataque-que-sequestrou-dados-de-500-mil-pacientes-no-brasil-entra-na-mira-da-anpd/",
+    "icn": "https://www.icnavais.com/comunicado-sobre-incidente-de-seguranca-envolvendo-dados-pessoais/",
+    "icnj": "https://jornalatual.com.br/icn-confirma-ataque-cibernetico/",
+    "fiepe": "https://fiepe.org.br/comunicado-seguranca-de-dados/",
+    "sn": "https://www.pe.senai.br/noticias/comunicado-seguranca-de-dados/",
+    "porto": "https://www.portodesantos.com.br/2026/12/10/autoridade-portuaria-de-santos-restabelece-mais-de-90-dos-sistemas-apos-incidente-cibernetico/",
+    "dig": "https://www.gov.br/gsi/pt-br/assuntos/ctir/recomendacoes/2026/recomendacao-05-2026/",
+    "ipnews": "https://ipnews.com.br/incidente-na-digitro-reacende-alerta-sobre-ataques-a-fornecedores/",
+    "hot": "https://diariodocomercio.com.br/tecnologia/invasao-hotmart-dados-pessoais/",
+    "ifood": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/11/19/informacoes-dados-ifood-expostos.ghtm",
+    "ifood1": "https://www1.folha.uol.com.br/mercado/2026/06/ifood-confirma-vazamento-de-dados-de-12-milhao-de-usuarios.shtml",
+    "ifolha": "https://c-level.folha.uol.com.br/negocios/2026/11/ifood-informa-vazamento-de-dados-de-clientes-entregadores-e-restaurantes.shtml",
+    "bb": "https://www.metropoles.com/brasil/banco-do-brasil-alerta-clientes-sobre-vazamento-de-dados-pessoais",
+    "cvp": "https://www.caixavidaeprevidencia.com.br/seguranca",
+    "anpd": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/%40%40display-file/file#page=37",
+    "php": "https://www.gov.br/gestao/pt-br/assuntos/editoria-defeso-eleitoral/nota-sobre-falha-global-na-linguagem-de-programacao-php/",
+    "foodod": "https://olhardigital.com.br/2026/06/03/seguranca/ifood-informa-vazamento-de-dados-mas-de-apenas-2-dos-usuarios/",
+    "btg": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/btg-pactual-retoma-pix-apos-ataque-hacker-que-desviou-r-100-milhoes",
+    "caixa": "https://economia.uol.com.br/noticias/redacao/2026/12/11/ataque-hacker-a-caixa-desviou-cerca-de-r-140-milhoes-via-pix.ghtm",
+    "sbt": "https://sbtnews.sbt.com.br/noticia/policia/hackers-acessam-dados-do-hospital-albert-einstein-em-ataque-cibernetico",
+    "ein": "https://sbtnews.sbt.com.br/noticia/saude/einstein-diz-que-ataque-hacker-acessou-dados-de-pacientes",
+    "sbtp": "https://sbtnews.sbt.com.br/noticia/brasil/porto-de-santos-confirma-que-sofreu-ataque-hacker",
+    "tecm": "https://www.tecmundo.com.br/seguranca/410159-banco-do-nordeste-e-alvo-de-ataque-hacker-e-suspende-pix.htm",
+    "con": "https://convergenciadigital.com.br/mercado/trinta-dias-depois-do-ataque-hacker-porto-de-santos-nao-confirma-se-houve-vazamento-de-dados/",
+    "r7": "https://noticias.r7.com/brasilia/caixa-vida-e-previdencia-identifica-vazamento-de-dados-de-76-milhoes-de-clientes-12112026/",
+    "can": "https://canaltech.com.br/seguranca/ifood-sofre-ataque-hacker-e-expoe-dados-de-clientes-e-entregadores-veja-o-que-vazou/",
+    "ciso": "https://www.cisoadvisor.com.br/einstein-confirma-ocorrencia-de-incidente/",
+    "ti": "https://tiinside.com.br/27/01/2026/banco-do-nordeste-interrompe-servico-de-pix-devido-a-ataque-hacker/",
+    "folha": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/einstein-confirma-segundo-ataque-hacker-em-dois-meses-com-acesso-a-dados-de-pacientes.shtml",
+    "tecblog": "https://tecnoblog.net/noticias/btg-pactual-sofre-ataque-hacker-que-teria-desviado-r-100-milhoes/",
+    "cwp": "https://www.computerweekly.com/br/noticias/366654914/Onda-de-ataques-hackers-expoe-vulnerabilidade-digital-no-Brasil",
+    "hack": "https://hackalerta.com/artigo/btg-pactual-ataque-hacker-pix-2026-03-22",
+    "guia": "https://guiadeti.com.br/noticias/relato-desvio-r-140-milhoes-caixa-ataque-cibernetico/",
+    "est": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/11/12/caixa-seguridade-informa-incidente-cibernetico-na-caixa-vida-e-previdencia-em-611.amp.htm",
+    "g1": "https://g1.globo.com/tecnologia/noticia/2026/11/19/ifood-sofre-invasao-que-expoe-dados-de-clientes-entregadores-e-representantes-de-restaurantes.ghtml",
+    "g1p": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/porto-de-santos-reconstroi-ambiente-digital-apos-ataque-hacker-e-sugere-centro-nacional-para-portos.ghtml",
+    "g1e": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/einstein-e-alvo-de-novo-ataque-hacker-e-confirma-acesso-indevido-a-dados-pessoais-e-de-saude.ghtml",
+    "valor": "https://valor.globo.com/financas/noticia/2026/12/01/pf-deflagra-operao-contra-ataques-cibernticos-coordenados-a-instituies-financeiras.ghtml",
+    "it": "https://itforum.com.br/noticias/ataque-cibernetico-hospital-einstein/",
+    "globo": "https://oglobo.globo.com/economia/noticia/2026/12/12/jet2-se-junta-a-ryanair-ao-alertar-sobre-vazamento-de-dados-de-passageiros-causado-por-terceiros.ghtml",
+    "portal": "https://www.pe.senai.br/noticias/comunicado-seguranca-de-dados/",
+    "br": "https://www.metropoles.com/brasil/ataques-ciberneticos-a-bancos-batem-recorde-em-2026-aponta-bc",
+    "isac2": "https://dataprivacy.com.br/caso-isac-do-sequestro-de-dados-sensiveis-a-fiscalizacao-da-anpd/",
+    "iftec": "https://tecnoblog.net/noticias/ifood-confirma-vazamento-de-dados-de-12-milhao-de-usuarios/",
+    "ifhack": "https://hackalerta.com/artigo/ifood-confirma-vazamento-dados-nega-exposicao-43-milhoes",
+    "bnb": "https://ri.bnb.gov.br/documents/45843/9101566/26.01.2026%2B-%2BIncidente%2Bde%2BSeguran%C3%A7a%2BCibern%C3%A9tica.pdf/f990c68a-4a18-7129-2074-167a75531227?t=1769467072976&version=1.0#page=1",
+    "bnb2": "https://www.bnb.gov.br/web/guest/imprensa/noticias/-/asset_publisher/QGdgGhxvRtMv/content/banco-do-nordeste-adota-medidas-de-seguran%C3%A7a-para-os-seus-canais-digitais/44540",
+    "btgod": "https://olhardigital.com.br/2026/03/23/pro/btg-retoma-operacao-do-pix-apos-ataque-hacker/",
+    "brr": "https://www.cisoadvisor.com.br/banco-rendimento-atingido-em-ataque-segundo-portal-de-midia/",
+    "brest": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/04/22/banco-rendimento-e-alvo-de-ataque-cibernetico-mas-diz-ter-normalizado-servicos.amp.htm",
+    "bbf": "https://c-level.folha.uol.com.br/financas/2026/11/banco-do-brasil-notifica-clientes-sobre-vazamentos-de-dados-veja-cuidados.shtml",
+    "cvpag": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caixa-seguridade-informa-ataque-cibernetico-e-vazamento-de-dados",
+    "hot2": "https://oreporter.com/tecnologia/hotmart-acesso-nao-autorizado-dados-pessoais-usuarios",
+    "pr": "https://www.justica.pr.gov.br/Noticia/Nota-oficial-Misantropia",
+    "alerta": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-06/sistema-da-defesa-civil-e-suspenso-apos-invasao-e-disparo-falso",
+    "atraso": "https://www.metropoles.com/brasil/defesa-civil-do-parana-envia-alerta-com-atraso-apos-ataque-hacker",
+    "tesouro": "https://www.gov.br/tesouronacional/pt-br/noticias/nota-a-imprensa-2",
+    "upa": "https://www.cuiaba.mt.gov.br/noticias/upas-de-cuiaba-mantem-atendimentos-mas-operam-com-fichas-manuais-por-medida",
+    "upaj": "https://www.gazetadigital.com.br/editorias/cidades/hackers-atacam-sistemas-se-secretaria-e-upas-funcionam-com-fichas-manuais/864325",
+    "ein2": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/10/novo-ataque-hacker-acessa-dados-de-saude-e-religiao-no-einstein.ghtm",
+    "cvi": "https://www1.folha.uol.com.br/mercado/2026/11/caixa-seguridade-informa-vazamento-de-dados-de-76-milhoes-de-clientes.shtml",
+    "r7p": "https://noticias.r7.com/jr-na-tv/video/porto-de-santos-ainda-tenta-restabelecer-sistemas-apos-ataque-hacker-11122026/",
+    "fgc": "https://fgc.org.br/comunicado",
+    "fgc2": "https://convergenciadigital.com.br/mercado/fundo-garantidor-de-creditos-sofre-invasao-hacker-dados-foram-vazados/",
+    "pf": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-ataques-ciberneticos-a-instituicoes-financeiras",
+    "bne": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/banco-do-nordeste-suspende-pix-apos-sofrer-ataque-hacker",
+    "pe": "https://ielpe.org.br/noticias/comunicado-seguranca-de-dados/",
+    "conei": "https://convergenciadigital.com.br/mercado/hospital-israelita-albert-einstein-sofre-segundo-ataque-hacker-em-60-dias/",
+    "sbtres": "https://sbtnews.sbt.com.br/noticia/brasil/de-bancos-ao-i-food-relembre-ciberataques-de-2026",
+    "bnc": "https://www.cisoadvisor.com.br/banco-do-nordeste-sofre-invasao-no-sistema-pix/",
+    "gsi": "https://www.gov.br/gsi/pt-br/assuntos/ctir/recomendacoes/2026/recomendacao-21-2026/"
+  },
+  "recortes": [
+    [
+      "g1",
+      "g1",
+      "19/11/2026",
+      "https://g1.globo.com/tecnologia/noticia/2026/11/19/ifood-sofre-invasao-que-expoe-dados-de-clientes-entregadores-e-representantes-de-restaurantes.ghtml",
+      [
+        [
+          48,
+          76
+        ],
+        [
+          390,
+          208
+        ]
+      ],
+      "Em 19/11, o iFood comunicou acesso indevido a informações de clientes, entregadores e representantes de restaurantes. A ANPD confirmou ter recebido a comunicação.",
+      "ifood"
+    ],
+    [
+      "sbt",
+      "SBT News",
+      "09/12/2026",
+      "https://sbtnews.sbt.com.br/noticia/policia/hackers-acessam-dados-do-hospital-albert-einstein-em-ataque-cibernetico",
+      [
+        [
+          0,
+          108
+        ],
+        [
+          603,
+          161
+        ]
+      ],
+      "Na nota de 09/12, o hospital confirmou obtenção indevida de documentos de atendimento, incluindo prescrições, além de dados de cursos e processos seletivos.",
+      "ein2"
+    ],
+    [
+      "canis",
+      "Canaltech",
+      "08/07/2026",
+      "https://canaltech.com.br/seguranca/ataque-que-sequestrou-dados-de-500-mil-pacientes-no-brasil-entra-na-mira-da-anpd/",
+      [
+        [
+          98,
+          227
+        ]
+      ],
+      "A ANPD informou que houve exposição de dados sensíveis e anunciou processo sobre a proteção de informações de 500 mil pacientes. O ISAC negou vazamento e interrupção dos atendimentos.",
+      "isac"
+    ],
+    [
+      "g1p",
+      "g1 Santos",
+      "10/12/2026",
+      "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/porto-de-santos-reconstroi-ambiente-digital-apos-ataque-hacker-e-sugere-centro-nacional-para-portos.ghtml",
+      [
+        [
+          48,
+          76
+        ],
+        [
+          390,
+          208
+        ]
+      ],
+      "A administração recorreu à contingência. As operações de movimentação de cargas continuaram. Em 07/12, ainda havia incerteza na cobertura sobre possível vazamento.",
+      "porto"
+    ],
+    [
+      "fiepe",
+      "FIEPE · comunicado",
+      "28/04/2026",
+      "https://fiepe.org.br/comunicado-seguranca-de-dados/",
+      [
+        [
+          0,
+          77
+        ],
+        [
+          195,
+          417
+        ]
+      ],
+      "O ataque de ransomware afetou o sistema regional que reúne SESI/PE, SENAI/PE, FIEPE e IEL/PE. Em abril, as entidades confirmaram acesso a parte dos dados pessoais.",
+      "sn"
+    ],
+    [
+      "ipnews",
+      "IPNews",
+      "03/06/2026",
+      "https://ipnews.com.br/incidente-na-digitro-reacende-alerta-sobre-ataques-a-fornecedores/",
+      [
+        [
+          49,
+          53
+        ],
+        [
+          110,
+          284
+        ]
+      ],
+      "O centro de resposta a incidentes do governo informou o vazamento de arquivos internos da empresa. Em junho, a empresa disse que investigava possíveis impactos sobre dados pessoais.",
+      "dig"
+    ],
+    [
+      "icnj",
+      "Jornal Atual",
+      "14/08/2026",
+      "https://jornalatual.com.br/icn-confirma-ataque-cibernetico/",
+      [
+        [
+          0,
+          79
+        ],
+        [
+          355,
+          153
+        ]
+      ],
+      "No primeiro relato a empresa ainda não tinha identificado vazamento. A nota de 23/11 atualizou o que se sabia em agosto.",
+      "icn"
+    ],
+    [
+      "icn",
+      "ICN · comunicado",
+      "23/11/2026",
+      "https://www.icnavais.com/comunicado-sobre-incidente-de-seguranca-envolvendo-dados-pessoais/",
+      [
+        [
+          0,
+          158
+        ],
+        [
+          297,
+          126
+        ]
+      ],
+      "Em agosto, a empresa ainda não havia identificado vazamento. Em 05/10, soube do impacto em dados pessoais. O comunicado de 23/11 confirmou acesso a parte dos dados de funcionários, parceiros e prestadores.",
+      "icnj"
+    ],
+    [
+      "hot",
+      "Diário do Comércio",
+      "13/11/2026",
+      "https://diariodocomercio.com.br/tecnologia/invasao-hotmart-dados-pessoais/",
+      [
+        [
+          0,
+          71
+        ],
+        [
+          434,
+          216
+        ]
+      ],
+      "Em novembro, a Hotmart comunicou a usuários que terceiros acessaram dados pessoais. O Diário do Comércio teve acesso a uma das notificações.",
+      "hot2"
+    ],
+    [
+      "r7",
+      "R7",
+      "12/11/2026",
+      "https://noticias.r7.com/brasilia/caixa-vida-e-previdencia-identifica-vazamento-de-dados-de-76-milhoes-de-clientes-12112026/",
+      [
+        [
+          0,
+          130
+        ],
+        [
+          258,
+          256
+        ]
+      ],
+      "A Caixa Seguridade comunicou a cópia indevida de dados de 7,6 milhões de clientes ativos da CVP. Ex-clientes também foram afetados, sem total divulgado na nota.",
+      "cvp"
+    ],
+    [
+      "bb",
+      "Metrópoles",
+      "18/11/2026",
+      "https://www.metropoles.com/brasil/banco-do-brasil-alerta-clientes-sobre-vazamento-de-dados-pessoais",
+      [
+        [
+          0,
+          72
+        ],
+        [
+          149,
+          268
+        ]
+      ],
+      "O BB informou ter detectado consultas indevidas a dados cadastrais. A comunicação aos clientes repercutiu em 18/11.",
+      "bbf"
+    ],
+    [
+      "ti",
+      "TI Inside",
+      "27/01/2026",
+      "https://tiinside.com.br/27/01/2026/banco-do-nordeste-interrompe-servico-de-pix-devido-a-ataque-hacker/",
+      [
+        [
+          62,
+          75
+        ],
+        [
+          214,
+          204
+        ]
+      ],
+      "O BNB suspendeu temporariamente o Pix após um incidente. Na comunicação inicial, informou que não identificou perdas nas contas dos clientes.",
+      "bnb"
+    ],
+    [
+      "br",
+      "Metrópoles",
+      "27/10/2026",
+      "https://www.metropoles.com/brasil/ataques-ciberneticos-a-bancos-batem-recorde-em-2026-aponta-bc",
+      [
+        [
+          0,
+          78
+        ],
+        [
+          145,
+          240
+        ]
+      ],
+      "O Banco Central registrou 99 incidentes até setembro de 2026. O aumento da detecção e da comunicação também influencia a série.",
+      "bc"
+    ],
+    [
+      "valor",
+      "Valor Econômico",
+      "01/12/2026",
+      "https://valor.globo.com/financas/noticia/2026/12/01/pf-deflagra-operao-contra-ataques-cibernticos-coordenados-a-instituies-financeiras.ghtml",
+      [
+        [
+          43,
+          58
+        ],
+        [
+          633,
+          306
+        ]
+      ],
+      "A Polícia Federal anunciou uma operação sobre suspeitas de ataques coordenados contra instituições financeiras brasileiras.",
+      "pf"
+    ],
+    [
+      "convergencia",
+      "Convergência Digital",
+      "07/12/2026",
+      "https://convergenciadigital.com.br/mercado/trinta-dias-depois-do-ataque-hacker-porto-de-santos-nao-confirma-se-houve-vazamento-de-dados/",
+      [
+        [
+          0,
+          80
+        ],
+        [
+          160,
+          274
+        ]
+      ],
+      "Em 07/12 ainda havia dúvida. Três dias depois, a APS informou que não houve perda nem vazamento de dados.",
+      "porto"
+    ],
+    [
+      "ein",
+      "SBT News",
+      "08/10/2026",
+      "https://sbtnews.sbt.com.br/noticia/saude/einstein-diz-que-ataque-hacker-acessou-dados-de-pacientes",
+      [
+        [
+          0,
+          108
+        ],
+        [
+          605,
+          160
+        ]
+      ],
+      "O hospital confirmou em outubro a obtenção indevida de informações de pacientes, inclusive documentos de saúde. A data da primeira suspeita não fixa o início da invasão.",
+      "ciso"
+    ],
+    [
+      12,
+      "Abranet",
+      "19/10/2026",
+      "https://abranet.org.br/noticias/brasil-registra-mais-de-487-mil-ataques-ddos-no-primeiro-semestre/",
+      [
+        [
+          0,
+          366
+        ]
+      ],
+      "O Brasil foi alvo de 487.415 ataques DDoS entre janeiro e junho. A comparação com o mesmo semestre de 2025 mostra queda.",
+      "b26"
+    ],
+    [
+      0,
+      "InfoMoney · Agência O Globo",
+      "13/11/2026",
+      "https://www.infomoney.com.br/onde-investir/tesouro-suspende-sistemas-e-tira-dados-fiscais-do-ar-apos-ataque/",
+      [
+        [
+          0,
+          100
+        ],
+        [
+          285,
+          305
+        ]
+      ],
+      "O Tesouro identificou o acesso em 4/11. A nota de 13/11, atualizada em 18/11, cita cerca de 30 mil cadastros e uma base com 4 mil chaves Pix. Não se sabe quantas pessoas distintas foram afetadas.",
+      "tesouro"
+    ],
+    [
+      2,
+      "Agência Brasil",
+      "20/06/2026",
+      "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-06/sistema-da-defesa-civil-e-suspenso-apos-invasao-e-disparo-falso",
+      [
+        [
+          0,
+          402
+        ]
+      ],
+      "Um alerta falso levou à suspensão preventiva da plataforma nacional. A Defesa Civil do Piauí reforçou canais alternativos.",
+      "piaui"
+    ],
+    [
+      3,
+      "Metrópoles",
+      "29/06/2026",
+      "https://www.metropoles.com/brasil/defesa-civil-do-parana-envia-alerta-com-atraso-apos-ataque-hacker",
+      [
+        [
+          0,
+          73
+        ],
+        [
+          148,
+          270
+        ]
+      ],
+      "Em Foz do Iguaçu, o aviso chegou após a chuva, segundo a reportagem. Em 24/07, o Ministério confirmou a retomada automática no Sudeste e no Amazonas. A nota não dá uma data para o Paraná.",
+      "midr"
+    ],
+    [
+      10,
+      "InfoMoney · Reuters",
+      "01/03/2026",
+      "https://www.infomoney.com.br/mundo/hackers-atacam-aplicativos-e-sites-iranianos-apos-ataques-dos-eua-e-israel/",
+      [
+        [
+          0,
+          102
+        ],
+        [
+          285,
+          327
+        ]
+      ],
+      "A Reuters registrou operações digitais no início da guerra. A Cloudflare observou mudanças no perfil dos alvos durante o período. Nenhuma das fontes quantifica um efeito no Brasil.",
+      "cf"
+    ],
+    [
+      11,
+      "Metrópoles",
+      "23/11/2026",
+      "https://www.metropoles.com/minas-gerais/procon-mineiro-alerta-para-golpes-com-ia-na-black-friday-veja-dicas",
+      [
+        [
+          0,
+          74
+        ],
+        [
+          175,
+          283
+        ]
+      ],
+      "O alerta do Procon de Minas trata de fraudes com conteúdo sintético. A cartilha do CERT.br orienta conferir o crédito no aplicativo da conta.",
+      "ia"
+    ],
+    [
+      6,
+      "Gazeta Digital",
+      "03/11/2026",
+      "https://www.gazetadigital.com.br/editorias/cidades/hackers-atacam-sistemas-se-secretaria-e-upas-funcionam-com-fichas-manuais/864325",
+      [
+        [
+          59,
+          130
+        ],
+        [
+          442,
+          178
+        ]
+      ],
+      "A prefeitura de Cuiabá confirmou que equipes abriram fichas à mão e mantiveram o atendimento. A reportagem fala em tentativa. A nota não confirma invasão.",
+      "upa"
+    ]
+  ],
+  "ddos": {
+    "Mundo": [
+      8062971,
+      9146021
+    ],
+    "Brasil": [
+      550550,
+      487415
+    ]
+  }
+}

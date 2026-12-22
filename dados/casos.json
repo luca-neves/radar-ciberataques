@@ -1,0 +1,689 @@
+{
+  "casos": [
+    {
+      "data": "2026-01-26",
+      "nome": "Banco do Nordeste",
+      "setor": "Finanças",
+      "status": "Serviço afetado",
+      "marco": "26/01 · nota do banco",
+      "fato": "O BNB suspendeu temporariamente o Pix após um incidente. Na comunicação inicial, informou que não identificou perdas nas contas dos clientes.",
+      "limite": "A restrição de novembro foi outro episódio.",
+      "fontes": [
+        [
+          "bnb",
+          "BNB · comunicado"
+        ],
+        [
+          "tecm",
+          "TecMundo"
+        ],
+        [
+          "ti",
+          "TI Inside"
+        ],
+        [
+          "bne",
+          "Agência Brasil"
+        ]
+      ],
+      "fotos": [
+        11
+      ]
+    },
+    {
+      "data": "2026-03-10",
+      "nome": "Sistema FIEPE · Pernambuco",
+      "setor": "Indústria",
+      "status": "Acesso confirmado",
+      "marco": "10/03 · incidente",
+      "fato": "O ataque de ransomware afetou o sistema regional que reúne SESI/PE, SENAI/PE, FIEPE e IEL/PE. Em abril, as entidades confirmaram acesso a parte dos dados pessoais.",
+      "limite": "Um episódio compartilhado. A atualização de 28/04 não encontrou evidência de divulgação generalizada.",
+      "fontes": [
+        [
+          "sn",
+          "SENAI/PE · 07/04"
+        ],
+        [
+          "fiepe",
+          "FIEPE · 28/04"
+        ],
+        [
+          "pe",
+          "IEL/PE · atualização"
+        ]
+      ],
+      "fotos": [
+        4
+      ]
+    },
+    {
+      "data": "2026-03-22",
+      "nome": "BTG Pactual",
+      "setor": "Finanças",
+      "status": "Serviço afetado",
+      "marco": "22/03 · suspensão do Pix",
+      "fato": "Após identificar movimentações atípicas, o banco interrompeu o Pix e começou a retomada em 23/03. O BC situou o incidente no banco.",
+      "limite": "A estimativa inicial de R$ 100 milhões divulgada na imprensa não mede a perda líquida. O BTG negou acesso a contas e exposição de dados de clientes.",
+      "fontes": [
+        [
+          "btg",
+          "Agência Brasil"
+        ],
+        [
+          "btgod",
+          "Olhar Digital"
+        ],
+        [
+          "tecblog",
+          "Tecnoblog"
+        ],
+        [
+          "hack",
+          "Hack Alerta"
+        ]
+      ],
+      "fotos": []
+    },
+    {
+      "data": "2026-04-21",
+      "nome": "Banco Rendimento",
+      "setor": "Finanças",
+      "status": "Serviço afetado",
+      "marco": "21/04 · incidente",
+      "fato": "Segundo o banco, o ataque atingiu canais de atendimento e algumas contas. Em 22/04, informou ter normalizado os serviços.",
+      "limite": "As notas consultadas não informam quantas contas ou o valor envolvido.",
+      "fontes": [
+        [
+          "brr",
+          "CISO Advisor · nota do banco"
+        ],
+        [
+          "brest",
+          "Estadão Conteúdo via UOL"
+        ]
+      ],
+      "fotos": []
+    },
+    {
+      "data": "2026-05-21",
+      "nome": "Dígitro Tecnologia",
+      "setor": "Tecnologia",
+      "status": "Exposição confirmada",
+      "marco": "21/05 · alerta do CTIR Gov",
+      "fato": "O centro de resposta a incidentes do governo informou o vazamento de arquivos internos da empresa. Em junho, a empresa disse que investigava possíveis impactos sobre dados pessoais.",
+      "limite": "A data é a do alerta. A exposição no fornecedor não comprova invasões às redes de seus clientes.",
+      "fontes": [
+        [
+          "dig",
+          "CTIR Gov · 21/05"
+        ],
+        [
+          "ipnews",
+          "IPNews · 03/06"
+        ]
+      ],
+      "fotos": [
+        5
+      ]
+    },
+    {
+      "data": "2026-06-03",
+      "nome": "iFood · primeira divulgação",
+      "setor": "Plataformas",
+      "status": "Fato de 2025",
+      "marco": "Dezembro de 2025 · incidente",
+      "fato": "Em junho, a empresa confirmou um incidente anterior que atingiu cerca de 1,2 milhão de perfis. Contestou a estimativa de 43 milhões que circulava na época.",
+      "limite": "O número pertence ao episódio de 2025. O caso comunicado em novembro de 2026 tem outro alcance.",
+      "fontes": [
+        [
+          "ifood1",
+          "Folha de S.Paulo"
+        ],
+        [
+          "iftec",
+          "Tecnoblog"
+        ],
+        [
+          "foodod",
+          "Olhar Digital"
+        ],
+        [
+          "ifhack",
+          "Hack Alerta"
+        ]
+      ],
+      "fotos": []
+    },
+    {
+      "data": "2026-06-20",
+      "nome": "Defesa Civil Alerta",
+      "setor": "Serviço público",
+      "status": "Serviço afetado",
+      "marco": "20/06 · alerta falso",
+      "fato": "Uma invasão provocou o envio indevido de um alerta extremo. A plataforma nacional foi suspensa preventivamente. Em 28/06, um alerta de chuva chegou depois do temporal em Foz do Iguaçu.",
+      "limite": "A reportagem sobre o atraso descreve uma consequência. Contá-la como outra invasão duplicaria o episódio.",
+      "fontes": [
+        [
+          "pr",
+          "Governo do Paraná"
+        ],
+        [
+          "alerta",
+          "Agência Brasil"
+        ],
+        [
+          "atraso",
+          "Metrópoles"
+        ]
+      ],
+      "fotos": [
+        18,
+        19
+      ]
+    },
+    {
+      "data": "2026-07-08",
+      "nome": "Instituto Saúde e Cidadania · ISAC",
+      "setor": "Saúde",
+      "status": "Fato de 2025",
+      "marco": "Janeiro de 2025 · incidente",
+      "fato": "A ANPD informou que houve exposição de dados sensíveis e anunciou processo sobre a proteção de informações de 500 mil pacientes. O ISAC negou vazamento e interrupção dos atendimentos.",
+      "limite": "Os 500 mil pacientes são o universo investigado. O processo não estabelece que todos os dados foram publicados nem equivale a uma punição definitiva.",
+      "fontes": [
+        [
+          "isac",
+          "ANPD · abertura do processo"
+        ],
+        [
+          "canis",
+          "Canaltech · resposta do ISAC"
+        ],
+        [
+          "isac2",
+          "Data Privacy · cronologia"
+        ]
+      ],
+      "fotos": [
+        2
+      ]
+    },
+    {
+      "data": "2026-08-10",
+      "nome": "Itaguaí Construções Navais · ICN",
+      "setor": "Indústria",
+      "status": "Acesso confirmado",
+      "marco": "09 e 10/08 · ataque, nota em 23/11",
+      "fato": "Em agosto, a empresa ainda não havia identificado vazamento. Em 05/10, soube do impacto em dados pessoais. O comunicado de 23/11 confirmou acesso a parte dos dados de funcionários, parceiros e prestadores.",
+      "limite": "A empresa disse que não havia evidência de uso indevido. A atualização de novembro se refere ao ataque de agosto.",
+      "fontes": [
+        [
+          "icnj",
+          "Jornal Atual · agosto"
+        ],
+        [
+          "icn",
+          "ICN · 23/11"
+        ]
+      ],
+      "fotos": [
+        6,
+        7
+      ]
+    },
+    {
+      "data": "2026-10-08",
+      "nome": "Hospital Albert Einstein · outubro",
+      "setor": "Saúde",
+      "status": "Acesso confirmado",
+      "marco": "04/08 · suspeita inicial",
+      "fato": "O hospital confirmou em outubro a obtenção indevida de informações de pacientes, inclusive documentos de saúde. A data da primeira suspeita não fixa o início da invasão.",
+      "limite": "Na ocasião, o hospital informou não ter identificado divulgação ou uso indevido. A nova comunicação de dezembro está em outra ficha.",
+      "fontes": [
+        [
+          "ein",
+          "SBT News"
+        ],
+        [
+          "ciso",
+          "CISO Advisor · nota integral"
+        ]
+      ],
+      "fotos": [
+        15
+      ]
+    },
+    {
+      "data": "2026-10-22",
+      "nome": "PHP e sistemas do governo federal",
+      "setor": "Tecnologia",
+      "status": "Medida preventiva",
+      "marco": "21/10 · identificação da falha",
+      "fato": "O governo comunicou a falha de segurança e informou a retirada preventiva do Sistema Eletrônico de Informações, o SEI.",
+      "limite": "Uma vulnerabilidade gera exposição ao risco. A indisponibilidade preventiva não demonstra que houve invasão do SEI.",
+      "fontes": [
+        [
+          "php",
+          "Ministério da Gestão · 22/10"
+        ],
+        [
+          "gsi",
+          "CTIR Gov · recomendação"
+        ]
+      ],
+      "fotos": []
+    },
+    {
+      "data": "2026-11-03",
+      "nome": "UPAs de Cuiabá",
+      "setor": "Saúde",
+      "status": "Medida preventiva",
+      "marco": "03/11 · comunicação municipal",
+      "fato": "A prefeitura isolou parte da rede. As equipes de pronto atendimento voltaram a preencher fichas à mão e mantiveram o atendimento.",
+      "limite": "A reportagem mencionou tentativa de ataque. A comunicação municipal confirma a precaução e o efeito no serviço.",
+      "fontes": [
+        [
+          "upa",
+          "Prefeitura de Cuiabá"
+        ],
+        [
+          "upaj",
+          "Gazeta Digital"
+        ]
+      ],
+      "fotos": [
+        22
+      ]
+    },
+    {
+      "data": "2026-11-05",
+      "nome": "Fundo Garantidor de Créditos · FGC",
+      "setor": "Finanças",
+      "status": "Acesso confirmado",
+      "marco": "26/10 · identificação da suspeita",
+      "fato": "O FGC confirmou acesso não autorizado a dados pessoais em processos internos de pagamento de garantias.",
+      "limite": "Na atualização de 05/11, o fundo ainda apurava se houve cópia. Informou não ter identificado divulgação, uso indevido ou perda financeira.",
+      "fontes": [
+        [
+          "fgc",
+          "FGC · comunicado"
+        ],
+        [
+          "fgc2",
+          "Convergência Digital"
+        ],
+        [
+          "cwp",
+          "Computer Weekly Brasil"
+        ]
+      ],
+      "fotos": []
+    },
+    {
+      "data": "2026-11-06",
+      "nome": "Autoridade Portuária de Santos · APS",
+      "setor": "Infraestrutura",
+      "status": "Serviço afetado",
+      "marco": "06/11 · ataque, balanço em 10/12",
+      "fato": "A administração recorreu à contingência. As operações de movimentação de cargas continuaram. Em 07/12, ainda havia incerteza na cobertura sobre possível vazamento.",
+      "limite": "Em 10/12, a APS informou ter restabelecido mais de 90% dos sistemas e declarou que não houve perda ou vazamento de dados.",
+      "fontes": [
+        [
+          "sbtp",
+          "SBT News"
+        ],
+        [
+          "min",
+          "Minuto da Segurança"
+        ],
+        [
+          "con",
+          "Convergência Digital · 07/12"
+        ],
+        [
+          "porto",
+          "APS · balanço de 10/12"
+        ],
+        [
+          "g1p",
+          "g1 Santos"
+        ],
+        [
+          "r7p",
+          "Jornal da Record"
+        ]
+      ],
+      "fotos": [
+        3,
+        14
+      ]
+    },
+    {
+      "data": "2026-11-12",
+      "nome": "Caixa Vida e Previdência · CVP",
+      "setor": "Finanças",
+      "status": "Exposição confirmada",
+      "marco": "06/11 · ataque",
+      "fato": "A Caixa Seguridade comunicou a cópia indevida de dados de 7,6 milhões de clientes ativos da CVP. Ex-clientes também foram afetados, sem total divulgado na nota.",
+      "limite": "O caso envolve a empresa de seguros e previdência. A notícia sobre uma conta interna da Caixa Econômica em dezembro é separada.",
+      "fontes": [
+        [
+          "cvp",
+          "CVP · comunicado"
+        ],
+        [
+          "cvpag",
+          "Agência Brasil"
+        ],
+        [
+          "cvi",
+          "Folha de S.Paulo"
+        ],
+        [
+          "r7",
+          "R7"
+        ],
+        [
+          "est",
+          "Estadão Conteúdo via UOL"
+        ]
+      ],
+      "fotos": [
+        9
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "nome": "Hotmart",
+      "setor": "Plataformas",
+      "status": "Acesso confirmado",
+      "marco": "12/10 · ciência da empresa",
+      "fato": "Em novembro, a Hotmart comunicou a usuários que terceiros acessaram dados pessoais. O Diário do Comércio teve acesso a uma das notificações.",
+      "limite": "A empresa informou não ter havido movimentação indevida de valores. O total de pessoas atingidas não foi confirmado nas fontes consultadas.",
+      "fontes": [
+        [
+          "hot",
+          "Diário do Comércio"
+        ],
+        [
+          "hot2",
+          "O Repórter"
+        ]
+      ],
+      "fotos": [
+        8
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "nome": "Tesouro Nacional",
+      "setor": "Serviço público",
+      "status": "Acesso confirmado",
+      "marco": "04/11 · identificação",
+      "fato": "O Tesouro comunicou o incidente em 13/11. A nota atualizada em 18/11 menciona cerca de 30 mil cadastros do e-Serviços e uma base com cerca de 4 mil chaves Pix. Parte das consultas ficou indisponível.",
+      "limite": "Cadastros e chaves podem pertencer às mesmas pessoas. O órgão informou que não houve impacto financeiro.",
+      "fontes": [
+        [
+          "tesouro",
+          "Tesouro Nacional"
+        ],
+        [
+          "tn",
+          "Agência O Globo via InfoMoney"
+        ]
+      ],
+      "fotos": [
+        17
+      ]
+    },
+    {
+      "data": "2026-11-18",
+      "nome": "Banco do Brasil",
+      "setor": "Finanças",
+      "status": "Acesso confirmado",
+      "marco": "12/11 · detecção",
+      "fato": "O BB informou ter detectado consultas indevidas a dados cadastrais. A comunicação aos clientes repercutiu em 18/11.",
+      "limite": "O banco negou invasão dos sistemas e exposição de senhas. Disse não ter identificado movimentações financeiras decorrentes dessas consultas.",
+      "fontes": [
+        [
+          "bb",
+          "Metrópoles"
+        ],
+        [
+          "bbf",
+          "Folha de S.Paulo"
+        ]
+      ],
+      "fotos": [
+        10
+      ]
+    },
+    {
+      "data": "2026-11-19",
+      "nome": "iFood · novembro",
+      "setor": "Plataformas",
+      "status": "Acesso confirmado",
+      "marco": "14/11 · incidente",
+      "fato": "Em 19/11, o iFood comunicou acesso indevido a informações de clientes, entregadores e representantes de restaurantes. A ANPD confirmou ter recebido a comunicação.",
+      "limite": "O iFood informou que senhas e cartões não foram atingidos. Não há total confirmado nesta ocorrência. O número de 1,2 milhão pertence ao episódio de 2025.",
+      "fontes": [
+        [
+          "g1",
+          "g1"
+        ],
+        [
+          "can",
+          "Canaltech"
+        ],
+        [
+          "ifood",
+          "UOL"
+        ],
+        [
+          "ifolha",
+          "Folha de S.Paulo"
+        ]
+      ],
+      "fotos": [
+        0
+      ]
+    },
+    {
+      "data": "2026-11-23",
+      "nome": "Banco do Nordeste · novembro",
+      "setor": "Finanças",
+      "status": "Tentativa",
+      "marco": "23/11 · tentativa",
+      "fato": "O banco restringiu canais digitais temporariamente. Em 24/11 comunicou a retomada gradual do atendimento.",
+      "limite": "O comunicado não apontou evidência de vazamento ou perdas até aquela data. A tentativa é distinta do incidente de janeiro.",
+      "fontes": [
+        [
+          "bnb2",
+          "Banco do Nordeste · 24/11"
+        ]
+      ],
+      "fotos": []
+    },
+    {
+      "data": "2026-12-01",
+      "nome": "Operação Black Token",
+      "setor": "Finanças",
+      "status": "Investigação",
+      "marco": "01/12 · operação policial",
+      "fato": "A Polícia Federal anunciou uma operação sobre suspeitas de ataques coordenados contra instituições financeiras brasileiras.",
+      "limite": "Uma operação pode reunir fatos anteriores. Sua data não revela a de cada ataque e não permite ligar indevidamente os bancos desta lista à investigação.",
+      "fontes": [
+        [
+          "pf",
+          "Polícia Federal"
+        ],
+        [
+          "valor",
+          "Valor Econômico · manchete"
+        ]
+      ],
+      "fotos": [
+        13
+      ]
+    },
+    {
+      "data": "2026-12-09",
+      "nome": "Hospital Albert Einstein · dezembro",
+      "setor": "Saúde",
+      "status": "Acesso confirmado",
+      "marco": "02/12 · ciência de extorsão",
+      "fato": "Na nota de 09/12, o hospital confirmou obtenção indevida de documentos de atendimento, incluindo prescrições, além de dados de cursos e processos seletivos.",
+      "limite": "O hospital não encontrou evidência de acesso aos sistemas de prontuário ou resultados de exames. Isso não exclui os documentos de saúde citados na nota. A data da invasão é desconhecida.",
+      "fontes": [
+        [
+          "sbt",
+          "SBT News · nota integral"
+        ],
+        [
+          "g1e",
+          "g1"
+        ],
+        [
+          "it",
+          "IT Forum"
+        ],
+        [
+          "folha",
+          "Folha de S.Paulo"
+        ],
+        [
+          "ein2",
+          "UOL"
+        ],
+        [
+          "conei",
+          "Convergência Digital"
+        ]
+      ],
+      "fotos": [
+        1
+      ]
+    },
+    {
+      "data": "2026-12-11",
+      "nome": "Caixa Econômica Federal · Pix",
+      "setor": "Finanças",
+      "status": "Relato de imprensa",
+      "marco": "11/12 · publicação",
+      "fato": "O UOL noticiou desvio de cerca de R$ 140 milhões de uma conta interna e recuperação de parte do montante. O relato não trata do vazamento da Caixa Vida e Previdência.",
+      "limite": "A Caixa não confirmou o valor e afirmou não haver registro recente de perda financeira ou vazamento de dados de clientes. Não computamos o montante como prejuízo confirmado.",
+      "fontes": [
+        [
+          "caixa",
+          "UOL · resposta da Caixa"
+        ],
+        [
+          "guia",
+          "Guia de TI"
+        ]
+      ],
+      "fotos": []
+    }
+  ],
+  "jornais": [
+    [
+      "Globo / g1",
+      "g1",
+      "iFood, Einstein e Santos. Reportagens do g1 e da redação regional."
+    ],
+    [
+      "O Globo",
+      "tn",
+      "Agência O Globo, via InfoMoney, sobre o Tesouro. A busca direta em O Globo não forneceu uma série."
+    ],
+    [
+      "SBT News",
+      "sbt",
+      "Nota integral do Einstein e confirmação do Porto de Santos."
+    ],
+    [
+      "Folha de S.Paulo",
+      "folha",
+      "Caixa Vida e Previdência, iFood, BB e Einstein. Acesso parcial."
+    ],
+    [
+      "Estadão",
+      "est",
+      "Estadão Conteúdo republicado pelo UOL. Um único crédito por texto de agência."
+    ],
+    [
+      "Valor Econômico",
+      "valor",
+      "Operação Black Token. Manchete e data conferidas, detalhes na nota da PF."
+    ],
+    [
+      "UOL",
+      "ifood",
+      "iFood e relato sobre movimentação interna da Caixa."
+    ],
+    [
+      "R7",
+      "r7",
+      "Cobertura da CVP e do Porto de Santos."
+    ],
+    [
+      "Olhar Digital",
+      "foodod",
+      "Primeira divulgação do iFood e retomada do Pix do BTG."
+    ],
+    [
+      "TecMundo",
+      "tecm",
+      "Suspensão do Pix no Banco do Nordeste."
+    ],
+    [
+      "Canaltech",
+      "canis",
+      "Resposta do ISAC e divulgação de novembro do iFood."
+    ],
+    [
+      "Tecnoblog",
+      "iftec",
+      "Episódio de 2025 do iFood e cobertura do BTG."
+    ],
+    [
+      "Convergência Digital",
+      "con",
+      "Arquivo de títulos e acompanhamento do Porto de Santos."
+    ],
+    [
+      "TI Inside",
+      "ti",
+      "Arquivo de títulos e cobertura de bancos e hospitais."
+    ],
+    [
+      "Minuto da Segurança",
+      "min",
+      "Arquivo de títulos e cronologia do Porto de Santos."
+    ],
+    [
+      "Guia de TI",
+      "guia",
+      "Relato sobre a Caixa. Repercussão sem confirmação independente do valor."
+    ],
+    [
+      "Hack Alerta",
+      "hack",
+      "Repercussão sobre BTG e primeira divulgação do iFood."
+    ],
+    [
+      "IT Forum",
+      "it",
+      "Segunda confirmação do Hospital Albert Einstein."
+    ],
+    [
+      "Computer Weekly Brasil",
+      "cwp",
+      "Panorama de novembro. Texto indexado, sem acesso integral direto."
+    ],
+    [
+      "CISO Advisor",
+      "ciso",
+      "Arquivo de títulos, Banco Rendimento e primeira nota do Einstein."
+    ]
+  ]
+}

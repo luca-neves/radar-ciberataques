@@ -71,7 +71,7 @@ with sync_playwright() as pw:
         p.on('pageerror',lambda e: erros.append(str(e)))
         if not publico:
             p.route('**/*',servir)
-        resposta=p.goto(url,wait_until='networkidle',timeout=30000)
+        resposta=p.goto(url+"catalogo.html",wait_until='networkidle',timeout=30000)
         print(url,resposta.status,largura)
         assert resposta.status==200
         def clicar(texto):
@@ -82,7 +82,23 @@ with sync_playwright() as pw:
         expect(p.locator('.total strong')).to_have_text('342')
         expect(p.locator('.destaque')).to_contain_text('Vite')
         assert sum(map(int,p.locator('.hastes strong').all_text_contents()))==342
+        # Um ponto por falha com data de publicação, e a frase refeita a partir do corte
+        meio=statistics.median(intervalos)
+        assert p.locator('.pontos circle').count()==len(intervalos)
+        expect(p.locator('#frase')).to_have_text(f'Metade das {len(intervalos)} falhas entrou no catálogo em até {meio:g} dias da publicação')
         foto('01-panorama')
+        # Fornecedor e mês filtram barras, pontos e contagem sem sair da tela
+        p.locator('.ranking button').first.click()
+        quem,quantos=Counter(x[1] for x in ano).most_common(1)[0]
+        assert p.locator('.pontos circle.dentro').count()==sum(x[1]==quem and bool(x[5]) for x in ano)
+        assert sum(map(int,p.locator('.hastes strong').all_text_contents()))==quantos
+        p.locator('.barras button').nth(8).click()
+        do_mes=sum(x[1]==quem and x[3][5:7]=='09' for x in ano)
+        expect(p.locator('#ir-catalogo')).to_have_text(f'Ver {do_mes} no catálogo')
+        validar(p)
+        p.locator('#ir-catalogo').click()
+        expect(p.locator('.catalogo h2').first).to_have_text(f'{do_mes} resultados')
+        clicar('Início')
         p.locator('.destaque button').last.click()
         expect(p.locator('dialog')).to_contain_text('11 dias')
         validar(p)
@@ -100,15 +116,19 @@ with sync_playwright() as pw:
         p.locator('.botoes button').nth(1).click()
         expect(p.locator('.total strong')).to_have_text('555')
         p.locator('.barras button').first.click()
+        p.locator('#ir-catalogo').click()
         expect(p.locator('select')).to_have_value('0')
         clicar('Início')
         expect(p.locator('.total strong')).to_have_text('342')
         assert p.evaluate('scrollY')==0
         clicar('Produtos')
         p.locator('.ranking button').first.click()
+        p.locator('#ir-catalogo').click()
         expect(p.locator('button.registro').first).to_be_visible()
         clicar('Brasil')
         expect(p.locator('.brasil strong')).to_have_text('549.162')
+        assert p.locator('.tipos .mini i').count()==66
+        expect(p.locator('.tipos')).to_contain_text('120.647 no período, pico em jul com 26.384')
         foto('03-brasil')
         p.locator('.ranking button').nth(1).click()
         expect(p.locator('.colunas h2').first).to_contain_text('120.647')
@@ -128,10 +148,12 @@ with sync_playwright() as pw:
         p=navegador.new_page()
         p.route('**/*',servir)
         p.route('**/2026.json',lambda r:r.abort())
-        p.goto(url)
+        p.goto(url+"catalogo.html")
         expect(p.get_by_role('alert')).to_be_visible()
         p.unroute('**/2026.json')
         p.get_by_text('Tentar novamente').click()
         expect(p.locator('.total strong')).to_have_text('342')
     navegador.close()
 print('OK · dados, sabotagem e interações')
+from testar_edicao import verificar
+verificar(dist, local, url if publico else None)

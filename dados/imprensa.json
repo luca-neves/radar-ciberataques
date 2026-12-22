@@ -1,0 +1,4098 @@
+{
+  "filtro": "\\b(?:ciberataques?|ataques? (?:cibernéticos?|hackers?|digitais|digital)|invasão hacker|ransomware|ddos|vazamentos? de dados|dados vazados|incidentes? (?:cibernéticos?|de segurança))\\b",
+  "veiculos": {
+    "TI Inside": {
+      "dominio": "tiinside.com.br",
+      "meses": {
+        "2025-11": 511,
+        "2025-10": 578,
+        "2025-09": 605,
+        "2025-08": 475,
+        "2025-07": 533,
+        "2025-06": 491,
+        "2025-05": 593,
+        "2025-04": 501,
+        "2025-03": 451,
+        "2025-02": 466,
+        "2025-01": 477,
+        "2026-11": 549,
+        "2026-10": 620,
+        "2026-09": 551,
+        "2026-08": 524,
+        "2026-07": 603,
+        "2026-06": 489,
+        "2026-05": 485,
+        "2026-04": 483,
+        "2026-03": 570,
+        "2026-02": 523,
+        "2026-01": 527
+      },
+      "itens": [
+        [
+          "2025-11-28",
+          "https://tiinside.com.br/28/11/2025/brasil-vira-alvo-preferencial-de-ransomware-e-expoe-fragilidade-digital-do-poder-publico/",
+          "ransomware"
+        ],
+        [
+          "2025-11-18",
+          "https://tiinside.com.br/18/11/2025/interrupcao-dos-negocios-mudancas-regulatorias-ou-legislativas-e-ciberataques-os-principais-riscos-as-empresas-na-al/",
+          "ciberataques"
+        ],
+        [
+          "2025-11-13",
+          "https://tiinside.com.br/13/11/2025/cibertaques-disparam-em-outubro-com-ransomware-e-ia-explorada-por-cibercriminosos/",
+          "ransomware"
+        ],
+        [
+          "2025-11-10",
+          "https://tiinside.com.br/10/11/2025/a-sua-empresa-esta-realmente-protegida-contra-uma-invasao-hacker/",
+          "invasão hacker"
+        ],
+        [
+          "2025-11-07",
+          "https://tiinside.com.br/07/11/2025/como-proteger-o-agronegocio-da-nova-onda-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-11-04",
+          "https://tiinside.com.br/04/11/2025/mais-da-metade-dos-varejistas-atingidos-por-ransomware-pagam-pelo-resgate-dos-dados/",
+          "ransomware"
+        ],
+        [
+          "2025-10-27",
+          "https://tiinside.com.br/27/10/2025/ciberataques-elevam-custo-global-do-crime-digital-em-2025-revela-estudo/",
+          "Ciberataques"
+        ],
+        [
+          "2025-10-15",
+          "https://tiinside.com.br/15/10/2025/riscos-de-ia-generativa-escalam-e-ransomware-aumenta-46/",
+          "ransomware"
+        ],
+        [
+          "2025-10-13",
+          "https://tiinside.com.br/13/10/2025/vazamento-de-dados-em-conversas-com-ia-levanta-alerta-de-privacidade/",
+          "Vazamento de dados"
+        ],
+        [
+          "2025-10-13",
+          "https://tiinside.com.br/13/10/2025/estudo-mostra-que-ataques-ciberneticos-estao-mais-rapidos-poderosos-e-colocam-redes-criticas-em-risco/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-10-13",
+          "https://tiinside.com.br/13/10/2025/agora-a-coisa-ficou-seria-fabricante-de-cervejas-tem-producao-paralisada-apos-ciberataque/",
+          "ciberataque"
+        ],
+        [
+          "2025-10-09",
+          "https://tiinside.com.br/09/10/2025/edge-uol-implementa-estrategia-contra-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-10-07",
+          "https://tiinside.com.br/07/10/2025/engenharia-social-o-elo-humano-por-tras-da-nova-onda-de-ataques-digitais/",
+          "ataques digitais"
+        ],
+        [
+          "2025-10-07",
+          "https://tiinside.com.br/07/10/2025/aumento-dos-ciberataques-no-brasil-esta-impulsionando-o-mercado-de-mssps-com-todos-os-tipos-de-empresas-buscando-servicos-de-seguranca-cibernetica/",
+          "ciberataques"
+        ],
+        [
+          "2025-10-06",
+          "https://tiinside.com.br/06/10/2025/cloudflare-amplia-investimentos-no-brasil-para-conter-crescimento-recorde-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-10-03",
+          "https://tiinside.com.br/03/10/2025/halcyon-entra-para-a-carteira-da-clm-e-quer-erradicar-ransomware-na-america-latina/",
+          "ransomware"
+        ],
+        [
+          "2025-10-01",
+          "https://tiinside.com.br/01/10/2025/setor-de-manufatura-sofre-aumento-de-30-nos-ataques-ciberneticos-em-2025-estudo/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-09-26",
+          "https://tiinside.com.br/26/09/2025/ransomware-nao-atrasa-voos-atrasa-paises/",
+          "Ransomware"
+        ],
+        [
+          "2025-09-23",
+          "https://tiinside.com.br/23/09/2025/proofpoint-aposta-em-colaboracao-entre-pessoas-e-agentes-de-ia-para-enfrentar-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-09-18",
+          "https://tiinside.com.br/18/09/2025/incidente-cibernetico-causa-efeito-de-ate-90-dias-de-queda-das-acoes-da-empresa-atingida/",
+          "Incidente cibernético"
+        ],
+        [
+          "2025-09-15",
+          "https://tiinside.com.br/15/09/2025/boom-do-ransomware-nao-mostra-sinais-de-desaceleracao-no-mundo/",
+          "ransomware"
+        ],
+        [
+          "2025-09-12",
+          "https://tiinside.com.br/12/09/2025/cavalo-de-troia-corporativo-como-navegadores-comuns-podem-facilitar-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-09-08",
+          "https://tiinside.com.br/08/09/2025/86-dos-cisos-brasileiros-preveem-um-ataque-cibernetico-material-no-proximo-ano/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-09-05",
+          "https://tiinside.com.br/05/09/2025/com-brasil-na-lideranca-de-ataques-ciberneticos-na-america-latina-relatorio-da-netscout-revela-que-ataques-ddos-dominam-o-mercado/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-09-03",
+          "https://tiinside.com.br/03/09/2025/novo-grupo-de-ransomware-mira-sistemas-linux/",
+          "ransomware"
+        ],
+        [
+          "2025-09-01",
+          "https://tiinside.com.br/01/09/2025/apos-ataque-cibernetico-eucatex-reduz-em-80-e-mails-maliciosos-e-fortalece-cultura-de-seguranca/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-08-28",
+          "https://tiinside.com.br/28/08/2025/ciberataques-disparam-no-brasil-e-exigem-novas-estrategias-para-proteger-os-negocios/",
+          "Ciberataques"
+        ],
+        [
+          "2025-08-19",
+          "https://tiinside.com.br/19/08/2025/vazamentos-de-dados-nao-sao-mais-excecao-como-a-arquitetura-open-lakehouse-ajuda-a-prevenir-e-reagir/",
+          "Vazamentos de dados"
+        ],
+        [
+          "2025-08-18",
+          "https://tiinside.com.br/18/08/2025/80-das-empresas-brasileiras-sofreram-tentativa-de-ciberataque-nos-ultimos-12-meses-diz-pesquisa/",
+          "ciberataque"
+        ],
+        [
+          "2025-08-14",
+          "https://tiinside.com.br/14/08/2025/ransomware-bate-recorde-engenharia-social-eleva-resgates-a-us-113-milhao/",
+          "Ransomware"
+        ],
+        [
+          "2025-08-13",
+          "https://tiinside.com.br/13/08/2025/brasil-registra-explosao-de-ataques-ciberneticos-no-1o-semestre-de-2025-alerta-fortinet/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-08-06",
+          "https://tiinside.com.br/06/08/2025/80-das-empresas-brasileiras-sofreram-tentativa-de-ciberataque-nos-ultimos-12-meses/",
+          "ciberataque"
+        ],
+        [
+          "2025-08-06",
+          "https://tiinside.com.br/06/08/2025/ransomware-ganha-novas-taticas-de-extorsao-mas-sequestro-de-dados-ainda-e-o-golpe-mais-comum/",
+          "Ransomware"
+        ],
+        [
+          "2025-07-29",
+          "https://tiinside.com.br/29/07/2025/ataques-de-ransomware-tem-alta-de-25-no-primeiro-semestre/",
+          "ransomware"
+        ],
+        [
+          "2025-07-29",
+          "https://tiinside.com.br/29/07/2025/under-protection-ng-soc-investiga-mais-de-185-mil-ataques-ciberneticos-no-primeiro-semestre-de-2025/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-07-28",
+          "https://tiinside.com.br/28/07/2025/ataques-ciberneticos-expoem-fragilidade-de-arquiteturas-de-rede-e-aceleram-mudanca-estrutural/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2025-07-23",
+          "https://tiinside.com.br/23/07/2025/avanco-do-6g-e-alta-nos-ciberataques-elevam-papel-da-ia-na-seguranca-digital/",
+          "ciberataques"
+        ],
+        [
+          "2025-07-22",
+          "https://tiinside.com.br/22/07/2025/indicadores-como-chave-para-um-gerenciamento-eficaz-de-incidentes-de-seguranca/",
+          "incidentes de segurança"
+        ],
+        [
+          "2025-07-14",
+          "https://tiinside.com.br/14/07/2025/nova-tecnica-de-ciberataque-utiliza-plataforma-popular-para-espalhar-codigos-maliciosos-inbox/",
+          "ciberataque"
+        ],
+        [
+          "2025-07-14",
+          "https://tiinside.com.br/14/07/2025/ciberataque-de-r-1-bilhao-ao-bc-escancara-sem-ia-a-ciberseguranca-brasileira-esta-vulneravel/",
+          "Ciberataque"
+        ],
+        [
+          "2025-07-11",
+          "https://tiinside.com.br/11/07/2025/palo-alto-networks-alerta-para-alta-nos-incidentes-de-seguranca-ligados-ao-uso-de-genai/",
+          "incidentes de segurança"
+        ],
+        [
+          "2025-07-10",
+          "https://tiinside.com.br/10/07/2025/ransomware-desafia-a-resiliencia-corporativa-ataques-avancam-e-afetam-reputacao-das-empresas/",
+          "Ransomware"
+        ],
+        [
+          "2025-07-08",
+          "https://tiinside.com.br/08/07/2025/como-evitar-o-vazamento-de-dados-e-exposicao-de-informacoes-sensiveis-por-parte-dos-colaboradores/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-07-04",
+          "https://tiinside.com.br/04/07/2025/ataques-ciberneticos-prejuizos-gigantescos-destacam-a-necessidade-da-criacao-de-uma-cibercultura-resiliente/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2025-07-03",
+          "https://tiinside.com.br/03/07/2025/empresa-alvo-de-ataque-hacker-volta-a-operar-com-autorizacao-do-bc/",
+          "ataque hacker"
+        ],
+        [
+          "2025-07-02",
+          "https://tiinside.com.br/02/07/2025/bmp-comunica-incidente-cibernetico-envolvendo-prestadora-de-servico-e-reforca-seguranca-dos-clientes/",
+          "incidente cibernético"
+        ],
+        [
+          "2025-07-02",
+          "https://tiinside.com.br/02/07/2025/por-que-e-tao-importante-investir-na-conscientizacao-sobre-vazamento-de-dados/",
+          "Vazamento de Dados"
+        ],
+        [
+          "2025-07-01",
+          "https://tiinside.com.br/01/07/2025/novo-relatorio-da-sophos-revela-impacto-dos-ataques-de-ransomware-nas-empresas/",
+          "ransomware"
+        ],
+        [
+          "2025-06-18",
+          "https://tiinside.com.br/18/06/2025/cpi-da-iris-ouve-especialista-que-alerta-para-risco-de-vazamento-de-dados-sensiveis/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-06-16",
+          "https://tiinside.com.br/16/06/2025/ransomware-avanca-sobre-sistemas-industriais-e-dispara-46-em-um-trimestre/",
+          "Ransomware"
+        ],
+        [
+          "2025-06-13",
+          "https://tiinside.com.br/13/06/2025/ananpd-divulga-dados-agregados-sobre-comunicacoes-de-incidentes-de-seguranca-e-reformula-pagina-web/",
+          "Incidentes de Segurança"
+        ],
+        [
+          "2025-06-13",
+          "https://tiinside.com.br/13/06/2025/grupo-de-ransomware-safepay-assume-a-linha-de-frente-das-ameacas-ciberneticas/",
+          "ransomware"
+        ],
+        [
+          "2025-06-06",
+          "https://tiinside.com.br/06/06/2025/vazamento-de-dados-por-terceirizados-revela-distancia-entre-modismo-e-eficiencia-no-uso-de-edr/",
+          "Vazamento de dados"
+        ],
+        [
+          "2025-06-04",
+          "https://tiinside.com.br/04/06/2025/79-das-empresas-brasileiras-se-dizem-mais-expostas-a-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-06-02",
+          "https://tiinside.com.br/02/06/2025/novos-vazamentos-de-dados-alertam-sobre-grandes-proporcoes-causadas-por-descuidos-do-controlador/",
+          "vazamentos de dados"
+        ],
+        [
+          "2025-05-26",
+          "https://tiinside.com.br/26/05/2025/brasil-registra-alta-explosiva-de-ciberataques-e-crimes-com-ia/",
+          "ciberataques"
+        ],
+        [
+          "2025-05-22",
+          "https://tiinside.com.br/22/05/2025/novo-grupo-de-ransomware-cl0p-ameaca-empresas-com-ataques-sofisticados/",
+          "ransomware"
+        ],
+        [
+          "2025-05-21",
+          "https://tiinside.com.br/21/05/2025/estudo-aponta-aumento-das-vitimas-de-ransomware-no-pais/",
+          "ransomware"
+        ],
+        [
+          "2025-05-19",
+          "https://tiinside.com.br/19/05/2025/ataques-ciberneticos-faz-13-vitima-por-hora-no-mundo/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2025-05-16",
+          "https://tiinside.com.br/16/05/2025/ciberataques-em-alta-especialista-aponta-7-erros-que-ainda-colocam-empresas-e-orgaos-publicos-em-risco/",
+          "Ciberataques"
+        ],
+        [
+          "2025-05-15",
+          "https://tiinside.com.br/15/05/2025/deteccao-e-resposta-a-ameacas-como-o-flowmon-detectou-um-ataque-cibernetico-em-tempo-real/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-05-09",
+          "https://tiinside.com.br/09/05/2025/ataques-de-ransomware-continuam-crescendo-no-brasil/",
+          "ransomware"
+        ],
+        [
+          "2025-05-09",
+          "https://tiinside.com.br/09/05/2025/5-das-empresas-no-brasil-tem-maturidade-para-enfretar-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-05-07",
+          "https://tiinside.com.br/07/05/2025/netskope-alerta-para-novo-ransomware-com-ataque-politizado/",
+          "ransomware"
+        ],
+        [
+          "2025-05-07",
+          "https://tiinside.com.br/07/05/2025/techenabler-e-acessoline-telecom-e-brasil-tecpar-reforcam-parceria-para-garantir-protecao-continua-contra-ataques-ddos/",
+          "DDoS"
+        ],
+        [
+          "2025-05-05",
+          "https://tiinside.com.br/05/05/2025/setor-financeiro-lidera-ranking-de-ciberataques-aponta-estudo-da-ish-tecnologia/",
+          "ciberataques"
+        ],
+        [
+          "2025-05-01",
+          "https://tiinside.com.br/01/05/2025/seu-negocio-esta-protegido-no-ambiente-digital-a-ia-pode-ser-a-melhor-defesa-contra-ciberataques-3/",
+          "ciberataques"
+        ],
+        [
+          "2025-04-29",
+          "https://tiinside.com.br/29/04/2025/mundo-enfrenta-forte-aumento-de-ciberataques-quase-50-a-mais-em-ciberameacas-e-acima-de-120-em-ransomware/",
+          "ciberataques"
+        ],
+        [
+          "2025-04-28",
+          "https://tiinside.com.br/28/04/2025/70-das-organizacoes-ainda-sofrem-ataques-ciberneticos-apesar-das-defesas-aprimoradas-aponta-estudo/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-04-25",
+          "https://tiinside.com.br/25/04/2025/quase-70-das-organizacoes-ainda-sofrem-ataques-ciberneticos-aponta-a-veeam/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-04-24",
+          "https://tiinside.com.br/24/04/2025/xp-divulga-vazamento-de-dados-ocorrido-ha-um-mes/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-04-23",
+          "https://tiinside.com.br/23/04/2025/ataques-de-ransomware-tem-alta-de-110-no-primeiro-trimestre-de-2025/",
+          "ransomware"
+        ],
+        [
+          "2025-04-14",
+          "https://tiinside.com.br/14/04/2025/threat-intelligence-e-arma-para-prever-novos-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-04-04",
+          "https://tiinside.com.br/04/04/2025/babuk-lidera-ranking-de-ataques-ransomware-no-brasil-em-2025/",
+          "ransomware"
+        ],
+        [
+          "2025-04-03",
+          "https://tiinside.com.br/03/04/2025/relatorio-revela-que-ataques-ciberneticos-estao-cada-vez-mais-ligados-a-conflitos-geopoliticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-03-31",
+          "https://tiinside.com.br/31/03/2025/check-point-software-alerta-backups-precisam-ser-resilientes-para-enfrentar-aumento-de-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-03-27",
+          "https://tiinside.com.br/27/03/2025/setor-financeiro-sofre-aumento-significativo-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-03-21",
+          "https://tiinside.com.br/21/03/2025/setor-de-abastecimento-de-agua-se-torna-alvo-crescente-de-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-03-19",
+          "https://tiinside.com.br/19/03/2025/ataques-ciberneticos-na-industria-como-garantir-a-seguranca-dos-sistemas-de-automacao/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2025-03-18",
+          "https://tiinside.com.br/18/03/2025/85-das-empresas-no-brasil-consideram-ciberataques-de-ia-uma-ameaca-seria/",
+          "ciberataques"
+        ],
+        [
+          "2025-03-14",
+          "https://tiinside.com.br/14/03/2025/sete-passos-para-se-recuperar-de-um-ataque-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-03-07",
+          "https://tiinside.com.br/07/03/2025/novo-ataque-ddos-infla-recursos-de-computacao-em-nuvem/",
+          "DDoS"
+        ],
+        [
+          "2025-03-07",
+          "https://tiinside.com.br/07/03/2025/cybercrime-como-negocio-a-profissionalizacao-dos-ataques-digitais/",
+          "ataques digitais"
+        ],
+        [
+          "2025-03-05",
+          "https://tiinside.com.br/05/03/2025/stj-volta-a-ser-alvo-de-ataques-ciberneticos-e-portal-fica-instavel/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-03-03",
+          "https://tiinside.com.br/03/03/2025/exposicao-total-uma-abordagem-pratica-para-lidar-com-vazamentos-de-dados-sensiveis/",
+          "vazamentos de dados"
+        ],
+        [
+          "2025-02-28",
+          "https://tiinside.com.br/28/02/2025/brasil-foi-alvo-de-356-bilhoes-de-tentativas-de-ataques-ciberneticos-em-2024-segundo-o-fortiguard-labs/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-02-27",
+          "https://tiinside.com.br/27/02/2025/mes-da-internet-segura-a-desinformacao-como-vetor-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-02-26",
+          "https://tiinside.com.br/26/02/2025/seu-negocio-esta-protegido-no-ambiente-digital-a-ia-pode-ser-a-melhor-defesa-contra-ciberataques-2/",
+          "ciberataques"
+        ],
+        [
+          "2025-02-21",
+          "https://tiinside.com.br/21/02/2025/80-das-empresas-brasileiras-nao-tem-plano-de-resposta-a-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-02-18",
+          "https://tiinside.com.br/18/02/2025/guerras-globais-aumentam-risco-de-ataques-ciberneticos-a-empresas-em-2025-aponta-ey/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-02-17",
+          "https://tiinside.com.br/17/02/2025/empresas-publicas-e-de-tecnologia-sao-as-principais-vitimas-de-novo-grupo-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-02-12",
+          "https://tiinside.com.br/12/02/2025/ransomware-contra-o-setor-da-saude-cresce-146/",
+          "Ransomware"
+        ],
+        [
+          "2025-02-11",
+          "https://tiinside.com.br/11/02/2025/estados-unidos-australia-e-reino-unido-sancionam-conjuntamente-provedor-russo-que-suporta-grupo-ransomware-lockbit/",
+          "ransomware"
+        ],
+        [
+          "2025-02-07",
+          "https://tiinside.com.br/07/02/2025/nova-inteligencia-artificial-da-clavis-incorpora-protecao-contra-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-02-06",
+          "https://tiinside.com.br/06/02/2025/pmes-gastam-50-a-mais-do-que-seu-orcamento-para-se-recuperar-de-ciberataque/",
+          "ciberataque"
+        ],
+        [
+          "2025-02-04",
+          "https://tiinside.com.br/04/02/2025/um-terco-das-empresas-regristraram-ao-menos-us-1-milhao-de-perdas-com-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-01-28",
+          "https://tiinside.com.br/28/01/2025/97-das-pmes-estao-mais-vulneraveis-a-ataques-ciberneticos-estima-grupo-ivy/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-01-26",
+          "https://tiinside.com.br/26/01/2025/analise-comportamental-e-a-chave-para-combater-ciberataques-no-brasil-diz-especialista/",
+          "ciberataques"
+        ],
+        [
+          "2025-01-24",
+          "https://tiinside.com.br/24/01/2025/como-proteger-sua-fabrica-de-um-ataque-cibernetico/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-01-23",
+          "https://tiinside.com.br/23/01/2025/empresas-brasileiras-sofrem-em-media-duas-tentativas-de-ataque-cibernetico-por-dia/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-01-17",
+          "https://tiinside.com.br/17/01/2025/relatorio-crescimento-global-de-11-em-ataques-de-ransomware-em-2024/",
+          "ransomware"
+        ],
+        [
+          "2025-01-09",
+          "https://tiinside.com.br/09/01/2025/como-proteger-empresas-do-atacado-e-varejo-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-01-06",
+          "https://tiinside.com.br/06/01/2025/dezembro-foi-o-segundo-mes-com-mais-tentativas-de-ataques-ciberneticos-em-2024/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-01-05",
+          "https://tiinside.com.br/05/01/2025/sicoob-teria-sofrido-um-segundo-ataque-hacker-de-acordo-com-informacoes-da-dark-web/",
+          "ataque hacker"
+        ],
+        [
+          "2025-01-02",
+          "https://tiinside.com.br/02/01/2025/seu-negocio-esta-protegido-no-ambiente-digital-a-ia-pode-ser-a-melhor-defesa-contra-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2026-11-26",
+          "https://tiinside.com.br/26/11/2026/apura-cyber-intelligence-alerta-sobre-o-1o-caso-de-ransomware-agentico/",
+          "ransomware"
+        ],
+        [
+          "2026-11-26",
+          "https://tiinside.com.br/26/11/2026/agentes-de-ia-ampliam-ataques-ciberneticos-e-atingem-orgaos-governamentais-no-brasil/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-11-26",
+          "https://tiinside.com.br/26/11/2026/fifa-confirma-ciberataque-e-acesso-a-dados-pessoais-e-comerciais/",
+          "ciberataque"
+        ],
+        [
+          "2026-11-25",
+          "https://tiinside.com.br/25/11/2026/ataques-ciberneticos-e-o-custo-milionario-da-desprotecao/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-11-23",
+          "https://tiinside.com.br/23/11/2026/comissao-da-uniao-europeia-confirma-vazamento-de-dados-apos-ataque-cibernetico-em-plataforma-academica/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-11-23",
+          "https://tiinside.com.br/23/11/2026/brasil-registra-mais-de-487-mil-ataques-ddos-no-primeiro-semestre-de-2026-aponta-netscout/",
+          "DDoS"
+        ],
+        [
+          "2026-11-19",
+          "https://tiinside.com.br/19/11/2026/binance-obtem-decisao-judicial-para-apoiar-a-recuperacao-de-ativos-relacionados-ao-incidente-de-seguranca/",
+          "incidente de segurança"
+        ],
+        [
+          "2026-11-19",
+          "https://tiinside.com.br/19/11/2026/vitimas-de-ransomware-atinge-recorde-e-grupos-criminosos-crescem-em-285-no-3t26/",
+          "ransomware"
+        ],
+        [
+          "2026-11-19",
+          "https://tiinside.com.br/19/11/2026/parceiros-do-banco-jpmorgan-chase-sofrem-ciberataque/",
+          "ciberataque"
+        ],
+        [
+          "2026-11-19",
+          "https://tiinside.com.br/19/11/2026/ataque-cibernetico-a-comissao-europeia-pode-ter-exposto-dados-pessoais-de-funcionarios/",
+          "Ataque cibernético"
+        ],
+        [
+          "2026-11-18",
+          "https://tiinside.com.br/18/11/2026/ataque-hacker-afeta-mais-de-170-organizacoes-e-utiliza-sites-da-bbc-cnn-e-zoom-para-distribuir-codigo-malicioso-a-visitantes/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-11-17",
+          "https://tiinside.com.br/17/11/2026/banco-carrefour-investiga-possivel-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-11-16",
+          "https://tiinside.com.br/16/11/2026/ataques-ciberneticos-a-governos-estaduais-e-municipais-crescem-242-no-primeiro-semestre-de-2026/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-11-13",
+          "https://tiinside.com.br/13/11/2026/ataques-ciberneticos-podem-gerar-prejuizo-de-r-29-trilhoes-ao-brasil-em-tres-anos-projeta-vultus/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-11-13",
+          "https://tiinside.com.br/13/11/2026/microsoft-descarta-possibilidade-de-incidente-cibernetico-contra-plataforma-365/",
+          "incidente cibernético"
+        ],
+        [
+          "2026-11-13",
+          "https://tiinside.com.br/13/11/2026/vazamentos-de-dados-no-tesouro-nacional-expoe-4-mil-chaves-pix-e-34-mil-cadastros/",
+          "Vazamentos de dados"
+        ],
+        [
+          "2026-11-13",
+          "https://tiinside.com.br/13/11/2026/mais-um-vazamento-de-dados-ate-quando-vamos-negligenciar-o-basico/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-11-12",
+          "https://tiinside.com.br/12/11/2026/ataque-cibernetico-a-caixa-vida-e-previdencia-expoe-dados-de-76-milhoes-de-clientes/",
+          "Ataque cibernético"
+        ],
+        [
+          "2026-11-11",
+          "https://tiinside.com.br/11/11/2026/maersk-confirma-violacao-de-dados-ransomware-whitearmor-exige-us-5-milhoes/",
+          "ransomware"
+        ],
+        [
+          "2026-11-10",
+          "https://tiinside.com.br/10/11/2026/franca-culpa-ira-por-ataque-hackers-aos-supermercados-2/",
+          "ataque hackers"
+        ],
+        [
+          "2026-11-10",
+          "https://tiinside.com.br/10/11/2026/porto-de-santos-e-alvo-de-possivel-ataque-hacker-que-causou-indisponibilidade-de-sistemas-e-infraestrutura-online/",
+          "ataque hacker"
+        ],
+        [
+          "2026-11-09",
+          "https://tiinside.com.br/09/11/2026/brasil-e-o-4o-pais-com-mais-ataques-de-ransomware-no-mundo/",
+          "ransomware"
+        ],
+        [
+          "2026-11-09",
+          "https://tiinside.com.br/09/11/2026/como-a-ia-e-os-ataques-ciberneticos-afetam-a-black-friday-a-conexao-entre-queda-de-sistemas-e-lojas-falsas/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-11-09",
+          "https://tiinside.com.br/09/11/2026/brasil-e-o-4o-pais-com-mais-ataques-de-ransomware-no-mundo-com-alta-pelo-5o-mes-seguido/",
+          "ransomware"
+        ],
+        [
+          "2026-11-05",
+          "https://tiinside.com.br/05/11/2026/ataque-cibernetico-ao-fgc-expoe-nomes-cpfs-e-outros-dados-pessoais-de-clientes/",
+          "Ataque cibernético"
+        ],
+        [
+          "2026-11-04",
+          "https://tiinside.com.br/04/11/2026/vazamentos-de-dados-no-brasil-crescem-215-e-chegam-a-7-milhoes-de-contas/",
+          "Vazamentos de dados"
+        ],
+        [
+          "2026-11-03",
+          "https://tiinside.com.br/03/11/2026/educacao-na-mira-de-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-11-03",
+          "https://tiinside.com.br/03/11/2026/dezenas-de-supermercados-em-7-paises-da-europa-sao-vitimas-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-11-02",
+          "https://tiinside.com.br/02/11/2026/mercado-bitcoin-sofre-ataque-hacker-com-prejuizo-estimado-em-us-40-milhoes/",
+          "ataque hacker"
+        ],
+        [
+          "2026-10-31",
+          "https://tiinside.com.br/31/10/2026/iptec-age-rapidamente-apos-ataque-hacker-e-restabelece-sites-do-corinthians-e-da-neo-quimica-arena/",
+          "ataque hacker"
+        ],
+        [
+          "2026-10-30",
+          "https://tiinside.com.br/30/10/2026/a-preocupacao-vai-alem-do-financeiro-afirma-especialista-da-add-value-sobre-ataque-hacker-a-binance/",
+          "ataque hacker"
+        ],
+        [
+          "2026-10-30",
+          "https://tiinside.com.br/30/10/2026/brasil-registra-quase-488-mil-ataques-ddos-no-primeiro-semestre-de-2026-aponta-netscout/",
+          "DDoS"
+        ],
+        [
+          "2026-10-30",
+          "https://tiinside.com.br/30/10/2026/ataque-hacker-a-binance-afeta-us-63-bilhoes-em-criptomoedas-e-pode-ser-o-maior-da-historia/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-10-29",
+          "https://tiinside.com.br/29/10/2026/ifood-reforca-governanca-de-ia-para-reduzir-os-riscos-de-vazamento-de-dados-e-as-interrupcoes-operacionais/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-10-22",
+          "https://tiinside.com.br/22/10/2026/ransomware-e-falhas-em-fornecedores-desafiam-empresas-a-se-prepararem-para-ataques-ciberneticos/",
+          "Ransomware"
+        ],
+        [
+          "2026-10-20",
+          "https://tiinside.com.br/20/10/2026/medo-de-ataques-ciberneticos-atrasa-expansao-digital-de-33-das-pmes-brasileiras/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-10-19",
+          "https://tiinside.com.br/19/10/2026/brasil-registra-mais-de-487-mil-ataques-ddos-no-primeiro-semestre-de-2026/",
+          "DDoS"
+        ],
+        [
+          "2026-10-16",
+          "https://tiinside.com.br/16/10/2026/g7-lancara-exercicios-para-se-proteger-contra-ataques-ciberneticos-de-ia/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-10-14",
+          "https://tiinside.com.br/14/10/2026/ia-amplia-vantagem-em-ataques-ciberneticos-e-desafia-capacidade-de-defesa-de-sistemas-computacionais-dizem-especialista-da-ufrgs/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-10-09",
+          "https://tiinside.com.br/09/10/2026/einstein-confirma-ataque-cibernetico-com-acesso-a-dados-pessoais-e-medicos-de-pacientes/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-10-08",
+          "https://tiinside.com.br/08/10/2026/ataques-ciberneticos-atingem-sistemas-operacionais-de-45-das-empresas-na-america-latina/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-10-06",
+          "https://tiinside.com.br/06/10/2026/ia-acelera-ataques-ciberneticos-e-expoe-nova-corrida-pelo-tempo-de-resposta/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-09-23",
+          "https://tiinside.com.br/23/09/2026/nordvpn-identifica-confianca-como-principal-vetor-de-ataques-ciberneticos-contra-consumidores/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-09-21",
+          "https://tiinside.com.br/21/09/2026/30-das-empresas-brasileiras-realizam-treinamentos-de-resposta-a-ciberataques-aponta-pesquisa/",
+          "ciberataques"
+        ],
+        [
+          "2026-09-17",
+          "https://tiinside.com.br/17/09/2026/brasil-atrai-53-dos-ataques-ciberneticos-da-america-latina-alerta-estudo-da-jc2sec-e-bitsight/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-09-17",
+          "https://tiinside.com.br/17/09/2026/com-ia-protecao-contra-ataques-ddos-exige-abordagem-mais-automatizada/",
+          "DDoS"
+        ],
+        [
+          "2026-09-16",
+          "https://tiinside.com.br/16/09/2026/99-dos-lideres-nacionais-admitem-que-precisam-mudar-planos-de-resposta-a-ataques-ciberneticos-devido-a-ia/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-09-11",
+          "https://tiinside.com.br/11/09/2026/shopping-em-bh-e-alvo-de-ataque-cibernetico-em-servidor-com-informacoes-pessoais-criticas/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-09-10",
+          "https://tiinside.com.br/10/09/2026/netscout-destaca-inovacoes-em-protecao-contra-ddos-e-resiliencia-cibernetica-n-mind-the-sec-2026/",
+          "DDoS"
+        ],
+        [
+          "2026-09-08",
+          "https://tiinside.com.br/08/09/2026/ataques-ransomware-no-brasil-crescem-pelo-3o-mes-consecutivo/",
+          "ransomware"
+        ],
+        [
+          "2026-08-31",
+          "https://tiinside.com.br/31/08/2026/ataques-de-identidade-respondem-por-85-dos-casos-de-ransomware-na-educacao/",
+          "ransomware"
+        ],
+        [
+          "2026-08-31",
+          "https://tiinside.com.br/31/08/2026/prefeito-de-berlim-denuncia-ciberataque-e-extorsao-a-capital-alema/",
+          "ciberataque"
+        ],
+        [
+          "2026-08-26",
+          "https://tiinside.com.br/26/08/2026/ciberataque-a-boston-scientific-derruba-valor-das-acoes/",
+          "Ciberataque"
+        ],
+        [
+          "2026-08-20",
+          "https://tiinside.com.br/20/08/2026/latam-confirma-vazamento-de-dados-apos-incidente-de-ciberseguranca/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-08-18",
+          "https://tiinside.com.br/18/08/2026/bancos-podem-levar-ate-12-dias-para-recuperar-aplicacoes-criticas-apos-ciberataques-aponta-estudo/",
+          "ciberataques"
+        ],
+        [
+          "2026-08-17",
+          "https://tiinside.com.br/17/08/2026/ataques-de-ransomware-fazem-26-vitimas-de-sequestro-e-extorsao-de-dados-em-julho/",
+          "ransomware"
+        ],
+        [
+          "2026-08-14",
+          "https://tiinside.com.br/14/08/2026/custo-medio-de-incidente-de-seguranca-no-brasil-atinge-r-719-milhoes-e-pressiona-pmes-a-recorrer-a-seguros-digitais/",
+          "incidente de segurança"
+        ],
+        [
+          "2026-08-13",
+          "https://tiinside.com.br/13/08/2026/ataques-de-ransomware-atingem-maior-volume-dos-ultimos-12-meses/",
+          "ransomware"
+        ],
+        [
+          "2026-08-12",
+          "https://tiinside.com.br/12/08/2026/principal-vetor-de-ataques-ciberneticos-na-saude-sao-as-pessoas-afirma-cio-do-grupo-sabin/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-08-07",
+          "https://tiinside.com.br/07/08/2026/ataques-ciberneticos-crescem-44-no-brasil-ia-soberana-ganha-espaco-como-estrategia-de-defesa/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-08-04",
+          "https://tiinside.com.br/04/08/2026/diversos-estados-nos-eua-relatam-ataques-ciberneticos-em-instalacoes-de-agua/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-07-22",
+          "https://tiinside.com.br/22/07/2026/ia-democratiza-ataques-ciberneticos-e-exige-resposta-em-ate-15-minutos-alerta-pwc/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-07-20",
+          "https://tiinside.com.br/20/07/2026/incidente-cibernetico-e-tambem-incidente-juridico/",
+          "Incidente cibernético"
+        ],
+        [
+          "2026-07-17",
+          "https://tiinside.com.br/17/07/2026/ataque-de-ransomware-conduzido-por-um-agente-de-ia-acende-alerta-para-empresas/",
+          "ransomware"
+        ],
+        [
+          "2026-07-17",
+          "https://tiinside.com.br/17/07/2026/apenas-23-das-empresas-tem-estrutura-para-manter-operacoes-apos-um-ataque-cibernetico-aponta-estudo/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-07-17",
+          "https://tiinside.com.br/17/07/2026/ataque-de-ransomware-atinge-a-fairlife-subsidiaria-da-coca-cola-nos-eua/",
+          "ransomware"
+        ],
+        [
+          "2026-07-14",
+          "https://tiinside.com.br/14/07/2026/brasil-entra-na-lista-dos-10-paises-com-mais-ataques-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-07-14",
+          "https://tiinside.com.br/14/07/2026/brasil-e-o-terceiro-pais-que-mais-sofreu-ataques-ransomware-em-junho-aponta-ransomware-live/",
+          "ransomware"
+        ],
+        [
+          "2026-07-13",
+          "https://tiinside.com.br/13/07/2026/automacao-por-ia-provoca-aumento-nas-fraudes-e-nos-ataques-ciberneticos-alerta-netscout/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-07-10",
+          "https://tiinside.com.br/10/07/2026/ataque-de-ransomware-contra-o-isac-registra-vazamento-de-dados-de-500-mil-pacientes/",
+          "ransomware"
+        ],
+        [
+          "2026-07-07",
+          "https://tiinside.com.br/07/07/2026/pela-primeira-vez-norte-e-nordeste-estao-entre-os-principais-alvos-de-ddos-no-brasil/",
+          "DDoS"
+        ],
+        [
+          "2026-07-02",
+          "https://tiinside.com.br/02/07/2026/a-proxima-crise-corporativa-pode-nao-ser-um-ransomware-mas-a-ia-agentica/",
+          "ransomware"
+        ],
+        [
+          "2026-06-09",
+          "https://tiinside.com.br/09/06/2026/crescimento-em-volume-de-apostas-na-copa-do-mundo-2026-expoe-riscos-de-ataques-ciberneticos-afirma-data-rudder/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-06-08",
+          "https://tiinside.com.br/08/06/2026/22-segundos-e-a-nova-velocidade-do-ataque-cibernetico-segundo-relatorio/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-06-03",
+          "https://tiinside.com.br/03/06/2026/o-ifood-confirma-vazamento-de-dados-de-cerca-de-12-milhao-de-clientes/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-05-13",
+          "https://tiinside.com.br/13/05/2026/novo-seguro-da-tokio-marine-cobre-perdas-financeiras-causadas-por-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-05-12",
+          "https://tiinside.com.br/12/05/2026/ataques-de-identidade-ja-sao-origem-de-67-dos-incidentes-ciberneticos/",
+          "incidentes cibernéticos"
+        ],
+        [
+          "2026-05-12",
+          "https://tiinside.com.br/12/05/2026/bc-comunica-incidente-de-seguranca-na-credifit/",
+          "incidente de segurança"
+        ],
+        [
+          "2026-05-11",
+          "https://tiinside.com.br/11/05/2026/metade-das-multinacionais-ve-ataques-ciberneticos-como-risco-para-os-proximos-cinco-anos-aponta-howden/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-05-11",
+          "https://tiinside.com.br/11/05/2026/brasil-foi-vitima-de-7538-bilhoes-de-tentativas-de-ataques-ciberneticos-em-2025-aponta-fortinet/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-05-05",
+          "https://tiinside.com.br/05/05/2026/como-as-instituicoes-financeiras-estao-se-protegendo-dos-ataques-ciberneticos-no-que-tange-as-empresas/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-04-29",
+          "https://tiinside.com.br/29/04/2026/abuso-de-qemu-expoe-nova-estrategia-para-ocultar-ataques-e-acelerar-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-04-17",
+          "https://tiinside.com.br/17/04/2026/ciberataques-silenciosos-e-impulsionados-por-ia-ja-custam-us-105-tri-ao-ano-alerta-ntt-data/",
+          "Ciberataques"
+        ],
+        [
+          "2026-04-17",
+          "https://tiinside.com.br/17/04/2026/86-dos-cisos-no-brasil-temem-sofrer-ataques-ciberneticos-segundo-estudo-da-proofpoint/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-04-14",
+          "https://tiinside.com.br/14/04/2026/ataques-ciberneticos-a-cadeia-de-suprimentos-custam-mais-de-us-53-bilhoes-por-ano-revela/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-04-08",
+          "https://tiinside.com.br/08/04/2026/falhas-de-software-concentram-45-das-portas-de-entrada-de-ataques-hackers-revela-vultus/",
+          "ataques hackers"
+        ],
+        [
+          "2026-03-26",
+          "https://tiinside.com.br/26/03/2026/pressao-de-ciberataques-impacta-a-continuidade-operacional-de-fabricas-na-america-latina/",
+          "ciberataques"
+        ],
+        [
+          "2026-03-26",
+          "https://tiinside.com.br/26/03/2026/soberania-ia-e-resiliencia-sao-a-chave-contra-ransomware-apontam-executivos/",
+          "ransomware"
+        ],
+        [
+          "2026-03-25",
+          "https://tiinside.com.br/25/03/2026/ciberataques-a-cadeia-de-suprimentos-dobram-no-ultimo-ano-e-geram-prejuizo-global-de-us-532-bilhoes/",
+          "Ciberataques"
+        ],
+        [
+          "2026-03-25",
+          "https://tiinside.com.br/25/03/2026/fundacao-getulio-vargas-fgv-reporta-incidente-de-seguranca/",
+          "incidente de segurança"
+        ],
+        [
+          "2026-03-25",
+          "https://tiinside.com.br/25/03/2026/vazamento-de-dados-quais-sao-as-primeiras-medidas-juridicas-que-reduzem-impacto-reputacional/",
+          "Vazamento de dados"
+        ],
+        [
+          "2026-03-23",
+          "https://tiinside.com.br/23/03/2026/btg-pactual-retoma-pix-apos-ataque-hacker-que-desviou-r-100-milhoes/",
+          "ataque hacker"
+        ],
+        [
+          "2026-03-22",
+          "https://tiinside.com.br/22/03/2026/btg-pactual-sofre-ataque-hacker-na-sua-plataforma-pix/",
+          "ataque hacker"
+        ],
+        [
+          "2026-03-12",
+          "https://tiinside.com.br/12/03/2026/65-das-empresas-afirmam-estar-preparadas-para-lidar-com-incidentes-ciberneticos-mostra-pesquisa/",
+          "incidentes cibernéticos"
+        ],
+        [
+          "2026-03-04",
+          "https://tiinside.com.br/04/03/2026/como-as-grandes-empresas-se-protegem-dos-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-02-26",
+          "https://tiinside.com.br/26/02/2026/ransomware-movimenta-us-820-milhoes-em-2025-mesmo-com-queda-nos-pagamentos/",
+          "Ransomware"
+        ],
+        [
+          "2026-02-25",
+          "https://tiinside.com.br/25/02/2026/ataque-ciberneticos-abalam-infraestrutura-de-ti-da-ufs/",
+          "Ataque cibernéticos"
+        ],
+        [
+          "2026-02-24",
+          "https://tiinside.com.br/24/02/2026/credenciais-roubadas-lideram-ataques-ciberneticos-em-2026-diz-sophos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-02-24",
+          "https://tiinside.com.br/24/02/2026/ciberataques-em-alta-velocidade-relatorio-da-crowdstrike-revela-como-a-ia-esta-revolucionando-o-crime-digital/",
+          "Ciberataques"
+        ],
+        [
+          "2026-02-23",
+          "https://tiinside.com.br/23/02/2026/brasil-integra-trio-de-paises-com-mais-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-02-18",
+          "https://tiinside.com.br/18/02/2026/cluster-inedito-de-ransomware-phenol-e-identificado-no-brasil-e-acende-alerta-sobre-nova-geracao-de-ataques-persistentes/",
+          "ransomware"
+        ],
+        [
+          "2026-02-13",
+          "https://tiinside.com.br/13/02/2026/bc-comunica-vazamento-de-dados-cadastrais-do-pix-do-agibank/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-02-10",
+          "https://tiinside.com.br/10/02/2026/ataque-hacker-rouba-r-50-milhoes-da-vert/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-02-04",
+          "https://tiinside.com.br/04/02/2026/italia-barrou-ataques-ciberneticos-a-embaixada-e-a-hotel-dos-jogos-olimpicos-de-inverno/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-02-04",
+          "https://tiinside.com.br/04/02/2026/ia-impulsiona-recorde-de-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2026-02-03",
+          "https://tiinside.com.br/03/02/2026/asper-alerta-para-nova-onda-de-ciberataques-no-linkedin/",
+          "ciberataques"
+        ],
+        [
+          "2026-01-28",
+          "https://tiinside.com.br/28/01/2026/fbi-alerta-sobre-ataques-ciberneticos-usando-qr-codes/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-01-27",
+          "https://tiinside.com.br/27/01/2026/winrar-e-utilizado-para-disparo-de-ataques-ciberneticos-revela-empresa/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-01-27",
+          "https://tiinside.com.br/27/01/2026/banco-do-nordeste-interrompe-servico-de-pix-devido-a-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2026-01-23",
+          "https://tiinside.com.br/23/01/2026/soberania-de-dados-e-resiliencia-contra-ransomware-em-ambientes-multicloud-a-verdade-que-ninguem-leva-para-o-conselho/",
+          "ransomware"
+        ],
+        [
+          "2026-01-20",
+          "https://tiinside.com.br/20/01/2026/serasa-desmente-noticia-sobre-vazamento-de-dados-divulgada-pelo-instituto-sigilo/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-01-15",
+          "https://tiinside.com.br/15/01/2026/ataques-ciberneticos-globais-disparam-em-dezembro-e-brasil-tem-avanco-de-38/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-01-13",
+          "https://tiinside.com.br/13/01/2026/estudo-expoe-cenario-critico-de-ransomware-em-2026/",
+          "ransomware"
+        ],
+        [
+          "2026-01-13",
+          "https://tiinside.com.br/13/01/2026/governo-de-roraima-confirma-ataque-cibernetico-a-sistemas-da-area-ambiental/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-01-08",
+          "https://tiinside.com.br/08/01/2026/servidores-publicos-sofrem-atraso-de-pagamento-devido-a-ataque-cibernetico/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-01-06",
+          "https://tiinside.com.br/06/01/2026/ddos-contra-o-cerebro-humano/",
+          "DDoS"
+        ]
+      ],
+      "cruzamentos": {
+        "https://tiinside.com.br/13/11/2025/cibertaques-disparam-em-outubro-com-ransomware-e-ia-explorada-por-cibercriminosos/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/15/10/2025/riscos-de-ia-generativa-escalam-e-ransomware-aumenta-46/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/13/10/2025/vazamento-de-dados-em-conversas-com-ia-levanta-alerta-de-privacidade/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/23/09/2025/proofpoint-aposta-em-colaboracao-entre-pessoas-e-agentes-de-ia-para-enfrentar-ciberataques/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/23/07/2025/avanco-do-6g-e-alta-nos-ciberataques-elevam-papel-da-ia-na-seguranca-digital/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/14/07/2025/ciberataque-de-r-1-bilhao-ao-bc-escancara-sem-ia-a-ciberseguranca-brasileira-esta-vulneravel/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/26/05/2025/brasil-registra-alta-explosiva-de-ciberataques-e-crimes-com-ia/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/01/05/2025/seu-negocio-esta-protegido-no-ambiente-digital-a-ia-pode-ser-a-melhor-defesa-contra-ciberataques-3/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/18/03/2025/85-das-empresas-no-brasil-consideram-ciberataques-de-ia-uma-ameaca-seria/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/26/02/2025/seu-negocio-esta-protegido-no-ambiente-digital-a-ia-pode-ser-a-melhor-defesa-contra-ciberataques-2/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/07/02/2025/nova-inteligencia-artificial-da-clavis-incorpora-protecao-contra-ataques-ciberneticos/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/02/01/2025/seu-negocio-esta-protegido-no-ambiente-digital-a-ia-pode-ser-a-melhor-defesa-contra-ciberataques/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/26/11/2026/agentes-de-ia-ampliam-ataques-ciberneticos-e-atingem-orgaos-governamentais-no-brasil/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/10/11/2026/franca-culpa-ira-por-ataque-hackers-aos-supermercados-2/": [
+          "geo"
+        ],
+        "https://tiinside.com.br/09/11/2026/como-a-ia-e-os-ataques-ciberneticos-afetam-a-black-friday-a-conexao-entre-queda-de-sistemas-e-lojas-falsas/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/29/10/2026/ifood-reforca-governanca-de-ia-para-reduzir-os-riscos-de-vazamento-de-dados-e-as-interrupcoes-operacionais/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/16/10/2026/g7-lancara-exercicios-para-se-proteger-contra-ataques-ciberneticos-de-ia/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/14/10/2026/ia-amplia-vantagem-em-ataques-ciberneticos-e-desafia-capacidade-de-defesa-de-sistemas-computacionais-dizem-especialista-da-ufrgs/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/06/10/2026/ia-acelera-ataques-ciberneticos-e-expoe-nova-corrida-pelo-tempo-de-resposta/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/17/09/2026/com-ia-protecao-contra-ataques-ddos-exige-abordagem-mais-automatizada/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/16/09/2026/99-dos-lideres-nacionais-admitem-que-precisam-mudar-planos-de-resposta-a-ataques-ciberneticos-devido-a-ia/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/07/08/2026/ataques-ciberneticos-crescem-44-no-brasil-ia-soberana-ganha-espaco-como-estrategia-de-defesa/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/22/07/2026/ia-democratiza-ataques-ciberneticos-e-exige-resposta-em-ate-15-minutos-alerta-pwc/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/17/07/2026/ataque-de-ransomware-conduzido-por-um-agente-de-ia-acende-alerta-para-empresas/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/13/07/2026/automacao-por-ia-provoca-aumento-nas-fraudes-e-nos-ataques-ciberneticos-alerta-netscout/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/02/07/2026/a-proxima-crise-corporativa-pode-nao-ser-um-ransomware-mas-a-ia-agentica/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/17/04/2026/ciberataques-silenciosos-e-impulsionados-por-ia-ja-custam-us-105-tri-ao-ano-alerta-ntt-data/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/26/03/2026/soberania-ia-e-resiliencia-sao-a-chave-contra-ransomware-apontam-executivos/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/24/02/2026/ciberataques-em-alta-velocidade-relatorio-da-crowdstrike-revela-como-a-ia-esta-revolucionando-o-crime-digital/": [
+          "ia"
+        ],
+        "https://tiinside.com.br/04/02/2026/ia-impulsiona-recorde-de-ciberataques/": [
+          "ia"
+        ]
+      }
+    },
+    "CISO Advisor": {
+      "dominio": "www.cisoadvisor.com.br",
+      "meses": {
+        "2025-11": 171,
+        "2025-10": 194,
+        "2025-09": 167,
+        "2025-08": 159,
+        "2025-07": 194,
+        "2025-06": 171,
+        "2025-05": 171,
+        "2025-04": 194,
+        "2025-03": 163,
+        "2025-02": 140,
+        "2025-01": 159,
+        "2026-11": 170,
+        "2026-10": 245,
+        "2026-09": 159,
+        "2026-08": 144,
+        "2026-07": 150,
+        "2026-06": 155,
+        "2026-05": 140,
+        "2026-04": 146,
+        "2026-03": 161,
+        "2026-02": 136,
+        "2026-01": 157
+      },
+      "itens": [
+        [
+          "2025-11-25",
+          "https://www.cisoadvisor.com.br/kawaiigpt-ia-facilita-ataques-ciberneticos-e-democratiza-o-crime-digital/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-11-24",
+          "https://www.cisoadvisor.com.br/iberia-confirma-vazamento-de-dados-por-meio-de-parceiro/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-11-20",
+          "https://www.cisoadvisor.com.br/ransomware-explora-falhas-em-s3-cloud-da-amazon/",
+          "Ransomware"
+        ],
+        [
+          "2025-11-20",
+          "https://www.cisoadvisor.com.br/uso-indevido-de-ia-eleva-risco-de-vazamento-de-dados-corporativos/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-11-20",
+          "https://www.cisoadvisor.com.br/cibercrime-cria-nova-plataforma-de-ransomware-as-a-service/",
+          "ransomware"
+        ],
+        [
+          "2025-11-17",
+          "https://www.cisoadvisor.com.br/cliente-da-azure-sofreu-ataque-ddos-de-157tbps/",
+          "DDoS"
+        ],
+        [
+          "2025-11-17",
+          "https://www.cisoadvisor.com.br/check-point-ransomware-cresce-48/",
+          "ransomware"
+        ],
+        [
+          "2025-11-16",
+          "https://www.cisoadvisor.com.br/ransomware-ganha-espaco-mas-grupos-perdem-coesao/",
+          "Ransomware"
+        ],
+        [
+          "2025-11-11",
+          "https://www.cisoadvisor.com.br/black-friday-aumenta-risco-de-ataques-hackers-e-exige-atencao-redobrada-das-empresas-alerta-penso-tecnologia/",
+          "ataques hackers"
+        ],
+        [
+          "2025-11-10",
+          "https://www.cisoadvisor.com.br/ataques-ciberneticos-atingem-construcao-civil-globalmente/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2025-11-03",
+          "https://www.cisoadvisor.com.br/negociadores-de-resgate-sao-acusados-de-fazer-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-11-02",
+          "https://www.cisoadvisor.com.br/vulnerabilidade-permite-vazamento-de-dados-no-claude/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-11-01",
+          "https://www.cisoadvisor.com.br/forca-tarefa-de-elite-para-resposta-emergencial-a-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-10-30",
+          "https://www.cisoadvisor.com.br/ransomware-para-linux-esta-rodando-em-windows/",
+          "Ransomware"
+        ],
+        [
+          "2025-10-27",
+          "https://www.cisoadvisor.com.br/valor-de-resgates-de-ransomware-cai-23-no-3t-de-2025/",
+          "ransomware"
+        ],
+        [
+          "2025-10-27",
+          "https://www.cisoadvisor.com.br/cidade-americana-pagou-us-150-mil-em-resgate-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-10-22",
+          "https://www.cisoadvisor.com.br/fraudes-na-black-friday-brasil-ia-e-dados-vazados-elevam-o-risco-no-comercio-eletronico/",
+          "dados vazados"
+        ],
+        [
+          "2025-10-21",
+          "https://www.cisoadvisor.com.br/ransomware-everest-assume-autoria-de-caos-no-check-in-aereo-da-europa/",
+          "Ransomware"
+        ],
+        [
+          "2025-10-18",
+          "https://www.cisoadvisor.com.br/brasileiro-preso-por-participar-de-grupo-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-10-16",
+          "https://www.cisoadvisor.com.br/microsoft-revoga-certificados-usados-por-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-10-16",
+          "https://www.cisoadvisor.com.br/qilin-expande-ransomware-com-infraestrutura-blindada/",
+          "ransomware"
+        ],
+        [
+          "2025-10-15",
+          "https://www.cisoadvisor.com.br/ataques-ciberneticos-ameacam-setor-financeiro/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2025-10-13",
+          "https://www.cisoadvisor.com.br/harvard-investiga-vazamento-por-ransomware-clop/",
+          "ransomware"
+        ],
+        [
+          "2025-10-09",
+          "https://www.cisoadvisor.com.br/ransomware-na-america-latina-metade-e-no-brasil/",
+          "Ransomware"
+        ],
+        [
+          "2025-10-08",
+          "https://www.cisoadvisor.com.br/drones-mitigam-ataques-ciberneticos-em-pleno-voo/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-10-08",
+          "https://www.cisoadvisor.com.br/hackers-chineses-automatizam-campanhas-de-ransomware-com-chatgpt/",
+          "ransomware"
+        ],
+        [
+          "2025-10-07",
+          "https://www.cisoadvisor.com.br/enisa-alerta-79-dos-ciberataques-tem-motivacao-politica/",
+          "ciberataques"
+        ],
+        [
+          "2025-10-05",
+          "https://www.cisoadvisor.com.br/quadrilha-de-ransomware-ataca-clientes-da-salesforce/",
+          "ransomware"
+        ],
+        [
+          "2025-10-05",
+          "https://www.cisoadvisor.com.br/pagar-ransomware-veja-quanta-coisa-pode-dar-errado/",
+          "ransomware"
+        ],
+        [
+          "2025-10-05",
+          "https://www.cisoadvisor.com.br/especialistas-discutem-suposto-ataque-cibernetico-de-israel-ao-porto-do-ira/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-10-01",
+          "https://www.cisoadvisor.com.br/google-drive-ganha-defesa-contra-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-09-29",
+          "https://www.cisoadvisor.com.br/ransomware-contra-backup-eleva-em-ate-8x-o-valor-do-resgate/",
+          "Ransomware"
+        ],
+        [
+          "2025-09-23",
+          "https://www.cisoadvisor.com.br/alto-risco-de-ddos-para-provedores-diz-ceo-da-huge-networks/",
+          "DDoS"
+        ],
+        [
+          "2025-09-23",
+          "https://www.cisoadvisor.com.br/ataque-ddos-atinge-222-tbps/",
+          "DDoS"
+        ],
+        [
+          "2025-09-20",
+          "https://www.cisoadvisor.com.br/ataque-a-check-in-paralisa-aeroportos-na-europa/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-09-18",
+          "https://www.cisoadvisor.com.br/ataque-hacker-libera-lavanderia-para-estudantes/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-09-16",
+          "https://www.cisoadvisor.com.br/pesquisadores-analisam-falhas-do-yurei-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-09-15",
+          "https://www.cisoadvisor.com.br/licoes-aprendidas-no-ciberataque-contra-operacoes-do-pix/",
+          "ciberataque"
+        ],
+        [
+          "2025-09-14",
+          "https://www.cisoadvisor.com.br/novo-ransomware-faz-bypass-em-secure-boot-de-uefi/",
+          "ransomware"
+        ],
+        [
+          "2025-09-12",
+          "https://www.cisoadvisor.com.br/killsec-ransomware-em-ataques-ao-setor-de-saude-no-brasil/",
+          "Ransomware"
+        ],
+        [
+          "2025-09-11",
+          "https://www.cisoadvisor.com.br/ministerio-da-economia-do-panama-confirma-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-09-10",
+          "https://www.cisoadvisor.com.br/lider-do-lockergoga-e-acusado-de-250-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-09-09",
+          "https://www.cisoadvisor.com.br/post-na-dark-web-aponta-vazamento-de-dados-no-aiqfome/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-09-05",
+          "https://www.cisoadvisor.com.br/ataque-cibernetico-afeta-operacoes-da-bridgestone/",
+          "Ataque cibernético"
+        ],
+        [
+          "2025-09-03",
+          "https://www.cisoadvisor.com.br/rapperbot-usa-nvrs-para-ataques-ddos-de-ate-7-tbps/",
+          "DDoS"
+        ],
+        [
+          "2025-09-02",
+          "https://www.cisoadvisor.com.br/jaguar-land-rover-sofre-incidente-cibernetico/",
+          "incidente cibernético"
+        ],
+        [
+          "2025-08-31",
+          "https://www.cisoadvisor.com.br/fragmentacao-marca-novo-cenario-do-ecossistema-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-08-26",
+          "https://www.cisoadvisor.com.br/novo-ransomware-baseado-em-ia-ameaca-windows-e-linux/",
+          "ransomware"
+        ],
+        [
+          "2025-08-25",
+          "https://www.cisoadvisor.com.br/ransomware-atinge-sistemas-de-fabricante-de-tecnologia/",
+          "Ransomware"
+        ],
+        [
+          "2025-08-21",
+          "https://www.cisoadvisor.com.br/ransomware-warlock-explora-falha-no-sharepoint/",
+          "Ransomware"
+        ],
+        [
+          "2025-08-14",
+          "https://www.cisoadvisor.com.br/ransomware-crypto24-dribla-defesas-de-seguranca/",
+          "Ransomware"
+        ],
+        [
+          "2025-08-13",
+          "https://www.cisoadvisor.com.br/brasil-sofre-314-bilhoes-de-ataques-ciberneticos-no-1o-semestre-de-2025/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-08-11",
+          "https://www.cisoadvisor.com.br/dinamica-atual-do-ransomware-global/",
+          "ransomware"
+        ],
+        [
+          "2025-08-11",
+          "https://www.cisoadvisor.com.br/acao-internacional-contra-ransomware-blacksuit/",
+          "ransomware"
+        ],
+        [
+          "2025-08-07",
+          "https://www.cisoadvisor.com.br/oito-grupos-de-ransomware-usando-assassino-de-edrs/",
+          "ransomware"
+        ],
+        [
+          "2025-08-06",
+          "https://www.cisoadvisor.com.br/buser-comunica-incidente-de-seguranca/",
+          "incidente de segurança"
+        ],
+        [
+          "2025-08-04",
+          "https://www.cisoadvisor.com.br/nova-ferramenta-acelera-resposta-a-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-08-01",
+          "https://www.cisoadvisor.com.br/tatica-de-ransomware-ja-inclui-ameacas-fisicas-a-executivos/",
+          "ransomware"
+        ],
+        [
+          "2025-07-31",
+          "https://www.cisoadvisor.com.br/carteis-de-ransomware-em-alta-valor-de-resgates-em-queda/",
+          "ransomware"
+        ],
+        [
+          "2025-07-30",
+          "https://www.cisoadvisor.com.br/estado-de-emergencia-em-st-paul-minnesota-apos-ciberataque/",
+          "ciberataque"
+        ],
+        [
+          "2025-07-27",
+          "https://www.cisoadvisor.com.br/eua-derrubam-sites-do-ransomware-blacksuit/",
+          "ransomware"
+        ],
+        [
+          "2025-07-24",
+          "https://www.cisoadvisor.com.br/ataques-ao-sharepoint-estao-trazendo-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-07-23",
+          "https://www.cisoadvisor.com.br/grupo-de-ransomware-adota-ia-chatbot-em-negociacoes/",
+          "ransomware"
+        ],
+        [
+          "2025-07-22",
+          "https://www.cisoadvisor.com.br/aumento-de-ataques-de-ransomware-interlock/",
+          "ransomware"
+        ],
+        [
+          "2025-07-20",
+          "https://www.cisoadvisor.com.br/akira-amplia-ofensiva-de-ransomware-global/",
+          "Ransomware"
+        ],
+        [
+          "2025-07-17",
+          "https://www.cisoadvisor.com.br/nova-familia-de-botnets-inova-com-metodologias-de-ataques-ddos/",
+          "DDoS"
+        ],
+        [
+          "2025-07-17",
+          "https://www.cisoadvisor.com.br/seguradora-coreana-sgi-sofre-ataque-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-07-17",
+          "https://www.cisoadvisor.com.br/ataques-ddos-hipervolumetricos-disparam/",
+          "DDoS"
+        ],
+        [
+          "2025-07-09",
+          "https://www.cisoadvisor.com.br/ingram-micro-comeca-a-restaurar-sistemas-apos-ataque-cibernetico/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-07-07",
+          "https://www.cisoadvisor.com.br/saude-ti-e-eventos-na-mira-de-novo-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-07-05",
+          "https://www.cisoadvisor.com.br/ingram-micro-paralisada-em-ataque-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-07-03",
+          "https://www.cisoadvisor.com.br/ransomware-hunters-encerra-operacao-e-distribui-chaves/",
+          "Ransomware"
+        ],
+        [
+          "2025-07-01",
+          "https://www.cisoadvisor.com.br/banco-regional-americano-sofre-ataque-cibernetico/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-07-01",
+          "https://www.cisoadvisor.com.br/66-das-vitimas-de-ransomware-no-brasil-pagaram-resgate/",
+          "ransomware"
+        ],
+        [
+          "2025-06-30",
+          "https://www.cisoadvisor.com.br/companhias-aereas-se-tornam-alvo-de-grupo-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-06-25",
+          "https://www.cisoadvisor.com.br/cresce-40-ddos-com-duracao-inferior-a-5-minutos/",
+          "DDoS"
+        ],
+        [
+          "2025-06-24",
+          "https://www.cisoadvisor.com.br/correios-informam-a-clientes-possivel-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-06-24",
+          "https://www.cisoadvisor.com.br/risco-de-ciberataques-iranianos-segue-elevado/",
+          "ciberataques"
+        ],
+        [
+          "2025-06-22",
+          "https://www.cisoadvisor.com.br/eua-esperam-tres-meses-de-ciberataques-do-ira/",
+          "ciberataques"
+        ],
+        [
+          "2025-06-22",
+          "https://www.cisoadvisor.com.br/brasil-gerou-25-do-trafego-em-ataque-ddos-recorde/",
+          "DDoS"
+        ],
+        [
+          "2025-06-17",
+          "https://www.cisoadvisor.com.br/servidores-langflow-explorados-para-ddos/",
+          "DDoS"
+        ],
+        [
+          "2025-06-16",
+          "https://www.cisoadvisor.com.br/fabrica-alema-pede-falencia-apos-ataque-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-06-15",
+          "https://www.cisoadvisor.com.br/ransomware-anubis-cobra-resgate-e-destroi-dados/",
+          "Ransomware"
+        ],
+        [
+          "2025-06-13",
+          "https://www.cisoadvisor.com.br/falha-no-simplehelp-facilita-ataques-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-06-12",
+          "https://www.cisoadvisor.com.br/ransomware-com-ia-do-ataque-a-exfiltracao-25-minutos/",
+          "Ransomware"
+        ],
+        [
+          "2025-06-04",
+          "https://www.cisoadvisor.com.br/triplica-numero-de-vitimas-do-ransomware-play/",
+          "ransomware"
+        ],
+        [
+          "2025-06-04",
+          "https://www.cisoadvisor.com.br/ransomware-e-outros-males-crescendo-em-ot/",
+          "Ransomware"
+        ],
+        [
+          "2025-05-29",
+          "https://www.cisoadvisor.com.br/connectwise-confirma-ataque-cibernetico/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-05-28",
+          "https://www.cisoadvisor.com.br/falhas-no-simplehelp-levaram-a-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-05-27",
+          "https://www.cisoadvisor.com.br/operacao-endgame-remove-300-servidores-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-05-27",
+          "https://www.cisoadvisor.com.br/ransomware-dragonforce-explora-falhas-em-rmm/",
+          "Ransomware"
+        ],
+        [
+          "2025-05-27",
+          "https://www.cisoadvisor.com.br/ransomware-afeta-sistemas-da-mathworks/",
+          "Ransomware"
+        ],
+        [
+          "2025-05-23",
+          "https://www.cisoadvisor.com.br/fabricante-de-tenis-comunica-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-05-21",
+          "https://www.cisoadvisor.com.br/ransomware-3am-usa-falsas-chamadas-de-suporte/",
+          "Ransomware"
+        ],
+        [
+          "2025-05-21",
+          "https://www.cisoadvisor.com.br/ataque-cibernetico-derruba-operadora-americana/",
+          "Ataque cibernético"
+        ],
+        [
+          "2025-05-20",
+          "https://www.cisoadvisor.com.br/fonte-de-ransomware-as-a-service-vaza-na-dark-web/",
+          "ransomware"
+        ],
+        [
+          "2025-05-19",
+          "https://www.cisoadvisor.com.br/httpbot-eleva-risco-de-ddos-furtivos/",
+          "DDoS"
+        ],
+        [
+          "2025-05-17",
+          "https://www.cisoadvisor.com.br/novo-ransomware-estreia-no-brasil-com-danos-de-r-400m/",
+          "ransomware"
+        ],
+        [
+          "2025-05-15",
+          "https://www.cisoadvisor.com.br/falhas-no-sap-netweaver-sao-exploradas-por-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-05-13",
+          "https://www.cisoadvisor.com.br/ransomware-cresce-15-na-america-latina/",
+          "Ransomware"
+        ],
+        [
+          "2025-05-08",
+          "https://www.cisoadvisor.com.br/ransomware-recebeu-pagamento-e-vazou-dados/",
+          "Ransomware"
+        ],
+        [
+          "2025-05-06",
+          "https://www.cisoadvisor.com.br/gunra-ransomware-global-usa-taticas-avancadas-de-extorsao/",
+          "ransomware"
+        ],
+        [
+          "2025-05-05",
+          "https://www.cisoadvisor.com.br/ataques-de-ransomware-no-agro-dobraram-em-2024/",
+          "ransomware"
+        ],
+        [
+          "2025-05-01",
+          "https://www.cisoadvisor.com.br/harrods-uk-atingida-em-ataque-cibernetico/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-05-01",
+          "https://www.cisoadvisor.com.br/grupo-de-ransomware-desaparece-sem-deixar-pistas/",
+          "ransomware"
+        ],
+        [
+          "2025-04-30",
+          "https://www.cisoadvisor.com.br/quase-50-a-mais-em-ciberameacas-e-acima-de-120-em-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-04-29",
+          "https://www.cisoadvisor.com.br/iran-afirma-ter-repelido-ataque-cibernetico-complexo/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-04-26",
+          "https://www.cisoadvisor.com.br/so-10-recuperam-bem-os-dados-apos-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-04-24",
+          "https://www.cisoadvisor.com.br/empresas-elevam-seguranca-contra-ddos/",
+          "DDoS"
+        ],
+        [
+          "2025-04-23",
+          "https://www.cisoadvisor.com.br/ransomware-cresceu-110-no-1t-de-2025/",
+          "Ransomware"
+        ],
+        [
+          "2025-04-23",
+          "https://www.cisoadvisor.com.br/grande-varejista-britanico-sofre-ataque-cibernetico/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-04-14",
+          "https://www.cisoadvisor.com.br/ransomware-busca-vitimas-com-seguro-e-backup/",
+          "Ransomware"
+        ],
+        [
+          "2025-04-09",
+          "https://www.cisoadvisor.com.br/ataque-cibernetico-atinge-divisao-da-unidas/",
+          "Ataque cibernético"
+        ],
+        [
+          "2025-04-07",
+          "https://www.cisoadvisor.com.br/hunters-muda-de-ransomware-para-extorsao-simples/",
+          "ransomware"
+        ],
+        [
+          "2025-04-07",
+          "https://www.cisoadvisor.com.br/site-de-ransomware-na-dark-web-sofre-defacement/",
+          "ransomware"
+        ],
+        [
+          "2025-04-06",
+          "https://www.cisoadvisor.com.br/credenciais-do-jira-em-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-04-06",
+          "https://www.cisoadvisor.com.br/credenciais-na-raiz-de-41-dos-incidentes-de-seguranca/",
+          "incidentes de segurança"
+        ],
+        [
+          "2025-04-03",
+          "https://www.cisoadvisor.com.br/guerra-tarifaria-favorece-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-04-01",
+          "https://www.cisoadvisor.com.br/sams-club-investiga-alegacao-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-03-31",
+          "https://www.cisoadvisor.com.br/ransomware-pode-operar-via-navegador/",
+          "Ransomware"
+        ],
+        [
+          "2025-03-30",
+          "https://www.cisoadvisor.com.br/redcurl-agora-usa-ransomware-em-ataques/",
+          "ransomware"
+        ],
+        [
+          "2025-03-30",
+          "https://www.cisoadvisor.com.br/dispositivos-medicos-vulneraveis-a-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-03-26",
+          "https://www.cisoadvisor.com.br/playboy-locker-novo-servico-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-03-25",
+          "https://www.cisoadvisor.com.br/van-helsing-ransomware-atinge-windows-arm-esxi/",
+          "ransomware"
+        ],
+        [
+          "2025-03-17",
+          "https://www.cisoadvisor.com.br/pesquisador-cria-ferramenta-contra-ransomware-akira/",
+          "ransomware"
+        ],
+        [
+          "2025-03-15",
+          "https://www.cisoadvisor.com.br/gru-airport-sofreu-ataque-hacker-esta-tarde/",
+          "ataque hacker"
+        ],
+        [
+          "2025-03-13",
+          "https://www.cisoadvisor.com.br/cisa-alerta-sobre-os-risco-do-ransomware-medusa/",
+          "ransomware"
+        ],
+        [
+          "2025-03-11",
+          "https://www.cisoadvisor.com.br/como-foi-o-ciberataque-a-plataforma-x-ex-twitter/",
+          "ciberataque"
+        ],
+        [
+          "2025-03-10",
+          "https://www.cisoadvisor.com.br/x-esta-instavel-no-mundo-inteiro/",
+          "DDoS"
+        ],
+        [
+          "2025-03-09",
+          "https://www.cisoadvisor.com.br/correio-entrega-cartas-com-ameaca-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-03-07",
+          "https://www.cisoadvisor.com.br/ataque-de-ransomware-comecou-em-camera/",
+          "ransomware"
+        ],
+        [
+          "2025-03-05",
+          "https://www.cisoadvisor.com.br/ransomware-usa-golpe-do-suporte-na-busca-de-vitimas/",
+          "Ransomware"
+        ],
+        [
+          "2025-02-20",
+          "https://www.cisoadvisor.com.br/novo-grupo-de-ransomware-ataca-apenas-no-brasil/",
+          "ransomware"
+        ],
+        [
+          "2025-02-19",
+          "https://www.cisoadvisor.com.br/em-96-000-kevs-68-vinculadas-a-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-02-12",
+          "https://www.cisoadvisor.com.br/banco-neon-reconhece-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-02-11",
+          "https://www.cisoadvisor.com.br/presos-os-dois-operadores-do-ransomware-phobos/",
+          "ransomware"
+        ],
+        [
+          "2025-02-05",
+          "https://www.cisoadvisor.com.br/resgates-de-ransomware-cairam-35-em-2024/",
+          "ransomware"
+        ],
+        [
+          "2025-02-03",
+          "https://www.cisoadvisor.com.br/firma-do-grupo-tata-comunica-incidente-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-02-02",
+          "https://www.cisoadvisor.com.br/ransomware-exige-resgate-de-us-125-mil-em-baguetes/",
+          "Ransomware"
+        ],
+        [
+          "2025-01-27",
+          "https://www.cisoadvisor.com.br/grupo-alega-ataque-de-ransomware-a-banco-da-india/",
+          "ransomware"
+        ],
+        [
+          "2025-01-22",
+          "https://www.cisoadvisor.com.br/cloudflare-registra-ddos-recorde-de-5-6-tbps/",
+          "DDoS"
+        ],
+        [
+          "2025-01-21",
+          "https://www.cisoadvisor.com.br/novo-ransomware-desativa-seguranca-e-destroi-backups/",
+          "ransomware"
+        ],
+        [
+          "2025-01-21",
+          "https://www.cisoadvisor.com.br/ransomware-usa-chamadas-no-teams-para-atacar/",
+          "Ransomware"
+        ],
+        [
+          "2025-01-20",
+          "https://www.cisoadvisor.com.br/falha-na-api-do-chatgpt-facilita-ataques-ddos/",
+          "DDoS"
+        ],
+        [
+          "2025-01-16",
+          "https://www.cisoadvisor.com.br/brasil-em-7o-lugar-no-ransomware-em-2024/",
+          "ransomware"
+        ],
+        [
+          "2025-01-14",
+          "https://www.cisoadvisor.com.br/reino-unido-quer-proibir-pagamento-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-01-13",
+          "https://www.cisoadvisor.com.br/ransomware-ataca-buckets-s-3-com-ferramentas-aws/",
+          "Ransomware"
+        ],
+        [
+          "2025-01-10",
+          "https://www.cisoadvisor.com.br/funksec-utiliza-ia-para-impulsionar-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-01-09",
+          "https://www.cisoadvisor.com.br/ransomware-perdeu-forca-mas-cobrou-caro-em-2024/",
+          "Ransomware"
+        ],
+        [
+          "2025-01-08",
+          "https://www.cisoadvisor.com.br/ransomware-de-infraestrutura-critica-ataca-forte-no-brasil/",
+          "Ransomware"
+        ],
+        [
+          "2025-01-07",
+          "https://www.cisoadvisor.com.br/2-000-ataques-de-ransomware-a-infraestruturas-criticas/",
+          "ransomware"
+        ],
+        [
+          "2025-01-03",
+          "https://www.cisoadvisor.com.br/atos-desmente-boato-de-ataque-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-11-25",
+          "https://www.cisoadvisor.com.br/hbhc-vazamento-fifa/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-11-20",
+          "https://www.cisoadvisor.com.br/ransomware-353-ataques-no-t3-2026-alta-de-20/",
+          "Ransomware"
+        ],
+        [
+          "2026-11-15",
+          "https://www.cisoadvisor.com.br/tsmc-confirma-vazamento-de-dados-de-funcionarios/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-11-12",
+          "https://www.cisoadvisor.com.br/brasil-sofre-487-mil-ataques-ddos-no-primeiro-semestre-de-2026/",
+          "DDoS"
+        ],
+        [
+          "2026-11-09",
+          "https://www.cisoadvisor.com.br/brasil-e-quarto-pais-em-ataques-de-ransomware-em-outubro/",
+          "ransomware"
+        ],
+        [
+          "2026-11-02",
+          "https://www.cisoadvisor.com.br/mercado-bitcoin-suspende-saques-apos-incidente-de-seguranca/",
+          "incidente de segurança"
+        ],
+        [
+          "2026-11-02",
+          "https://www.cisoadvisor.com.br/synology-alerta-para-ransomware-c3rb3r-contra-nas/",
+          "ransomware"
+        ],
+        [
+          "2026-10-29",
+          "https://www.cisoadvisor.com.br/ataques-ddos-no-brasil-superam-1-milhao-em-agosto/",
+          "DDoS"
+        ],
+        [
+          "2026-10-26",
+          "https://www.cisoadvisor.com.br/brasil-registra-487-mil-ataques-ddos-no-primeiro-semestre/",
+          "DDoS"
+        ],
+        [
+          "2026-10-26",
+          "https://www.cisoadvisor.com.br/brasil-supera-media-global-de-ataques-ciberneticos-em-setembro/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-10-12",
+          "https://www.cisoadvisor.com.br/carrefour-entre-vitimas-de-ataque-cibernetico-na-franca/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-10-09",
+          "https://www.cisoadvisor.com.br/brasil-malware-de-ddos-em-celulares-baratos/",
+          "DDoS"
+        ],
+        [
+          "2026-10-04",
+          "https://www.cisoadvisor.com.br/modelo-mythos-da-anthropic-pode-viabilizar-ataques-ciberneticos-em-larga-escala/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-10-04",
+          "https://www.cisoadvisor.com.br/organizacoes-de-educacao-se-recuperam-mais-rapido-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-10-04",
+          "https://www.cisoadvisor.com.br/canadense-westjet-airlines-informa-incidente-cibernetico/",
+          "incidente cibernético"
+        ],
+        [
+          "2026-10-04",
+          "https://www.cisoadvisor.com.br/ddos-contra-provedores-de-acesso-no-mato-grosso-do-sul/",
+          "DDoS"
+        ],
+        [
+          "2026-10-04",
+          "https://www.cisoadvisor.com.br/ataque-cibernetico-a-hawaiian-airlines-sistemas-de-reservas-atingidos/",
+          "Ataque cibernético"
+        ],
+        [
+          "2026-10-04",
+          "https://www.cisoadvisor.com.br/correios-informam-a-clientes-possivel-vazamento-de-dados-2/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-10-04",
+          "https://www.cisoadvisor.com.br/ciberataque-ao-washington-post-pega-emails-da-redacao/",
+          "Ciberataque"
+        ],
+        [
+          "2026-10-04",
+          "https://www.cisoadvisor.com.br/12-ataques-ddos-mitigados-em-5-minutos-total-de-41tbps/",
+          "DDoS"
+        ],
+        [
+          "2026-10-01",
+          "https://www.cisoadvisor.com.br/governos-sao-o-setor-mais-afetado-por-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2026-09-22",
+          "https://www.cisoadvisor.com.br/brasil-tem-baixa-prontidao-contra-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-09-20",
+          "https://www.cisoadvisor.com.br/huge-networks-aponta-alta-de-85-em-ataques-ddos/",
+          "DDoS"
+        ],
+        [
+          "2026-09-17",
+          "https://www.cisoadvisor.com.br/apreendidos-dominios-do-ddos-as-a-service-do-nightmarestresser/",
+          "DDoS"
+        ],
+        [
+          "2026-09-15",
+          "https://www.cisoadvisor.com.br/netscout-anuncia-novo-recurso-contra-ddos/",
+          "DDoS"
+        ],
+        [
+          "2026-09-14",
+          "https://www.cisoadvisor.com.br/falha-critica-no-vcenter-e-explorada-em-ransomware/",
+          "Ransomware"
+        ],
+        [
+          "2026-09-10",
+          "https://www.cisoadvisor.com.br/cisco-fmc-falhas-exploradas-por-ransomware-e-hackers-estatais/",
+          "ransomware"
+        ],
+        [
+          "2026-09-09",
+          "https://www.cisoadvisor.com.br/brasil-registra-recorde-em-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-09-07",
+          "https://www.cisoadvisor.com.br/ataques-ciberneticos-abalam-cartorios-franceses/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-08-25",
+          "https://www.cisoadvisor.com.br/ddos-macico-derruba-servicos-digitais-do-governo-noruegues/",
+          "DDoS"
+        ],
+        [
+          "2026-08-19",
+          "https://www.cisoadvisor.com.br/ransomware-medusa-ja-fez-mais-de-500-vitimas/",
+          "Ransomware"
+        ],
+        [
+          "2026-08-18",
+          "https://www.cisoadvisor.com.br/cisa-confirma-exploracao-de-falha-do-windows-por-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-08-17",
+          "https://www.cisoadvisor.com.br/clop-lista-ge-philips-e-shell-em-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-08-17",
+          "https://www.cisoadvisor.com.br/julho-bate-recorde-global-de-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-08-16",
+          "https://www.cisoadvisor.com.br/uber-freight-confirma-incidente-cibernetico/",
+          "incidente cibernético"
+        ],
+        [
+          "2026-08-16",
+          "https://www.cisoadvisor.com.br/ataques-ciberneticos-podem-atingir-faccoes-do-brasil/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-08-11",
+          "https://www.cisoadvisor.com.br/ataques-ddos-acima-de-1-tbps-crescem-cinco-vezes-no-2o-trimestre/",
+          "DDoS"
+        ],
+        [
+          "2026-08-10",
+          "https://www.cisoadvisor.com.br/ransomware-explora-falhas-criticas-em-gateways-sonicwall-sma1000/",
+          "Ransomware"
+        ],
+        [
+          "2026-08-06",
+          "https://www.cisoadvisor.com.br/grupo-de-ransomware-rouba-credenciais-analisando-a-ram/",
+          "ransomware"
+        ],
+        [
+          "2026-08-06",
+          "https://www.cisoadvisor.com.br/netscout-leva-capacidade-de-mitigacao-de-ddos-a-33-tbps/",
+          "DDoS"
+        ],
+        [
+          "2026-08-06",
+          "https://www.cisoadvisor.com.br/unit-42-mapeia-agente-autonomo-de-ia-em-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-08-04",
+          "https://www.cisoadvisor.com.br/estudo-indica-recorde-de-ddos-e-pico-de-4-5-tbps/",
+          "DDoS"
+        ],
+        [
+          "2026-08-03",
+          "https://www.cisoadvisor.com.br/inc-ransomware-explora-falhas-no-sonicwall-sma1000/",
+          "Ransomware"
+        ],
+        [
+          "2026-07-31",
+          "https://www.cisoadvisor.com.br/cisa-alerta-para-ataques-ciberneticos-a-sistemas-de-agua-nos-eua/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-07-22",
+          "https://www.cisoadvisor.com.br/brasil-lidera-ataques-de-ransomware-na-america-latina/",
+          "ransomware"
+        ],
+        [
+          "2026-07-21",
+          "https://www.cisoadvisor.com.br/ciberataque-a-ey-expos-dados-fiscais-de-clientes/",
+          "Ciberataque"
+        ],
+        [
+          "2026-07-19",
+          "https://www.cisoadvisor.com.br/ransomware-the-gentlemen-lidera-no-2t-de-2026/",
+          "Ransomware"
+        ],
+        [
+          "2026-07-18",
+          "https://www.cisoadvisor.com.br/falha-hollowbyte-permite-ddos-em-servidores-openssl/",
+          "DDoS"
+        ],
+        [
+          "2026-07-10",
+          "https://www.cisoadvisor.com.br/grupo-japones-perde-36-do-lucro-por-ataque-cibernetico/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-07-09",
+          "https://www.cisoadvisor.com.br/goddamn-ransomware-usa-driver-assinado-pela-microsoft/",
+          "ransomware"
+        ],
+        [
+          "2026-07-08",
+          "https://www.cisoadvisor.com.br/anpd-investiga-isac-por-vazamento-de-dados-de-500-mil-pacientes/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-07-08",
+          "https://www.cisoadvisor.com.br/brasil-e-epicentro-de-ransomware-em-saude-na-america-latina/",
+          "ransomware"
+        ],
+        [
+          "2026-07-05",
+          "https://www.cisoadvisor.com.br/primeiro-ataque-de-ransomware-conduzido-por-agente-de-ia/",
+          "ransomware"
+        ],
+        [
+          "2026-07-02",
+          "https://www.cisoadvisor.com.br/fortibleed-alimenta-ataques-de-ransomware-diz-a-socradar/",
+          "ransomware"
+        ],
+        [
+          "2026-07-01",
+          "https://www.cisoadvisor.com.br/fortibleed-roubo-de-credenciais-ligado-aos-ransomwares-inc-e-lynx/",
+          "ransomware"
+        ],
+        [
+          "2026-06-29",
+          "https://www.cisoadvisor.com.br/ataque-a-jaguar-land-rover-usou-ransomware-avancado/",
+          "ransomware"
+        ],
+        [
+          "2026-06-24",
+          "https://www.cisoadvisor.com.br/misticrat-abre-portas-para-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-06-23",
+          "https://www.cisoadvisor.com.br/ciberataques-sistemicos-pressionam-mercado-de-resseguros/",
+          "Ciberataques"
+        ],
+        [
+          "2026-06-23",
+          "https://www.cisoadvisor.com.br/cedro-textil-sofre-ataque-cibernetico-e-aciona-resposta/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-06-23",
+          "https://www.cisoadvisor.com.br/bancos-e-financeiras-77-sofreram-ataque-cibernetico-material/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-06-18",
+          "https://www.cisoadvisor.com.br/ransomware-e-o-pior-incidente-dura-25-dias-custa-us-53m/",
+          "Ransomware"
+        ],
+        [
+          "2026-06-15",
+          "https://www.cisoadvisor.com.br/github-atualiza-o-gerenciador-npm-contra-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-06-10",
+          "https://www.cisoadvisor.com.br/brasil-e-o-2o-pais-mais-atingido-por-ataques-ddos/",
+          "DDoS"
+        ],
+        [
+          "2026-05-29",
+          "https://www.cisoadvisor.com.br/hospitais-treinam-para-manter-operacoes-durante-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2026-05-29",
+          "https://www.cisoadvisor.com.br/cyber-ataque-e-o-risco-mais-temido-pelos-top-ceos/",
+          "Ciberataque"
+        ],
+        [
+          "2026-05-20",
+          "https://www.cisoadvisor.com.br/setor-financeiro-e-o-maior-alvo-de-ddos/",
+          "DDoS"
+        ],
+        [
+          "2026-05-16",
+          "https://www.cisoadvisor.com.br/dez-grupos-concentram-70-dos-ataques-de-ransosmware/",
+          "ransomware"
+        ],
+        [
+          "2026-05-14",
+          "https://www.cisoadvisor.com.br/operacao-prende-hackers-e-operadores-de-ataques-digitais/",
+          "ataques digitais"
+        ],
+        [
+          "2026-05-14",
+          "https://www.cisoadvisor.com.br/banco-do-nordeste-perdeu-r-1466-milhoes-em-ciberataque/",
+          "ciberataque"
+        ],
+        [
+          "2026-05-11",
+          "https://www.cisoadvisor.com.br/phishing-em-empresa-de-agua-gera-multa-de-e11-mi/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-05-10",
+          "https://www.cisoadvisor.com.br/universidades-negociam-para-evitar-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-05-10",
+          "https://www.cisoadvisor.com.br/empresas-escondem-89-dos-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-05-08",
+          "https://www.cisoadvisor.com.br/novo-ransomware-destroi-dados-de-forma-permanente-alerta-veeam/",
+          "ransomware"
+        ],
+        [
+          "2026-05-08",
+          "https://www.cisoadvisor.com.br/gigante-de-edutech-pode-ter-pago-resgate-milionario/",
+          "ransomware"
+        ],
+        [
+          "2026-05-06",
+          "https://www.cisoadvisor.com.br/ddos-contra-a-canonical-retarda-downloads-do-ubuntu/",
+          "DDoS"
+        ],
+        [
+          "2026-05-05",
+          "https://www.cisoadvisor.com.br/vimeo-sofre-vazamento-de-dados-de-119-mil-clientes-e-usuarios/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-05-04",
+          "https://www.cisoadvisor.com.br/cpanel-whm-sob-ataque-com-ransomware-e-mirai/",
+          "ransomware"
+        ],
+        [
+          "2026-04-28",
+          "https://www.cisoadvisor.com.br/ransomware-vect-2-0-destroi-arquivos-sem-recuperacao-possivel/",
+          "Ransomware"
+        ],
+        [
+          "2026-04-23",
+          "https://www.cisoadvisor.com.br/como-funciona-o-ramp-mercado-russo-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-04-22",
+          "https://www.cisoadvisor.com.br/eua-debatem-tratar-ransomware-em-hospitais-como-terrorismo/",
+          "ransomware"
+        ],
+        [
+          "2026-04-21",
+          "https://www.cisoadvisor.com.br/banco-rendimento-atingido-em-ataque-segundo-portal-de-midia/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-04-20",
+          "https://www.cisoadvisor.com.br/ransomware-no-setor-automotivo-mais-que-dobrou-em-2025/",
+          "Ransomware"
+        ],
+        [
+          "2026-04-20",
+          "https://www.cisoadvisor.com.br/evento-debate-em-fortaleza-o-avanco-de-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2026-04-17",
+          "https://www.cisoadvisor.com.br/operacao-da-europol-notifica-75-mil-usuarios-de-servicos-ddos/",
+          "DDoS"
+        ],
+        [
+          "2026-04-09",
+          "https://www.cisoadvisor.com.br/botnet-faz-ddos-sob-demanda-e-evita-alvos-sensiveis-dos-eua/",
+          "DDoS"
+        ],
+        [
+          "2026-03-29",
+          "https://www.cisoadvisor.com.br/ciberataque-a-porto-na-espanha-afeta-trafego/",
+          "Ciberataque"
+        ],
+        [
+          "2026-03-16",
+          "https://www.cisoadvisor.com.br/polonia-frustra-ataque-cibernetico-a-centro-de-pesquisa-nuclear/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-03-15",
+          "https://www.cisoadvisor.com.br/ira-intensifica-ciberataques-contra-infraestrutura-critica-dos-eua/",
+          "ciberataques"
+        ],
+        [
+          "2026-03-15",
+          "https://www.cisoadvisor.com.br/negociador-de-ransomware-puxava-a-sardinha-para-si/",
+          "ransomware"
+        ],
+        [
+          "2026-03-10",
+          "https://www.cisoadvisor.com.br/ataques-ciberneticos-crescem-mas-custos-medios-caem/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-03-08",
+          "https://www.cisoadvisor.com.br/ia-acelera-ataques-ciberneticos-alerta-microsoft/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-03-07",
+          "https://www.cisoadvisor.com.br/akzonobel-confirmou-ter-sofrido-ataque-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-03-02",
+          "https://www.cisoadvisor.com.br/israel-anuncia-mega-ciberataque-contra-o-ira/",
+          "ciberataque"
+        ],
+        [
+          "2026-02-25",
+          "https://www.cisoadvisor.com.br/solucao-protege-llms-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-02-24",
+          "https://www.cisoadvisor.com.br/lazarus-usando-ransomware-medusa-em-ataques-financeiros/",
+          "ransomware"
+        ],
+        [
+          "2026-02-23",
+          "https://www.cisoadvisor.com.br/brasil-no-top-3-global-de-alvos-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-02-22",
+          "https://www.cisoadvisor.com.br/emirados-arabes-emitem-alerta-de-ciberataque/",
+          "ciberataque"
+        ],
+        [
+          "2026-02-19",
+          "https://www.cisoadvisor.com.br/deutsche-bahn-sofre-ataque-ddos-de-grande-escala/",
+          "DDoS"
+        ],
+        [
+          "2026-02-19",
+          "https://www.cisoadvisor.com.br/ransomware-cai-68-mas-pagamentos-batem-recorde-mostra-watchguard/",
+          "Ransomware"
+        ],
+        [
+          "2026-02-18",
+          "https://www.cisoadvisor.com.br/ransomware-para-ot-cresceu-28-em-2025/",
+          "Ransomware"
+        ],
+        [
+          "2026-02-13",
+          "https://www.cisoadvisor.com.br/prodesp-desmente-alegacao-de-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-02-06",
+          "https://www.cisoadvisor.com.br/operadora-de-oleodutos-da-romenia-sofre-ciberataque/",
+          "ciberataque"
+        ],
+        [
+          "2026-02-04",
+          "https://www.cisoadvisor.com.br/vert-identifica-incidente-de-seguranca-em-contas-correntes/",
+          "incidente de segurança"
+        ],
+        [
+          "2026-02-03",
+          "https://www.cisoadvisor.com.br/nitrogen-ransomware-bug-impede-descriptografia-de-dados/",
+          "ransomware"
+        ],
+        [
+          "2026-01-29",
+          "https://www.cisoadvisor.com.br/ataque-ddos-de-314-tbps-quebra-recorde-mundial/",
+          "DDoS"
+        ],
+        [
+          "2026-01-22",
+          "https://www.cisoadvisor.com.br/novo-ransomware-combina-taticas-avancadas-de-ataque/",
+          "ransomware"
+        ],
+        [
+          "2026-01-22",
+          "https://www.cisoadvisor.com.br/uso-de-shadow-ai-amplia-vazamento-de-dados-corporativos/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-01-21",
+          "https://www.cisoadvisor.com.br/ransomware-lockbit-5-0-ataca-multiplas-plataformas/",
+          "Ransomware"
+        ],
+        [
+          "2026-01-21",
+          "https://www.cisoadvisor.com.br/moodys-preve-explosao-de-ataques-ciberneticos-com-ia/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-01-20",
+          "https://www.cisoadvisor.com.br/ingram-micro-confirma-vazamento-de-dados-de-42-mil/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-01-09",
+          "https://www.cisoadvisor.com.br/fog-ransomware-mira-educacao-e-recreacao-nos-eua/",
+          "ransomware"
+        ],
+        [
+          "2026-01-07",
+          "https://www.cisoadvisor.com.br/crazyhunter-ransomware-go-mira-hospitais-em-taiwan/",
+          "ransomware"
+        ],
+        [
+          "2026-01-06",
+          "https://www.cisoadvisor.com.br/ataque-cibernetico-fecha-escola-higham-lane-no-reino-unido/",
+          "Ataque cibernético"
+        ]
+      ],
+      "cruzamentos": {
+        "https://www.cisoadvisor.com.br/kawaiigpt-ia-facilita-ataques-ciberneticos-e-democratiza-o-crime-digital/": [
+          "ia"
+        ],
+        "https://www.cisoadvisor.com.br/uso-indevido-de-ia-eleva-risco-de-vazamento-de-dados-corporativos/": [
+          "ia"
+        ],
+        "https://www.cisoadvisor.com.br/fraudes-na-black-friday-brasil-ia-e-dados-vazados-elevam-o-risco-no-comercio-eletronico/": [
+          "ia"
+        ],
+        "https://www.cisoadvisor.com.br/especialistas-discutem-suposto-ataque-cibernetico-de-israel-ao-porto-do-ira/": [
+          "geo"
+        ],
+        "https://www.cisoadvisor.com.br/novo-ransomware-baseado-em-ia-ameaca-windows-e-linux/": [
+          "ia"
+        ],
+        "https://www.cisoadvisor.com.br/grupo-de-ransomware-adota-ia-chatbot-em-negociacoes/": [
+          "ia"
+        ],
+        "https://www.cisoadvisor.com.br/eua-esperam-tres-meses-de-ciberataques-do-ira/": [
+          "geo"
+        ],
+        "https://www.cisoadvisor.com.br/ransomware-com-ia-do-ataque-a-exfiltracao-25-minutos/": [
+          "ia"
+        ],
+        "https://www.cisoadvisor.com.br/guerra-tarifaria-favorece-ataques-ciberneticos/": [
+          "geo"
+        ],
+        "https://www.cisoadvisor.com.br/funksec-utiliza-ia-para-impulsionar-ransomware/": [
+          "ia"
+        ],
+        "https://www.cisoadvisor.com.br/unit-42-mapeia-agente-autonomo-de-ia-em-ataques-ciberneticos/": [
+          "ia"
+        ],
+        "https://www.cisoadvisor.com.br/primeiro-ataque-de-ransomware-conduzido-por-agente-de-ia/": [
+          "ia"
+        ],
+        "https://www.cisoadvisor.com.br/ira-intensifica-ciberataques-contra-infraestrutura-critica-dos-eua/": [
+          "geo"
+        ],
+        "https://www.cisoadvisor.com.br/ia-acelera-ataques-ciberneticos-alerta-microsoft/": [
+          "ia"
+        ],
+        "https://www.cisoadvisor.com.br/israel-anuncia-mega-ciberataque-contra-o-ira/": [
+          "geo"
+        ],
+        "https://www.cisoadvisor.com.br/moodys-preve-explosao-de-ataques-ciberneticos-com-ia/": [
+          "ia"
+        ]
+      }
+    },
+    "Convergência Digital": {
+      "dominio": "convergenciadigital.com.br",
+      "meses": {
+        "2025-11": 238,
+        "2025-10": 293,
+        "2025-09": 269,
+        "2025-08": 279,
+        "2025-07": 276,
+        "2025-06": 243,
+        "2025-05": 233,
+        "2025-04": 219,
+        "2025-03": 206,
+        "2025-02": 230,
+        "2025-01": 178,
+        "2026-11": 219,
+        "2026-10": 220,
+        "2026-09": 232,
+        "2026-08": 244,
+        "2026-07": 253,
+        "2026-06": 221,
+        "2026-05": 237,
+        "2026-04": 237,
+        "2026-03": 276,
+        "2026-02": 200,
+        "2026-01": 211
+      },
+      "itens": [
+        [
+          "2025-11-18",
+          "https://convergenciadigital.com.br/mercado/cloudflare-empresa-descarta-ataque-hacker-falha-que-parou-a-internet-foi-provocada-por-um-bug-latente/",
+          "ataque hacker"
+        ],
+        [
+          "2025-11-18",
+          "https://convergenciadigital.com.br/governo/azure-da-microsoft-sofreu-ataque-massivo-de-ddos-de-157-tbps-cliente-alvo-seria-da-cloudflare/",
+          "DDoS"
+        ],
+        [
+          "2025-11-14",
+          "https://convergenciadigital.com.br/inovacao/primeiro-ciberataque-por-agentes-de-inteligencia-artificial-mira-30-empresas-e-orgaos-de-governo/",
+          "ciberataque"
+        ],
+        [
+          "2025-11-14",
+          "https://convergenciadigital.com.br/seguranca/acao-global-derruba-1-025-servidores-usados-para-espalhar-ransomware-brasil-e-o-segundo-mais-infectado/",
+          "ransomware"
+        ],
+        [
+          "2025-11-12",
+          "https://convergenciadigital.com.br/seguranca/brasil-tem-dois-ciberataques-contra-smartphones-por-minuto-54-de-todos-na-america-latina/",
+          "ciberataques"
+        ],
+        [
+          "2025-11-04",
+          "https://convergenciadigital.com.br/mercado/ataque-hacker-violacao-de-dados-doeu-e-muito-no-bolso-da-sk-telecom/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-10-30",
+          "https://convergenciadigital.com.br/mercado/ataque-hacker-que-desviou-r-813-milhoes-saiu-de-hotel-de-luxo-em-brasilia/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-10-20",
+          "https://convergenciadigital.com.br/governo/aws-parada-falha-foi-no-guardiao-dos-registros-da-internet-ataque-hacker-e-descartado/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-10-17",
+          "https://convergenciadigital.com.br/mercado/invasao-hacker-da-f5-incidente-e-tao-grave-e-alarme-de-seguranca-nacional-e-real/",
+          "Invasão hacker"
+        ],
+        [
+          "2025-09-23",
+          "https://convergenciadigital.com.br/mercado/cloudflare-mitiga-ataque-ddos-de-40-segundos-que-atingiu-222-tbps/",
+          "DDoS"
+        ],
+        [
+          "2025-09-22",
+          "https://convergenciadigital.com.br/mercado/ransomware-parou-os-aeroportos-na-europa-e-ainda-causa-estrago/",
+          "Ransomware"
+        ],
+        [
+          "2025-09-12",
+          "https://convergenciadigital.com.br/seguranca/ransomware-killsec-ataca-saude-no-brasil-e-captura-34-gb-de-exames-prontuarios-e-imagens/",
+          "Ransomware"
+        ],
+        [
+          "2025-09-08",
+          "https://convergenciadigital.com.br/seguranca/cloudflare-e-alvo-de-ataque-hacker-a-partir-de-chatbot-da-salesforce/",
+          "ataque hacker"
+        ],
+        [
+          "2025-09-05",
+          "https://convergenciadigital.com.br/governo/depois-dos-ataques-hackers-banco-central-endurece-regras-e-limita-pix-e-ted-em-r-15-mil/",
+          "ataques hackers"
+        ],
+        [
+          "2025-09-02",
+          "https://convergenciadigital.com.br/mercado/sinquia-ataque-hacker-levou-cerca-de-r-710-milhoes-em-transacoes-b2b-nao-autorizadas/",
+          "ataque hacker"
+        ],
+        [
+          "2025-09-01",
+          "https://convergenciadigital.com.br/mercado/banco-central-se-cala-sobre-novo-ataque-hacker-no-ambiente-pix-que-levou-r-670-milhoes/",
+          "ataque hacker"
+        ],
+        [
+          "2025-08-30",
+          "https://convergenciadigital.com.br/mercado/hsbc-e-o-novo-alvo-de-ataque-hacker-ao-ambiente-pix-e-perde-r-400-milhoes/",
+          "ataque hacker"
+        ],
+        [
+          "2025-08-27",
+          "https://convergenciadigital.com.br/mercado/anthopic-reage-e-impede-uso-da-ia-claude-para-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-08-05",
+          "https://convergenciadigital.com.br/mercado/brasil-e-o-quarto-pais-do-mundo-com-mais-ataques-ddos/",
+          "DDoS"
+        ],
+        [
+          "2025-07-31",
+          "https://convergenciadigital.com.br/seguranca/cert-br-lanca-guia-para-pequenas-e-medias-empresas-se-protegerem-do-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-07-24",
+          "https://convergenciadigital.com.br/mercado/hackers-usam-falha-do-sharepoint-da-microsoft-para-massificar-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-07-21",
+          "https://convergenciadigital.com.br/seguranca/ciberataques-a-smartphones-disparam-e-afetam-12-milhoes-em-tres-meses/",
+          "Ciberataques"
+        ],
+        [
+          "2025-07-17",
+          "https://convergenciadigital.com.br/mercado/ataque-hacker-banco-central-policia-recupera-r-55-milhoes-em-criptoativos/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-07-17",
+          "https://convergenciadigital.com.br/mercado/aumento-de-68-em-ataques-ddos-para-extorsao-financeira-brasil-esta-entre-os-paises-mais-atacados/",
+          "DDoS"
+        ],
+        [
+          "2025-07-17",
+          "https://convergenciadigital.com.br/mercado/ataque-hacker-banco-da-amazonia-perde-r-107-milhoes-com-acao-de-engenharia-social/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-07-11",
+          "https://convergenciadigital.com.br/mercado/ataque-hacker-banco-central-dois-novos-bancos-denunciam-prejuizo-de-r-273-milhoes/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-07-10",
+          "https://convergenciadigital.com.br/mercado/ataque-hacker-ingram-micro-retoma-vendas-mas-por-telefone-e-e-mail/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-07-08",
+          "https://convergenciadigital.com.br/governo/ataque-hacker-gabriel-galipolo-diz-que-se-sistemas-do-bc-tivessem-sido-atingidos-a-dimensao-seria-bem-pior/",
+          "Ataque Hacker"
+        ],
+        [
+          "2025-07-07",
+          "https://convergenciadigital.com.br/mercado/ingram-micro-assume-ataque-ransomware-e-parada-nos-sistemas/",
+          "ransomware"
+        ],
+        [
+          "2025-07-07",
+          "https://convergenciadigital.com.br/governo/ataque-hacker-banco-central-suspende-seis-empresas-de-desvio-suspeito-de-quase-r-1-bilhao/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-07-04",
+          "https://convergenciadigital.com.br/governo/ataque-hacker-cmsoftware-reve-governanca-de-apis-e-acessos-externos/",
+          "Ataque Hacker"
+        ],
+        [
+          "2025-07-04",
+          "https://convergenciadigital.com.br/mercado/ataque-hacker-policia-prende-funcionario-da-cm-software-e-bmp-teria-perdido-r-541-milhoes/",
+          "Ataque Hacker"
+        ],
+        [
+          "2025-07-03",
+          "https://convergenciadigital.com.br/governo/ataque-hacker-banco-central-decreta-suspensao-parcial-da-cm-software-mas-reestabelece-operacoes-do-pix/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-07-02",
+          "https://convergenciadigital.com.br/mercado/ataque-hacker-ao-banco-central-teve-uso-indevido-de-credenciais-da-cm-software/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-07-02",
+          "https://convergenciadigital.com.br/mercado/bmp-nao-adianta-valores-mas-diz-que-prejuizo-esta-coberto-depois-de-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2025-07-02",
+          "https://convergenciadigital.com.br/mercado/banco-central-foi-alvo-do-maior-ataque-hacker-da-historia-do-sistema-financeiro/",
+          "ataque hacker"
+        ],
+        [
+          "2025-06-30",
+          "https://convergenciadigital.com.br/mercado/huawei-agentes-ia-mal-treinados-podem-se-transformar-em-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-06-24",
+          "https://convergenciadigital.com.br/internet/ataques-ddos-com-menos-de-5-minutos-aumentam-quase-40-apis-sao-os-alvos-preferenciais/",
+          "DDoS"
+        ],
+        [
+          "2025-06-17",
+          "https://convergenciadigital.com.br/inovacao/eua-contratam-chatgpt-por-r-1-bilhao-para-prever-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-06-13",
+          "https://convergenciadigital.com.br/internet/justica-manda-facebook-pagar-r-5-mil-por-usuario-por-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-06-11",
+          "https://convergenciadigital.com.br/mercado/oi-solucoes-busca-hackers-do-bem-para-combater-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-06-04",
+          "https://convergenciadigital.com.br/mercado/telefonica-investiga-vazamento-de-dados-de-1-milhao-de-clientes-no-peru/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-05-30",
+          "https://convergenciadigital.com.br/governo/dataprev-inss-e-correios-descartam-ataque-hacker-mas-assumem-que-ajustes-na-ti-causaram-instabilidade/",
+          "ataque hacker"
+        ],
+        [
+          "2025-05-30",
+          "https://convergenciadigital.com.br/governo/sistema-da-dataprev-sai-do-ar-com-demanda-alta-e-governo-fala-em-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2025-05-30",
+          "https://convergenciadigital.com.br/mercado/unimed-nega-vazamento-de-dados-sensiveis-mas-admite-incidente-pontual/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-05-25",
+          "https://convergenciadigital.com.br/internet/hackers-assumem-ataque-ddos-acima-de-1-tb-s-ao-ex-twitter/",
+          "DDoS"
+        ],
+        [
+          "2025-05-19",
+          "https://convergenciadigital.com.br/governo/dataprev-e-inss-sao-acusadas-na-justica-por-vazamento-de-dados-pessoais/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-05-15",
+          "https://convergenciadigital.com.br/mercado/coinbase-de-criptomoedas-sofre-ataque-cibernetico-e-perde-r-22-bilhoes/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-05-09",
+          "https://convergenciadigital.com.br/governo/banco-central-notifica-mais-um-vazamento-de-dados-pessoais-no-pix/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-05-02",
+          "https://convergenciadigital.com.br/mercado/inteligencia-artificial-e-veneno-mas-tambem-o-principal-remedio-contra-ataques-hackers/",
+          "ataques hackers"
+        ],
+        [
+          "2025-04-25",
+          "https://convergenciadigital.com.br/governo/projeto-que-impoe-mais-medidas-contra-vazamento-de-dados-no-servico-publico-avanca-na-camara/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-04-24",
+          "https://convergenciadigital.com.br/mercado/xp-assume-que-sofreu-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-04-22",
+          "https://convergenciadigital.com.br/seguranca/ciberataques-baseados-em-ia-atingiram-mais-de-20-das-empresas-brasileiras/",
+          "Ciberataques"
+        ],
+        [
+          "2025-04-17",
+          "https://convergenciadigital.com.br/mercado/tenable-dados-e-modelos-de-ia-vulneraveis-a-manipulacao-a-adulteracao-e-ao-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-04-04",
+          "https://convergenciadigital.com.br/governo/cnen-estrago-do-ataque-cibernetico-faz-retomada-de-producao-de-remedios-levar-15-dias/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-04-03",
+          "https://convergenciadigital.com.br/governo/oracle-fbi-e-crowdstrike-investigam-ataque-hacker-e-tentativa-de-extorsao-do-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2025-04-03",
+          "https://convergenciadigital.com.br/governo/cnen-ciberataque-altamente-sofisticado-suspendeu-producao-para-tratamento-de-cancer/",
+          "Ciberataque"
+        ],
+        [
+          "2025-04-01",
+          "https://convergenciadigital.com.br/governo/anpd-divulga-mapa-de-incidentes-de-seguranca-sao-paulo-e-distrito-federal-lideram/",
+          "incidentes de segurança"
+        ],
+        [
+          "2025-03-31",
+          "https://convergenciadigital.com.br/mercado/ataque-cibernetico-suspende-producao-de-remedios-no-instituto-de-pesquisas-energeticas-e-nucleares/",
+          "Ataque cibernético"
+        ],
+        [
+          "2025-03-28",
+          "https://convergenciadigital.com.br/governo/centro-de-incidentes-ciberneticos-do-governo-pede-atualizacao-urgente-de-seguranca-no-kubernetes/",
+          "incidentes cibernéticos"
+        ],
+        [
+          "2025-03-27",
+          "https://convergenciadigital.com.br/mercado/tribunal-de-justica-do-rio-grande-do-sul-sofre-mais-um-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2025-03-21",
+          "https://convergenciadigital.com.br/governo/vazamento-de-dados-na-oracle-cloud-teria-afetado-4304-dominios-br/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-03-17",
+          "https://convergenciadigital.com.br/internet/hackers-da-lockbit-exploram-falhas-em-firewalls-da-fortinet-para-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-03-10",
+          "https://convergenciadigital.com.br/internet/elon-musk-diz-que-ataque-cibernetico-causou-pane-global-do-x/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-03-05",
+          "https://convergenciadigital.com.br/seguranca/stj-ataque-cibernetico-nao-atingiu-sistemas/",
+          "Ataque cibernético"
+        ],
+        [
+          "2025-03-04",
+          "https://convergenciadigital.com.br/governo/em-pleno-carnaval-stj-sofre-ataque-hacker-e-sai-do-ar/",
+          "ataque hacker"
+        ],
+        [
+          "2025-02-13",
+          "https://convergenciadigital.com.br/mercado/stj-condena-seguradora-por-vazamento-de-dados-nao-sensiveis-de-cliente/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-02-13",
+          "https://convergenciadigital.com.br/mercado/banco-neon-assume-vazamento-de-dados-de-clientes/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-02-10",
+          "https://convergenciadigital.com.br/mercado/brechas-na-web-disparam-como-ferramenta-de-35-dos-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-02-07",
+          "https://convergenciadigital.com.br/governo/dataprev-nega-vazamento-de-dados-de-39-milhoes-de-brasileiros-no-inss/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-02-06",
+          "https://convergenciadigital.com.br/governo/hacker-denuncia-suposto-vazamento-de-dados-de-39-milhoes-de-brasileiros-em-servico-do-inss/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-02-05",
+          "https://convergenciadigital.com.br/mercado/deepseek-segue-sob-ataques-massivos-de-ddos/",
+          "DDoS"
+        ],
+        [
+          "2025-02-04",
+          "https://convergenciadigital.com.br/mercado/rede-ultimo-ponto-de-defesa-contra-ataques-hackers/",
+          "ataques hackers"
+        ],
+        [
+          "2025-01-31",
+          "https://convergenciadigital.com.br/mercado/inteligencia-artificial-amplia-ciberataques-desinformacao-e-ate-o-uso-de-armas-quimicas/",
+          "ciberataques"
+        ],
+        [
+          "2025-01-30",
+          "https://convergenciadigital.com.br/inovacao/deepseek-supera-ataque-ddos-massivo-e-china-acusa-eua/",
+          "DDoS"
+        ],
+        [
+          "2025-01-27",
+          "https://convergenciadigital.com.br/inovacao/ia-chinesa-deepseek-sofre-ciberataque-em-larga-escala-e-limita-novos-usuarios/",
+          "ciberataque"
+        ],
+        [
+          "2025-01-24",
+          "https://convergenciadigital.com.br/seguranca/banco-central-simula-ataque-de-ransomware-contra-maiores-bancos-do-pais/",
+          "ransomware"
+        ],
+        [
+          "2025-01-23",
+          "https://convergenciadigital.com.br/mercado/cloudflare-derruba-maior-ataque-de-ddos-ja-registrado-de-5-6-tbps/",
+          "DDoS"
+        ],
+        [
+          "2026-11-27",
+          "https://convergenciadigital.com.br/mercado/sap-e-a-mais-nova-gigante-de-ti-a-sofrer-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2026-11-19",
+          "https://convergenciadigital.com.br/seguranca/ifood-e-a-mais-nova-vitima-de-ataque-hacker-com-vazamento-de-dados/",
+          "ataque hacker"
+        ],
+        [
+          "2026-11-19",
+          "https://convergenciadigital.com.br/seguranca/comissao-europeia-sofre-ataque-de-ia-e-pode-ter-tido-grande-vazamento-de-dados-pessoais/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-11-18",
+          "https://convergenciadigital.com.br/mercado/banco-do-brasil-admite-vazamento-de-dados-de-clientes/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-11-17",
+          "https://convergenciadigital.com.br/governo/tribunal-de-justica-de-minas-gerais-confirma-vazamento-de-dados-apos-ataque-cibernetico/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-11-16",
+          "https://convergenciadigital.com.br/seguranca/ataque-hacker-erp-do-porto-de-santos-sap-foi-um-dos-mais-comprometidos/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-11-13",
+          "https://convergenciadigital.com.br/governo/depois-do-porto-de-santos-ataques-hackers-miram-orgaos-do-governo-e-atingem-tesouro-nacional-petrobras-e-caixa/",
+          "ataques hackers"
+        ],
+        [
+          "2026-11-12",
+          "https://convergenciadigital.com.br/opiniao/ataque-hacker-ao-porto-de-santos-prejuizo-vai-muito-alem-dos-sistemas-afetados/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-11-12",
+          "https://convergenciadigital.com.br/mercado/ataque-hacker-vaza-cpfs-de-76-milhoes-de-clientes-da-caixa/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-11-12",
+          "https://convergenciadigital.com.br/seguranca/sete-dias-depois-do-ataque-hacker-apenas-70-dos-sistemas-de-ti-foram-recuperados-no-porto-de-santos/",
+          "ataque hacker"
+        ],
+        [
+          "2026-11-11",
+          "https://convergenciadigital.com.br/governo/porto-de-santos-persiste-colapso-dos-servidores-apos-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2026-11-10",
+          "https://convergenciadigital.com.br/governo/santos-o-maior-porto-do-brasil-sofre-ataque-hacker-e-fica-sem-sistemas-de-ti/",
+          "ataque hacker"
+        ],
+        [
+          "2026-11-05",
+          "https://convergenciadigital.com.br/governo/serpro-ultimo-semestre-marcou-o-maior-volume-de-ataques-ddos-da-historia-mas-sem-impacto-no-gov-br/",
+          "DDoS"
+        ],
+        [
+          "2026-11-05",
+          "https://convergenciadigital.com.br/governo/serpro-revela-ataque-cibernetico-em-massa-ao-gov-br/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-11-05",
+          "https://convergenciadigital.com.br/mercado/fundo-garantidor-de-creditos-sofre-invasao-hacker-dados-foram-vazados/",
+          "invasão hacker"
+        ],
+        [
+          "2026-11-04",
+          "https://convergenciadigital.com.br/seguranca/saude-de-mato-grosso-sofre-segundo-ataque-hacker-do-ano/",
+          "ataque hacker"
+        ],
+        [
+          "2026-11-04",
+          "https://convergenciadigital.com.br/governo/anatel-e-gsi-se-unem-no-combate-efetivo-aos-incidentes-ciberneticos/",
+          "incidentes cibernéticos"
+        ],
+        [
+          "2026-11-03",
+          "https://convergenciadigital.com.br/seguranca/smart-sampa-tem-novo-vazamento-de-dados-em-17-mil-cameras/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-10-30",
+          "https://convergenciadigital.com.br/mercado/binance-diz-que-vai-cobrir-todas-as-perdas-dos-usuarios-brasileiros-com-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2026-10-30",
+          "https://convergenciadigital.com.br/mercado/binance-diz-que-investimentos-de-brasileiros-estao-seguros-mas-impede-saques-depois-do-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2026-10-26",
+          "https://convergenciadigital.com.br/governo/anpd-impoe-sancoes-a-prefeitura-de-feira-de-santana-ba-pelo-vazamento-de-dados-medicos-de-1-200-pessoas/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-10-21",
+          "https://convergenciadigital.com.br/mercado/mp-de-sao-paulo-diz-que-vazamento-de-dados-do-smart-samp-e-gravissimo/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-10-20",
+          "https://convergenciadigital.com.br/governo/conab-adverte-que-esta-seendo-alvo-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-10-19",
+          "https://convergenciadigital.com.br/internet/ataques-massivos-de-1tbps-assustam-e-brasil-registra-mais-de-487-mil-ataques-ddos-no-primeiro-semestre/",
+          "DDoS"
+        ],
+        [
+          "2026-10-15",
+          "https://convergenciadigital.com.br/mercado/bmp-que-sofreu-o-maior-ataque-hacker-do-brasil-sofre-novo-desvio-milionario/",
+          "ataque hacker"
+        ],
+        [
+          "2026-10-08",
+          "https://convergenciadigital.com.br/mercado/einstein-assume-incidente-cibernetico-e-dados-medicos-podem-ter-vazados/",
+          "incidente cibernético"
+        ],
+        [
+          "2026-10-07",
+          "https://convergenciadigital.com.br/governo/ataque-hacker-suspende-sistema-financeiro-do-estado-do-tocantins/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-09-24",
+          "https://convergenciadigital.com.br/seguranca/tribunal-da-bahia-manda-brb-cumprir-plano-de-contingencia-apos-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2026-09-22",
+          "https://convergenciadigital.com.br/seguranca/ataque-hacker-paralisa-sistemas-do-tribunal-de-justica-do-mato-grosso/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-09-21",
+          "https://convergenciadigital.com.br/governo/brasil-reune-mais-de-13-mil-participantes-para-simular-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-09-17",
+          "https://convergenciadigital.com.br/internet/ataques-ddos-cresceram-85-no-primeiro-semestre/",
+          "DDoS"
+        ],
+        [
+          "2026-09-08",
+          "https://convergenciadigital.com.br/seguranca/ataques-ransomware-crescem-no-brasil-e-batem-recorde-no-mundo/",
+          "ransomware"
+        ],
+        [
+          "2026-08-20",
+          "https://convergenciadigital.com.br/mercado/latam-airlines-assume-vazamento-de-dados-de-clientes/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-08-12",
+          "https://convergenciadigital.com.br/internet/ataques-ddos-acima-de-1-tbps-quintuplicaram-no-segundo-trimestre/",
+          "DDoS"
+        ],
+        [
+          "2026-08-11",
+          "https://convergenciadigital.com.br/seguranca/ataques-ciberneticos-atingem-portais-governamentais-do-espirito-santo/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-08-03",
+          "https://convergenciadigital.com.br/mercado/casa-branca-convoca-meta-anthropic-google-e-openai-para-discutir-ataques-hackers-pela-inteligencia-artificial/",
+          "ataques hackers"
+        ],
+        [
+          "2026-07-23",
+          "https://convergenciadigital.com.br/mercado/caixa-restringe-servicos-prestados-pelas-casas-lotericas-depois-de-ataque-cibernetico/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-07-15",
+          "https://convergenciadigital.com.br/governo/ataque-hacker-deixa-site-do-superior-tribunal-militar-fora-do-ar-ha-13-dias/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-07-13",
+          "https://convergenciadigital.com.br/mercado/ataques-hackers-crescem-44-em-junho-e-brasil-ultrapassa-4-mil-ciberataques-semanais-por-empresa/",
+          "Ataques hackers"
+        ],
+        [
+          "2026-07-10",
+          "https://convergenciadigital.com.br/governo/reino-unido-com-medo-dos-ataques-ciberneticos-e-das-falhas-de-ti-endurece-com-os-grandes-provedores-de-nuvem/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-07-08",
+          "https://convergenciadigital.com.br/mercado/ataque-cibernetico-vaza-dados-de-500-mil-pacientes-e-anpd-investiga-infracoes-graves-a-lgpd/",
+          "Ataque cibernético"
+        ],
+        [
+          "2026-07-02",
+          "https://convergenciadigital.com.br/governo/com-ataques-hackers-como-da-defesa-civil-governo-lanca-guia-contra-acao-de-ransomware-aos-servidores-publicos/",
+          "ataques hackers"
+        ],
+        [
+          "2026-06-23",
+          "https://convergenciadigital.com.br/mercado/industria-textil-mineira-sofre-ataque-hacker-e-suspende-operacoes/",
+          "ataque hacker"
+        ],
+        [
+          "2026-06-22",
+          "https://convergenciadigital.com.br/governo/ataques-hackers-causam-pesadelo-a-seguranca-da-informacao-do-governo/",
+          "Ataques hackers"
+        ],
+        [
+          "2026-06-12",
+          "https://convergenciadigital.com.br/mercado/vazamento-de-dados-da-policia-civil-do-maranhao-no-pix-e-o-quinto-episodio-do-ano/",
+          "Vazamento de dados"
+        ],
+        [
+          "2026-06-10",
+          "https://convergenciadigital.com.br/mercado/telecom-italia-dona-da-tim-adverte-para-dois-ataques-ciberneticos-o-promptware-e-o-quishing/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-06-09",
+          "https://convergenciadigital.com.br/mercado/brasil-e-o-segundo-pais-mais-atacado-por-ddos-no-mundo/",
+          "DDoS"
+        ],
+        [
+          "2026-05-18",
+          "https://convergenciadigital.com.br/mercado/empresas-brasileiras-sofreram-4118-ataques-hackers-por-semana-ia-generativa-expoe-dados-sensiveis-de-90-das-organizacoes/",
+          "ataques hackers"
+        ],
+        [
+          "2026-05-15",
+          "https://convergenciadigital.com.br/mercado/caixa-admite-que-ataque-hacker-causou-prejuizo-de-r-20-milhoes/",
+          "ataque hacker"
+        ],
+        [
+          "2026-05-15",
+          "https://convergenciadigital.com.br/mercado/cemig-assume-vazamento-de-dados-de-cerca-de-135-mil-clientes/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-05-12",
+          "https://convergenciadigital.com.br/mercado/banco-central-comunica-4o-vazamento-de-dados-vinculados-a-chaves-pix-em-2026/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-05-07",
+          "https://convergenciadigital.com.br/mercado/governo-de-minas-recebe-cerca-de-30-mil-tentativas-de-ataques-hackers-por-mes/",
+          "ataques hackers"
+        ],
+        [
+          "2026-04-30",
+          "https://convergenciadigital.com.br/mercado/digio-do-bradesco-suspende-servicos-apos-tentativa-de-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2026-04-29",
+          "https://convergenciadigital.com.br/inovacao/ia-sem-governanca-amplia-risco-de-vazamento-de-dados-no-setor-publico/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-04-24",
+          "https://convergenciadigital.com.br/seguranca/cibercrime-identificado-primeiro-ransomware-com-criptografia-pos-quantica/",
+          "ransomware"
+        ],
+        [
+          "2026-04-23",
+          "https://convergenciadigital.com.br/seguranca/ira-acusa-backdoors-da-cisco-juniper-fortinet-e-mikrotik-por-brechas-a-ciberataques-dos-eua/",
+          "ciberataques"
+        ],
+        [
+          "2026-04-22",
+          "https://convergenciadigital.com.br/mercado/ataque-hacker-atinge-mais-um-banco-no-brasil-e-agora-nas-contas-dos-clientes/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-04-16",
+          "https://convergenciadigital.com.br/seguranca/brasil-e-mais-20-paises-notificam-mais-de-75-mil-envolvidos-em-ataques-de-ddos/",
+          "DDoS"
+        ],
+        [
+          "2026-04-15",
+          "https://convergenciadigital.com.br/mercado/hackers-invadem-booking-com-empresa-alerta-para-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-04-07",
+          "https://convergenciadigital.com.br/mercado/guerra-do-ira-eua-admitem-prejuizo-financeiro-e-interrupcao-operacional-com-ataques-hackers/",
+          "ataques hackers"
+        ],
+        [
+          "2026-04-07",
+          "https://convergenciadigital.com.br/governo/anpd-procura-consultor-especializado-em-incidentes-de-seguranca-com-dados-pessoais/",
+          "incidentes de segurança"
+        ],
+        [
+          "2026-04-01",
+          "https://convergenciadigital.com.br/mercado/software-aberto-e-comprometido-e-cisco-sofre-ciberataque-com-codigos-fonte-e-repositorios-de-ia-vazados/",
+          "ciberataque"
+        ],
+        [
+          "2026-03-30",
+          "https://convergenciadigital.com.br/mercado/ataques-ciberneticos-governos-sao-alvos-prioritarios-e-superam-instituicoes-financeiras-e-empresas-de-tecnologia/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-03-24",
+          "https://convergenciadigital.com.br/mercado/pf-investiga-participacao-de-funcionarios-no-ataque-hacker-de-r-100-milhoes-ao-btg-pactual/",
+          "ataque hacker"
+        ],
+        [
+          "2026-02-25",
+          "https://convergenciadigital.com.br/mercado/alvo-do-maior-ataque-hacker-financeiro-do-pais-bmp-e-investigada-por-suspeita-de-facilitar-lavagem-de-mais-de-r-25-bilhoes/",
+          "ataque hacker"
+        ],
+        [
+          "2026-02-19",
+          "https://convergenciadigital.com.br/governo/serpro-funcionario-preso-pela-pf-por-vazamento-de-dados-do-stf-nao-trabalha-na-estatal/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-02-09",
+          "https://convergenciadigital.com.br/seguranca/brasileira-vert-teria-perdido-r-50-milhoes-em-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2026-02-05",
+          "https://convergenciadigital.com.br/governo/ataques-hackers-governo-alerta-para-falha-critica-no-kernel-do-linux/",
+          "Ataques hackers"
+        ],
+        [
+          "2026-01-27",
+          "https://convergenciadigital.com.br/mercado/banco-do-nordeste-suspende-operacoes-do-pix-depois-de-ataque-hacker/",
+          "ataque hacker"
+        ],
+        [
+          "2026-01-21",
+          "https://convergenciadigital.com.br/governo/gestao-regula-seguranca-no-colaboragov-e-responsabilidades-em-incidentes-ciberneticos/",
+          "incidentes cibernéticos"
+        ],
+        [
+          "2026-01-16",
+          "https://convergenciadigital.com.br/governo/gestao-cria-grupo-de-resposta-a-incidentes-ciberneticos-para-redes-interoperaveis-federais/",
+          "incidentes cibernéticos"
+        ]
+      ],
+      "cruzamentos": {
+        "https://convergenciadigital.com.br/inovacao/primeiro-ciberataque-por-agentes-de-inteligencia-artificial-mira-30-empresas-e-orgaos-de-governo/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/mercado/anthopic-reage-e-impede-uso-da-ia-claude-para-ataques-ciberneticos/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/mercado/huawei-agentes-ia-mal-treinados-podem-se-transformar-em-ransomware/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/mercado/inteligencia-artificial-e-veneno-mas-tambem-o-principal-remedio-contra-ataques-hackers/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/seguranca/ciberataques-baseados-em-ia-atingiram-mais-de-20-das-empresas-brasileiras/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/mercado/tenable-dados-e-modelos-de-ia-vulneraveis-a-manipulacao-a-adulteracao-e-ao-vazamento-de-dados/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/mercado/inteligencia-artificial-amplia-ciberataques-desinformacao-e-ate-o-uso-de-armas-quimicas/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/inovacao/ia-chinesa-deepseek-sofre-ciberataque-em-larga-escala-e-limita-novos-usuarios/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/seguranca/comissao-europeia-sofre-ataque-de-ia-e-pode-ter-tido-grande-vazamento-de-dados-pessoais/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/mercado/casa-branca-convoca-meta-anthropic-google-e-openai-para-discutir-ataques-hackers-pela-inteligencia-artificial/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/mercado/empresas-brasileiras-sofreram-4118-ataques-hackers-por-semana-ia-generativa-expoe-dados-sensiveis-de-90-das-organizacoes/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/inovacao/ia-sem-governanca-amplia-risco-de-vazamento-de-dados-no-setor-publico/": [
+          "ia"
+        ],
+        "https://convergenciadigital.com.br/seguranca/ira-acusa-backdoors-da-cisco-juniper-fortinet-e-mikrotik-por-brechas-a-ciberataques-dos-eua/": [
+          "geo"
+        ],
+        "https://convergenciadigital.com.br/mercado/guerra-do-ira-eua-admitem-prejuizo-financeiro-e-interrupcao-operacional-com-ataques-hackers/": [
+          "geo"
+        ],
+        "https://convergenciadigital.com.br/mercado/software-aberto-e-comprometido-e-cisco-sofre-ciberataque-com-codigos-fonte-e-repositorios-de-ia-vazados/": [
+          "ia"
+        ]
+      }
+    },
+    "Minuto da Segurança": {
+      "dominio": "minutodaseguranca.blog.br",
+      "meses": {
+        "2025-11": 50,
+        "2025-10": 68,
+        "2025-09": 54,
+        "2025-08": 42,
+        "2025-07": 52,
+        "2025-06": 22,
+        "2025-05": 39,
+        "2025-04": 44,
+        "2025-03": 36,
+        "2025-02": 42,
+        "2025-01": 52,
+        "2026-11": 72,
+        "2026-10": 90,
+        "2026-09": 102,
+        "2026-08": 37,
+        "2026-07": 56,
+        "2026-06": 55,
+        "2026-05": 41,
+        "2026-04": 41,
+        "2026-03": 42,
+        "2026-02": 40,
+        "2026-01": 34
+      },
+      "itens": [
+        [
+          "2025-11-13",
+          "https://minutodaseguranca.blog.br/vazamento-de-dados-em-conversas-com-ia-levanta-alerta-de-privacidade/",
+          "Vazamento de dados"
+        ],
+        [
+          "2025-11-07",
+          "https://minutodaseguranca.blog.br/novas-vulnerabilidades-de-ia-abrem-caminho-para-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-10-29",
+          "https://minutodaseguranca.blog.br/o-vazamento-de-dados-pessoais-e-a-configuracao-de-dano-moral/",
+          "vazamento de dados"
+        ],
+        [
+          "2025-10-29",
+          "https://minutodaseguranca.blog.br/ataques-de-ransomware-crescem-no-brasil/",
+          "ransomware"
+        ],
+        [
+          "2025-10-27",
+          "https://minutodaseguranca.blog.br/cinco-falhas-cotidianas-que-abrem-caminho-para-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-10-27",
+          "https://minutodaseguranca.blog.br/a-saude-como-alvo-estrategico-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-10-20",
+          "https://minutodaseguranca.blog.br/entre-o-resgate-e-a-etica-o-dilema-das-empresas-diante-do-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-10-07",
+          "https://minutodaseguranca.blog.br/google-drive-contra-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-10-06",
+          "https://minutodaseguranca.blog.br/os-grupos-de-ransomware-estao-se-multiplicando/",
+          "ransomware"
+        ],
+        [
+          "2025-09-24",
+          "https://minutodaseguranca.blog.br/ransomware-para-aeroportos-europeus/",
+          "Ransomware"
+        ],
+        [
+          "2025-09-19",
+          "https://minutodaseguranca.blog.br/ataques-ciberneticos-sao-capazes-de-quebrar-uma-empresa/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2025-09-15",
+          "https://minutodaseguranca.blog.br/incidentes-ciberneticos-podem-derrubar-preco-das-acoes/",
+          "Incidentes cibernéticos"
+        ],
+        [
+          "2025-09-12",
+          "https://minutodaseguranca.blog.br/terceirizados-viram-porta-de-entrada-para-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-09-11",
+          "https://minutodaseguranca.blog.br/93-dos-ciberataques-no-varejo-sao-considerados-simples/",
+          "ciberataques"
+        ],
+        [
+          "2025-09-09",
+          "https://minutodaseguranca.blog.br/ciberataques-na-saude-crescem-e-exigem-investimentos-urgentes-em-seguranca/",
+          "Ciberataques"
+        ],
+        [
+          "2025-08-26",
+          "https://minutodaseguranca.blog.br/vazamentos-de-dados-nao-sao-mais-excecao/",
+          "Vazamentos de dados"
+        ],
+        [
+          "2025-08-14",
+          "https://minutodaseguranca.blog.br/ransomware-ganha-novas-taticas-de-extorsao/",
+          "Ransomware"
+        ],
+        [
+          "2025-08-06",
+          "https://minutodaseguranca.blog.br/profissionais-humildes-e-altruistas-sao-os-mais-eficazes-contra-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-08-04",
+          "https://minutodaseguranca.blog.br/botnet-inova-em-design-de-malware-e-metodologias-de-ataques-ddos/",
+          "DDoS"
+        ],
+        [
+          "2025-08-01",
+          "https://minutodaseguranca.blog.br/escalada-de-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-07-25",
+          "https://minutodaseguranca.blog.br/apos-ataque-hacker-empresa-de-158-anos-fecha-e-demite-700-funcionarios/",
+          "ataque hacker"
+        ],
+        [
+          "2025-07-24",
+          "https://minutodaseguranca.blog.br/criminosos-intensificam-ciberataques-no-setor-educacional/",
+          "ciberataques"
+        ],
+        [
+          "2025-07-23",
+          "https://minutodaseguranca.blog.br/a-evolucao-de-ciberataques-ao-longo-dos-anos/",
+          "ciberataques"
+        ],
+        [
+          "2025-07-21",
+          "https://minutodaseguranca.blog.br/como-as-redes-hospitalares-podem-se-proteger-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-07-10",
+          "https://minutodaseguranca.blog.br/ciberataques-a-saude-exigem-resposta-estrategica-e-rapida/",
+          "Ciberataques"
+        ],
+        [
+          "2025-07-08",
+          "https://minutodaseguranca.blog.br/ataque-cibernetico-a-cm-levanta-alerta-sobre-vulnerabilidades/",
+          "Ataque cibernético"
+        ],
+        [
+          "2025-07-08",
+          "https://minutodaseguranca.blog.br/resiliencia-contra-ransomware-um-guia-de-acoes-essenciais/",
+          "Ransomware"
+        ],
+        [
+          "2025-07-03",
+          "https://minutodaseguranca.blog.br/crime-as-a-service-ataques-sao-fruto-de-acoes-coordenadas/",
+          "ataques digitais"
+        ],
+        [
+          "2025-06-26",
+          "https://minutodaseguranca.blog.br/pentest-continuo-e-estrategia-na-prevencao-de-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-06-26",
+          "https://minutodaseguranca.blog.br/vulnerabilidades-antigas-ainda-impulsionam-ataques-ciberneticos-no-brasil/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-06-26",
+          "https://minutodaseguranca.blog.br/danabot-grupo-operava-roubo-de-dados-e-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-06-18",
+          "https://minutodaseguranca.blog.br/grupo-de-ransomware-safepay-assume-a-linha-de-frente-das-ameacas-ciberneticas/",
+          "ransomware"
+        ],
+        [
+          "2025-05-26",
+          "https://minutodaseguranca.blog.br/brasil-registra-alta-explosiva-de-ciberataques-e-crimes-com-ia/",
+          "ciberataques"
+        ],
+        [
+          "2025-05-20",
+          "https://minutodaseguranca.blog.br/dior-confirma-ciberataque-com-vazamento-de-dados-de-clientes/",
+          "ciberataque"
+        ],
+        [
+          "2025-05-16",
+          "https://minutodaseguranca.blog.br/ransomware-reloaded-por-que-2025-e-o-ano-mais-perigoso-ate-agora/",
+          "Ransomware"
+        ],
+        [
+          "2025-05-13",
+          "https://minutodaseguranca.blog.br/ciberataques-visam-help-desks-de-ti-para-violacao-inicial/",
+          "Ciberataques"
+        ],
+        [
+          "2025-05-13",
+          "https://minutodaseguranca.blog.br/administracao-do-lockbit-ransomware-e-hackeado/",
+          "Ransomware"
+        ],
+        [
+          "2025-05-08",
+          "https://minutodaseguranca.blog.br/como-se-proteger-em-meio-a-alta-de-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-05-02",
+          "https://minutodaseguranca.blog.br/controlando-incidentes-ciberneticos-na-area-da-saude/",
+          "incidentes cibernéticos"
+        ],
+        [
+          "2025-05-01",
+          "https://minutodaseguranca.blog.br/ciberataques-a-infraestruturas-criticas-e-suas-consequencias/",
+          "Ciberataques"
+        ],
+        [
+          "2025-04-30",
+          "https://minutodaseguranca.blog.br/azael-e-a-banalizacao-dos-ataques-ddos/",
+          "DDoS"
+        ],
+        [
+          "2025-04-29",
+          "https://minutodaseguranca.blog.br/45-dos-brasileiros-relatam-sofrer-ataques-ciberneticos/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-04-28",
+          "https://minutodaseguranca.blog.br/apagao-na-europa-levanta-suspeitas-de-ciberataque/",
+          "Ciberataque"
+        ],
+        [
+          "2025-04-24",
+          "https://minutodaseguranca.blog.br/ataques-de-ransomware-tem-alta-de-110/",
+          "ransomware"
+        ],
+        [
+          "2025-04-14",
+          "https://minutodaseguranca.blog.br/relatorio-esg-aponta-as-melhores-defesas-contra-o-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-04-11",
+          "https://minutodaseguranca.blog.br/threat-intelligence-contra-novos-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-03-27",
+          "https://minutodaseguranca.blog.br/setor-de-abastecimento-de-agua-e-alvo-crescente-de-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-03-27",
+          "https://minutodaseguranca.blog.br/ataque-hacker-a-hospital-de-bh-deixa-pacientes-sem-servicos/",
+          "Ataque hacker"
+        ],
+        [
+          "2025-03-17",
+          "https://minutodaseguranca.blog.br/o-dia-depois-do-ataque-hacker-saiba-o-que-priorizar-na-empresa/",
+          "ataque hacker"
+        ],
+        [
+          "2025-03-14",
+          "https://minutodaseguranca.blog.br/ciberataque-a-plataforma-x/",
+          "Ciberataque"
+        ],
+        [
+          "2025-03-11",
+          "https://minutodaseguranca.blog.br/gang-de-ransomware-criptografa-rede-usando-uma-webcam/",
+          "Ransomware"
+        ],
+        [
+          "2025-02-27",
+          "https://minutodaseguranca.blog.br/apenas-20-dos-ataques-de-ransomware-criptografa-dados/",
+          "Ransomware"
+        ],
+        [
+          "2025-02-21",
+          "https://minutodaseguranca.blog.br/avanco-de-ciberataques-requerem-medidas-urgentes-de-protecao/",
+          "ciberataques"
+        ],
+        [
+          "2025-02-20",
+          "https://minutodaseguranca.blog.br/empresas-evitam-dizer-ataque-cibernetico-foi-ransomware/",
+          "ataque cibernético"
+        ],
+        [
+          "2025-02-14",
+          "https://minutodaseguranca.blog.br/ataques-de-ransomware-contra-o-setor-da-saude-cresceram-146/",
+          "ransomware"
+        ],
+        [
+          "2025-02-07",
+          "https://minutodaseguranca.blog.br/amazon-apresenta-recursos-para-evitar-vazamentos-de-dados/",
+          "vazamentos de dados"
+        ],
+        [
+          "2025-02-05",
+          "https://minutodaseguranca.blog.br/hackers-usam-aws-e-azure-para-ataques-ciberneticos-em-larga-escala/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-02-04",
+          "https://minutodaseguranca.blog.br/tata-technologies-atingida-por-ataque-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2025-01-29",
+          "https://minutodaseguranca.blog.br/empresas-sofrem-em-media-2-ataques-ciberneticos-por-dia/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2025-01-29",
+          "https://minutodaseguranca.blog.br/8-dicas-para-proteger-o-setor-da-educacao-de-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2025-01-10",
+          "https://minutodaseguranca.blog.br/sete-ataques-digitais-que-marcaram-a-america-latina-em-2024/",
+          "ataques digitais"
+        ],
+        [
+          "2025-01-03",
+          "https://minutodaseguranca.blog.br/brasil-e-alvo-de-grupo-que-reutiliza-codigos-antigos-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-11-10",
+          "https://minutodaseguranca.blog.br/ransomware-ia-cadeia-suprimentos-trellix-2026/",
+          "Ransomware"
+        ],
+        [
+          "2026-11-09",
+          "https://minutodaseguranca.blog.br/ransomware-vmware-esxi-proxmox-falhas-configuracao/",
+          "Ransomware"
+        ],
+        [
+          "2026-10-27",
+          "https://minutodaseguranca.blog.br/owasp-top-10-llm-2026-riscos-agentes-ia/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-10-26",
+          "https://minutodaseguranca.blog.br/cve-2026-0257-pan-os-ransomware-globalprotect/",
+          "ransomware"
+        ],
+        [
+          "2026-10-15",
+          "https://minutodaseguranca.blog.br/ransomware-brasil-setembro-2026-ranking/",
+          "ransomware"
+        ],
+        [
+          "2026-10-14",
+          "https://minutodaseguranca.blog.br/ataque-hacker-refrigeradores-franca-seguranca-ot/",
+          "Ataque hacker"
+        ],
+        [
+          "2026-10-13",
+          "https://minutodaseguranca.blog.br/idc-frontier-ransomware-cloud-japao-495-clientes/",
+          "Ransomware"
+        ],
+        [
+          "2026-09-24",
+          "https://minutodaseguranca.blog.br/n0n-ransomware-destruir-backups-extorsao/",
+          "ransomware"
+        ],
+        [
+          "2026-09-24",
+          "https://minutodaseguranca.blog.br/incidentes-seguranca-cibernetica-brasil-2026/",
+          "Incidentes de Segurança"
+        ],
+        [
+          "2026-09-01",
+          "https://minutodaseguranca.blog.br/ataques-ciberneticos-brasil-agosto-2026/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-08-21",
+          "https://minutodaseguranca.blog.br/latam-pass-ataque-cibernetico-vazamento-dados-clientes/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-08-20",
+          "https://minutodaseguranca.blog.br/ransomware-identidades-comprometidas-2026/",
+          "Ransomware"
+        ],
+        [
+          "2026-08-20",
+          "https://minutodaseguranca.blog.br/ransomware-em-2026-numero-de-vitimas-bate-recorde/",
+          "Ransomware"
+        ],
+        [
+          "2026-08-20",
+          "https://minutodaseguranca.blog.br/o-resgate-nao-e-o-custo-do-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-08-12",
+          "https://minutodaseguranca.blog.br/ransomware-mira-backups-em-96-dos-ataques/",
+          "Ransomware"
+        ],
+        [
+          "2026-07-30",
+          "https://minutodaseguranca.blog.br/ataque-cibernetico-autonomo-da-openai-expoe-nova-fronteira/",
+          "Ataque cibernético"
+        ],
+        [
+          "2026-07-30",
+          "https://minutodaseguranca.blog.br/ataques-ddos-ficam-mais-rapidos-e-impulsionam-uso-de-ia-na-defesa-das-redes/",
+          "DDoS"
+        ],
+        [
+          "2026-07-15",
+          "https://minutodaseguranca.blog.br/estado-do-ransomware-em-2026/",
+          "Ransomware"
+        ],
+        [
+          "2026-07-14",
+          "https://minutodaseguranca.blog.br/brasil-ultrapassa-4-mil-ciberataques-semanais-por-organizacao/",
+          "ciberataques"
+        ],
+        [
+          "2026-07-10",
+          "https://minutodaseguranca.blog.br/alerta-sobre-ciberataques-industrializados/",
+          "ciberataques"
+        ],
+        [
+          "2026-07-02",
+          "https://minutodaseguranca.blog.br/ia-leva-a-descoberta-de-nova-tecnica-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-07-01",
+          "https://minutodaseguranca.blog.br/ataques-ciberneticos-ampliam-preocupacao-do-mercado-de-resseguros/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-06-25",
+          "https://minutodaseguranca.blog.br/ia-acelera-ataques-ciberneticos-e-eleva-pressao-por-ferramentas/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-06-17",
+          "https://minutodaseguranca.blog.br/explosao-dos-ataques-digitais-acelera-migracao-para-servicos-gerenciados-de-seguranca/",
+          "ataques digitais"
+        ],
+        [
+          "2026-06-17",
+          "https://minutodaseguranca.blog.br/brasil-e-o-segundo-pais-mais-atacado-por-ddos-no-mundo/",
+          "DDoS"
+        ],
+        [
+          "2026-06-11",
+          "https://minutodaseguranca.blog.br/aumento-de-ciberataques-direcionados-a-copa-do-mundo-fifa-2026/",
+          "ciberataques"
+        ],
+        [
+          "2026-06-03",
+          "https://minutodaseguranca.blog.br/copa-de-2026-amplia-risco-de-ataques-digitais/",
+          "ataques digitais"
+        ],
+        [
+          "2026-05-26",
+          "https://minutodaseguranca.blog.br/os-ataques-ciberneticos-no-brasil-cresceram-46/",
+          "ataques cibernéticos"
+        ],
+        [
+          "2026-05-26",
+          "https://minutodaseguranca.blog.br/incidentes-ciberneticos-de-alta-gravidade-caem-ao-menor-nivel-em-anos/",
+          "Incidentes cibernéticos"
+        ],
+        [
+          "2026-05-21",
+          "https://minutodaseguranca.blog.br/o-ransomware-wanttocry-criptografa-arquivos-remotamente/",
+          "ransomware"
+        ],
+        [
+          "2026-05-21",
+          "https://minutodaseguranca.blog.br/ciberataques-a-redes-ot-acende-alerta-vermelho-na-industria/",
+          "Ciberataques"
+        ],
+        [
+          "2026-05-13",
+          "https://minutodaseguranca.blog.br/dez-grupos-de-ransomware-concentram-71-dos-ataques/",
+          "ransomware"
+        ],
+        [
+          "2026-05-07",
+          "https://minutodaseguranca.blog.br/452-dos-ataques-hackers-no-brasil-comecam-por-falhas-basicas/",
+          "ataques hackers"
+        ],
+        [
+          "2026-04-30",
+          "https://minutodaseguranca.blog.br/pequenas-empresas-sao-as-principais-vitimas-de-vazamento-de-dados/",
+          "vazamento de dados"
+        ],
+        [
+          "2026-04-29",
+          "https://minutodaseguranca.blog.br/ransomware-impede-recuperacao-de-dados/",
+          "Ransomware"
+        ],
+        [
+          "2026-04-20",
+          "https://minutodaseguranca.blog.br/ransomware-cresce-com-uso-da-ia-e-agentes/",
+          "Ransomware"
+        ],
+        [
+          "2026-04-15",
+          "https://minutodaseguranca.blog.br/ciberataques-silenciosos-e-impulsionados-por-ia-ja-custam-us-105-tri/",
+          "Ciberataques"
+        ],
+        [
+          "2026-03-30",
+          "https://minutodaseguranca.blog.br/hiperpersonalizacao-dos-ataques-digitais/",
+          "ataques digitais"
+        ],
+        [
+          "2026-03-26",
+          "https://minutodaseguranca.blog.br/pressao-de-ciberataques-impacta-a-continuidade-operacional-de-fabricas/",
+          "ciberataques"
+        ],
+        [
+          "2026-03-26",
+          "https://minutodaseguranca.blog.br/90-dos-ciberataques-sao-evitaveis-2/",
+          "ciberataques"
+        ],
+        [
+          "2026-03-25",
+          "https://minutodaseguranca.blog.br/novo-grupo-de-ransomware-the-gentlemen/",
+          "ransomware"
+        ],
+        [
+          "2026-03-23",
+          "https://minutodaseguranca.blog.br/vazamento-de-dados-virou-defeito-de-fabrica/",
+          "Vazamento de dados"
+        ],
+        [
+          "2026-03-13",
+          "https://minutodaseguranca.blog.br/empresa-de-tecnologia-medica-stryker-confirma-ataque-cibernetico/",
+          "ataque cibernético"
+        ],
+        [
+          "2026-03-09",
+          "https://minutodaseguranca.blog.br/ciberataques-ao-setor-financeiro-sobem-115/",
+          "Ciberataques"
+        ],
+        [
+          "2026-03-04",
+          "https://minutodaseguranca.blog.br/sistemas-de-fabrica-obsoletos-facilitam-ataques-de-ransomwaresistemas-de-fabrica-obsoletos-facilitam-ataques-de-ransomware/",
+          "ransomware"
+        ],
+        [
+          "2026-02-26",
+          "https://minutodaseguranca.blog.br/vazamento-de-dados-do-paypal-confirmado/",
+          "Vazamento de dados"
+        ],
+        [
+          "2026-02-19",
+          "https://minutodaseguranca.blog.br/openclaw-inaugura-era-de-agentes-de-ia-autonomos-e-amplia-superficie-de-ciberataques/",
+          "ciberataques"
+        ],
+        [
+          "2026-02-04",
+          "https://minutodaseguranca.blog.br/ia-impulsiona-recorde-de-ciberataques-globais/",
+          "ciberataques"
+        ],
+        [
+          "2026-01-30",
+          "https://minutodaseguranca.blog.br/uni-duni-te-como-operadores-de-ransomware-escolhem-suas-vitimas/",
+          "ransomware"
+        ],
+        [
+          "2026-01-21",
+          "https://minutodaseguranca.blog.br/sophos-revela-queda-nas-tentativas-de-ransomware-e-aumento-em-roubo-de-dados/",
+          "ransomware"
+        ],
+        [
+          "2026-01-19",
+          "https://minutodaseguranca.blog.br/ataques-ciberneticos-globais-disparam-em-dezembro/",
+          "Ataques cibernéticos"
+        ],
+        [
+          "2026-01-15",
+          "https://minutodaseguranca.blog.br/ransomware-everest-reivindica-invasao-a-asus-e-roubo-de-1-tb/",
+          "Ransomware"
+        ],
+        [
+          "2026-01-13",
+          "https://minutodaseguranca.blog.br/ciberataques-crescem-e-2026-exigira-maturidade-digital/",
+          "Ciberataques"
+        ]
+      ],
+      "cruzamentos": {
+        "https://minutodaseguranca.blog.br/vazamento-de-dados-em-conversas-com-ia-levanta-alerta-de-privacidade/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/novas-vulnerabilidades-de-ia-abrem-caminho-para-vazamento-de-dados/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/brasil-registra-alta-explosiva-de-ciberataques-e-crimes-com-ia/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/ransomware-ia-cadeia-suprimentos-trellix-2026/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/owasp-top-10-llm-2026-riscos-agentes-ia/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/ataques-ddos-ficam-mais-rapidos-e-impulsionam-uso-de-ia-na-defesa-das-redes/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/ia-leva-a-descoberta-de-nova-tecnica-de-ransomware/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/ia-acelera-ataques-ciberneticos-e-eleva-pressao-por-ferramentas/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/ransomware-cresce-com-uso-da-ia-e-agentes/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/ciberataques-silenciosos-e-impulsionados-por-ia-ja-custam-us-105-tri/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/openclaw-inaugura-era-de-agentes-de-ia-autonomos-e-amplia-superficie-de-ciberataques/": [
+          "ia"
+        ],
+        "https://minutodaseguranca.blog.br/ia-impulsiona-recorde-de-ciberataques-globais/": [
+          "ia"
+        ]
+      }
+    }
+  }
+}
